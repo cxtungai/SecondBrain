@@ -83,7 +83,7 @@ sources:
     kind: book
     credibility: 3
     primary: true
-    credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, nhưng chỉ đọc được chương mở đầu bản dịch tiếng Đức.
+    credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây; đọc toàn văn chương mở đầu bản dịch tiếng Đức (tr. 17–30), phần mô hình nến chưa đọc được.
     accessed: 2026-11-25
   - title: "Foundations of Technical Analysis: Computational Algorithms, Statistical Inference, and Empirical Implementation"
     url: https://www.nber.org/papers/w7613
@@ -151,7 +151,7 @@ research:
 
 **Price action** (hành động giá) là phương pháp đọc thị trường và ra quyết định giao dịch dựa trên chính diễn biến của giá: giá đang có xu hướng hay đi ngang, phản ứng thế nào ở các vùng giá quan trọng, và từng thanh giá cho thấy bên mua hay bên bán đang kiểm soát (Nguồn [1][2]). Theo Al Brooks, tác giả hệ thống hoá price action hiện đại, price action là bất kỳ cách thể hiện nào của chuyển động giá (Nguồn [4]). Đây là một nhánh của [[phan-tich-ky-thuat|phân tích kỹ thuật]].
 
-> Ghi chú này chỉ cung cấp kiến thức, **không phải khuyến nghị đầu tư**. Giao dịch ngắn hạn có rủi ro mất vốn rất cao; xem chặng "Phương pháp hiệu quả tới đâu, giới hạn ở đâu" trong phần Lộ trình học.
+> Ghi chú này chỉ cung cấp kiến thức, **không phải khuyến nghị đầu tư**. Giao dịch ngắn hạn có rủi ro mất vốn rất cao; xem chặng "Price action mạnh ở đâu, yếu ở đâu" trong phần Lộ trình học.
 
 ## Tổng quan
 
@@ -167,7 +167,7 @@ Al Brooks (từ 2009) hệ thống hoá các ý trên thành cách đọc **từ
 
 ### Nguyên lý cốt lõi
 
-Năm nguyên lý dưới đây là cách các tác giả gốc nhìn thị trường. Chúng là nền của phương pháp, chưa phải quy luật đã được kiểm chứng (xem chặng "Phương pháp hiệu quả tới đâu, giới hạn ở đâu").
+Năm nguyên lý dưới đây là cách các tác giả gốc nhìn thị trường. Chúng là nền của phương pháp, chưa phải quy luật đã được kiểm chứng (xem chặng "Price action mạnh ở đâu, yếu ở đâu").
 
 1. **Mỗi thanh giá là kết quả giằng co giữa người mua và người bán.** Trong từng thanh, hoặc một bên kiểm soát (thanh có thân rõ theo một hướng), hoặc hai bên gần cân bằng, như một vùng đi ngang chỉ gồm một thanh (Nguồn [1]). Wyckoff viết rằng thị trường do suy nghĩ của rất nhiều người tạo nên, và trạng thái của những suy nghĩ đó phản ánh vào giá (Nguồn [6]). Trong sách năm 1922, ông gọi mọi biểu đồ là "lịch sử cụ thể" của tác động mà nhiều bộ óc để lại lên thị trường, và nghiên cứu giá là nghiên cứu tâm trí con người (Nguồn [7], tr. 36, 92).
 2. **Giá phản ánh hiểu biết của cả thị trường, kể cả về tương lai.** Theo Hamilton, chuyển động giá thể hiện tổng hiểu biết của Phố Wall, nhất là về những gì sắp xảy ra. Tin đã biết là tin đã được tính vào giá (Nguồn [5]). Vì vậy người theo price action đọc phản ứng của giá, thay vì tự đoán tin tức.
@@ -201,7 +201,7 @@ Chỉ báo là phép tính từ giá, nên luôn đi sau giá (tổng hợp củ
 
 ## Lộ trình học
 
-Price action là một phương pháp giao dịch bằng tiền thật, có nhiều trường phái và hiệu quả còn tranh cãi. Vì vậy, sau phần Tổng quan ở trên, lộ trình không dừng ở hiểu và làm được, mà đi tiếp tới so sánh các trường phái, xem bằng chứng về hiệu quả, rồi mới tới tự xây cách làm. Mỗi chặng dựa trên chặng trước; chặng nào nội dung ngắn thì viết ngay ở đây, không tách bài riêng.
+Price action là một phương pháp giao dịch bằng tiền thật, có nhiều trường phái và hiệu quả còn tranh cãi. Vì vậy, sau phần Tổng quan ở trên, lộ trình không dừng ở hiểu và làm được, mà đi tiếp tới xét điểm mạnh, điểm yếu (so sánh các trường phái, bằng chứng về hiệu quả), rồi mới tới cách kết hợp để bù điểm yếu. Mỗi chặng dựa trên chặng trước; chặng nào nội dung ngắn thì viết ngay ở đây, không tách bài riêng.
 
 ### Vì sao giá chuyển động như vậy
 <!-- cấp 2 · Hiểu -->
@@ -222,21 +222,24 @@ Các bài dưới đây đưa những thành phần đó vào một lệnh: nh�
 - [[quy-trinh-giao-dich-price-action]]: các bước từ đọc bối cảnh tới quản lý lệnh.
 - [[quan-ly-rui-ro-giao-dich]]: quy tắc 2%, cách tính khối lượng lệnh, giới hạn một chuỗi lệnh thua.
 
-### Ghép nhiều yếu tố thành một nhận định
-<!-- cấp 4 · Phân tích, tổng hợp -->
+### Price action mạnh ở đâu, yếu ở đâu
+<!-- cấp 4 · Phân tích, đánh giá -->
 
-Chặng này so sánh các trường phái và ghép nhận định trên nhiều khung thời gian. Bảng "Nguồn gốc" ở phần Tổng quan là bản so sánh tóm tắt.
+Chặng này xét các yếu tố của price action: so sánh các trường phái, ghép nhận định trên nhiều khung thời gian, rồi nhìn điểm mạnh, điểm yếu và bằng chứng, trước khi dùng bằng tiền thật. Bảng "Nguồn gốc" ở phần Tổng quan là bản so sánh tóm tắt.
 
 - [[so-sanh-cac-truong-phai-price-action]]: Dow, Wyckoff, nến Nhật và Brooks giống và khác nhau ở đâu; một hiện tượng, bốn cách gọi.
 
 **Đọc nhiều khung thời gian cùng lúc.** Nguyên lý 3 ở trên cho thấy xu hướng và vùng đi ngang lồng vào nhau ở mọi khung. Wyckoff dùng điều này theo một thứ tự: xét xu hướng dài hạn của cả thị trường trước tiên, gọi nó là "chiếc la bàn", và để vị trí của cổ phiếu trong sóng 30–60 ngày xuống cuối cùng (Nguồn [7], tr. 90–92). Ghép hai ý này lại (tổng hợp của kho): xác định xu hướng ở khung lớn trước, rồi mới tìm điểm vào ở khung nhỏ hơn.
 
-### Phương pháp hiệu quả tới đâu, giới hạn ở đâu
-<!-- cấp 5 · Đánh giá -->
+#### Điểm mạnh, theo tác giả gốc
 
-Chặng này nhìn price action bằng bằng chứng và giới hạn của chính nó, trước khi dùng bằng tiền thật.
+Đây là điều các tác giả gốc nói về phương pháp của mình, chưa phải kết quả đã kiểm chứng (xem "Bằng chứng và cách tự kiểm chứng").
 
-#### Hạn chế của phương pháp
+- **Đọc thẳng giá**, không qua chỉ báo vốn đi sau giá (xem "Vì sao bỏ chỉ báo").
+- **Dùng được ở mọi khung thời gian và mọi thị trường** (nguyên lý 3; đoạn "Vàng, crypto hay cổ phiếu" bên dưới).
+- **Báo đảo chiều sớm.** Theo Nison, nến thường cho tín hiệu đảo chiều sớm, trước tín hiệu của các chỉ báo truyền thống (Nguồn [8], tr. 17).
+
+#### Điểm yếu
 
 - **Chủ quan.** Brooks gọi những gì mình viết là "nguyên tắc" chứ không phải "quy tắc", và thừa nhận mọi thứ đều chủ quan, không có bộ quy tắc dễ dàng nào để kiếm tiền (Nguồn [3]). Với giới nghiên cứu, tính chủ quan cũng là rào cản lớn nhất khi muốn kiểm chứng phân tích kỹ thuật (Nguồn [9]).
 - **Khó làm trong thời gian thực.** Nhìn lại biểu đồ cũ thì thấy rõ điểm vào và ra; làm khi giá đang chạy thì khó hơn nhiều (Nguồn [1]).
@@ -272,14 +275,15 @@ Xu hướng và vùng đi ngang lồng vào nhau ở mọi khung (nguyên lý 3)
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]: nghiên cứu học thuật về phân tích kỹ thuật và mô hình nến cho kết quả trái chiều. Price action theo kiểu tự đọc biểu đồ rất khó kiểm chứng bằng nghiên cứu, vì phải biến cách đọc chủ quan thành quy tắc máy tính (Nguồn [9]).
 - [[kiem-chung-phuong-phap-giao-dich]]: vì sao kết quả kiểm thử quá khứ đẹp chưa chứng minh được gì, và các bước tự kiểm chứng trước khi dùng tiền thật.
 
-### Kết hợp price action với phương pháp khác
-<!-- cấp 6 · Sáng tạo -->
+### Nên kết hợp price action với gì
+<!-- cấp 5 · Sáng tạo -->
 
-Chặng cuối là ghép price action với cách làm khác và tự xây cách làm của riêng mình. Ở đây chỉ ghi những cách kết hợp mà chính tác giả gốc đã viết ra, không tự nghĩ chiến lược mới.
+Chặng cuối dùng điểm mạnh, điểm yếu ở chặng trước để chọn cách kết hợp, rồi tự xây cách làm của riêng mình. Ở đây chỉ ghi những cách kết hợp mà chính tác giả gốc đã viết ra, không tự nghĩ chiến lược mới; cách xếp theo điểm cần bù là của kho.
 
-- **Giá cùng khối lượng.** Đây là cách Wyckoff đọc băng giá ngay từ đầu (xem bảng "Nguồn gốc"). Theo ông, một đợt tăng lành mạnh có khối lượng tăng khi giá lên, nhỏ lại khi giá điều chỉnh, và đỉnh sau cao hơn đỉnh trước; ông coi đây là cách duy nhất ông biết để vào từ đầu đợt và ra lúc đợt lên tới đỉnh điểm. Ông cũng cảnh báo khối lượng lớn bất thường trong một khoảng giá hẹp thường là dấu hiệu bị làm giá (Nguồn [6], chương X). Hamilton ghi khối lượng thường lớn hơn trong thị trường tăng và nhỏ lại trong thị trường giảm, nhưng điều đáng xem là lượng hàng được hấp thụ hơn là con số khối lượng (Nguồn [5], tr. 136, 177). Kho chưa có bài riêng về cách đọc khối lượng.
-- **Kỹ thuật cùng nền tảng doanh nghiệp.** Giữa bước xét xu hướng thị trường và bước xét vị trí kỹ thuật (chặng "Ghép nhiều yếu tố"), Wyckoff còn xét ngành, tình hình công ty, ban lãnh đạo, tài chính và lợi nhuận (Nguồn [7], tr. 90–92). Ông ví doanh nghiệp tốt như cỗ máy ô tô, còn vị thế kỹ thuật là tia lửa điện quyết định *khi nào* mua (Nguồn [7], tr. 178–179).
-- **Nến Nhật cùng công cụ phương Tây.** Nison dành nửa sau cuốn sách của mình cho việc kết hợp nến với các công cụ phân tích phương Tây, vì nến không cho mục tiêu giá (Nguồn [8], tr. 26); phần này kho chưa đọc được.
+- **Muốn biết một đợt giá còn khoẻ không: xem thêm khối lượng.** Đây là cách Wyckoff đọc băng giá ngay từ đầu (xem bảng "Nguồn gốc"). Theo ông, một đợt tăng lành mạnh có khối lượng tăng khi giá lên, nhỏ lại khi giá điều chỉnh, và đỉnh sau cao hơn đỉnh trước; ông coi đây là cách duy nhất ông biết để vào từ đầu đợt và ra lúc đợt lên tới đỉnh điểm. Ông cũng cảnh báo khối lượng lớn bất thường trong một khoảng giá hẹp thường là dấu hiệu bị làm giá (Nguồn [6], chương X). Hamilton ghi khối lượng thường lớn hơn trong thị trường tăng và nhỏ lại trong thị trường giảm, nhưng điều đáng xem là lượng hàng được hấp thụ hơn là con số khối lượng (Nguồn [5], tr. 136, 177). Kho chưa có bài riêng về cách đọc khối lượng.
+- **Price action cho biết khi nào, chưa cho biết mua gì: ghép với nền tảng doanh nghiệp.** Giữa bước xét xu hướng thị trường và bước xét vị trí kỹ thuật (xem "Đọc nhiều khung thời gian cùng lúc"), Wyckoff còn xét ngành, tình hình công ty, ban lãnh đạo, tài chính và lợi nhuận (Nguồn [7], tr. 90–92). Ông ví doanh nghiệp tốt như cỗ máy ô tô, còn vị thế kỹ thuật là tia lửa điện quyết định *khi nào* mua (Nguồn [7], tr. 178–179).
+- **Nến không cho mục tiêu giá: ghép với công cụ phương Tây.** Nison dành nửa sau cuốn sách của mình cho việc kết hợp nến với các công cụ phân tích phương Tây, vì nến cho tín hiệu nhưng không cho mục tiêu giá (Nguồn [8], tr. 26); phần này kho chưa đọc được.
+- **Khó biết thế nào là "đỉnh", "đáy": thêm chỉ báo dao động (theo Nison).** Sách Nhật coi nhiều mô hình nến là quan trọng khi xuất hiện quanh đỉnh hoặc đáy, mà đỉnh, đáy ở đâu thì tuỳ cách hiểu; Nison gợi ý dùng một chỉ báo dao động để xem thị trường đã mua hay bán quá đà chưa (Nguồn [8], tr. 25). Brooks thì bỏ hẳn chỉ báo (xem "Vì sao bỏ chỉ báo"): hai tác giả khác nhau ở điểm này.
 - **Tự xây cách làm của mình.** Wyckoff tự đặt sáu nguyên tắc giao dịch cho bản thân và khuyên tập trên giấy hai, ba năm trước khi giao dịch thật (Nguồn [7], tr. 17–18, 48–50). Một cách làm riêng cần đủ ba phần đã có ở các chặng trước (tổng hợp của kho): quy trình vào lệnh, quản lý rủi ro, và cách tự kiểm chứng.
 
 ## Tài liệu gốc
