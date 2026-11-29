@@ -115,7 +115,7 @@ Cả bốn đều cần xác nhận bằng phiên sau (Nguồn [1]). Người gi
 
 ### Nhóm 5 — doji
 
-Doji là nến có giá mở và giá đóng gần bằng nhau. **Đứng một mình, doji trung tính** (Nguồn [1]). Ý nghĩa đến từ diễn biến trước đó và xác nhận sau đó. Một doji giữa các nến thân dài có ý nghĩa hơn doji giữa các nến thân ngắn (Nguồn [1]).
+Doji là nến có giá mở và giá đóng gần bằng nhau. **Đứng một mình, doji trung tính**. Ý nghĩa đến từ diễn biến trước đó và xác nhận sau đó. Một doji giữa các nến thân dài có ý nghĩa hơn doji giữa các nến thân ngắn (Nguồn [1]).
 
 ### Cách Al Brooks đánh giá một thanh tín hiệu
 
@@ -149,7 +149,7 @@ Tự làm trước, rồi mới mở đáp án. Mọi con số giá là **giả 
 
 Một nến có thân nhỏ, bóng dưới dài gấp ba thân, gần như không có bóng trên. Gọi tên nó khi (a) xuất hiện sau ba tuần giảm, tại vùng hỗ trợ; (b) xuất hiện sau một đợt tăng dài.
 
-**Đáp án:** (a) **Búa**: bên bán đẩy giá xuống sâu nhưng bên mua kéo lên lại, có thể đảo chiều tăng. (b) **Người treo cổ**: cảnh báo đảo chiều giảm. Cả hai đều cần phiên sau xác nhận (Nguồn [1]). Cùng một hình dạng, vị trí quyết định ý nghĩa.
+**Đáp án:** (a) **Búa**: bên bán đẩy giá xuống sâu nhưng bên mua kéo lên lại, có thể đảo chiều tăng. (b) **Người treo cổ**: cảnh báo đảo chiều giảm. Cả hai đều cần phiên sau xác nhận. Cùng một hình dạng, vị trí quyết định ý nghĩa.
 
 ### Câu 2: Đủ ba điều kiện chưa?
 
@@ -157,25 +157,25 @@ Giá đang lập đỉnh mới thì xuất hiện một mô hình nhấn chìm t
 
 **Gợi ý:** Nhắc lại ba điều kiện ở mục "Mục đích".
 
-**Đáp án:** **Không.** Mô hình đảo chiều tăng cần một xu hướng giảm trước đó để đảo chiều. Nhấn chìm tăng ở đỉnh mới không phải tín hiệu đảo chiều; nó có thể chỉ là tiếp diễn (Nguồn [2]). Ba điều kiện là: có xu hướng trước đó, ở vị trí có ý nghĩa, và được xác nhận (Nguồn [1][2]).
+**Đáp án:** **Không.** Mô hình đảo chiều tăng cần một xu hướng giảm trước đó để đảo chiều. Nhấn chìm tăng ở đỉnh mới không phải tín hiệu đảo chiều; nó có thể chỉ là tiếp diễn. Ba điều kiện là: có xu hướng trước đó, ở vị trí có ý nghĩa, và được xác nhận.
 
 ### Câu 3: Nhấn chìm hay harami?
 
 Sau một đợt giảm, nến thứ nhất giảm, mở 105 và đóng 100. Nến thứ hai tăng, mở 101 và đóng 104. Đây có phải nhấn chìm tăng không?
 
-**Đáp án:** **Không.** Nhấn chìm tăng cần thân nến thứ hai bao trùm hoàn toàn thân nến thứ nhất, tức mở từ 100 trở xuống và đóng từ 105 trở lên (Nguồn [2]). Ở đây thân nến thứ hai (101–104) nằm trọn trong thân nến thứ nhất (100–105), nên đó là dạng **harami**. Ý nghĩa của harami phụ thuộc xu hướng trước đó, không phụ thuộc màu nến (Nguồn [2][3]).
+**Đáp án:** **Không.** Nhấn chìm tăng cần thân nến thứ hai bao trùm hoàn toàn thân nến thứ nhất, tức mở từ 100 trở xuống và đóng từ 105 trở lên. Ở đây thân nến thứ hai (101–104) nằm trọn trong thân nến thứ nhất (100–105), nên đó là dạng **harami**. Ý nghĩa của harami phụ thuộc xu hướng trước đó, không phụ thuộc màu nến.
 
 ### Câu 4: Chờ xác nhận và đặt dừng lỗ
 
 Cổ phiếu giảm hai tuần, về vùng hỗ trợ 30.000 đồng. Một nến búa xuất hiện: đáy bóng 29.200, đóng cửa 30.100. Vì sao chưa nên mua ngay? Nếu phiên sau xác nhận và bạn vào lệnh, dừng lỗ thường đặt ở đâu?
 
-**Đáp án:** Chưa mua vì phần lớn mô hình cần **xác nhận** trong 1–3 phiên sau, ví dụ một nến tăng dài hoặc một phiên tăng với khối lượng lớn (Nguồn [2][3]). Dừng lỗ thường đặt **dưới đáy bóng nến búa (29.200)**: giá xuống tới đó nghĩa là sự từ chối ở hỗ trợ đã thất bại. Xem cách làm đầy đủ ở [[quy-trinh-giao-dich-price-action]].
+**Đáp án:** Chưa mua vì phần lớn mô hình cần **xác nhận** trong 1–3 phiên sau, ví dụ một nến tăng dài hoặc một phiên tăng với khối lượng lớn. Dừng lỗ thường đặt **dưới đáy bóng nến búa (29.200)**: giá xuống tới đó nghĩa là sự từ chối ở hỗ trợ đã thất bại. Xem cách làm đầy đủ ở [[quy-trinh-giao-dich-price-action]].
 
 ### Câu 5: Thanh tín hiệu nào tốt hơn?
 
 Hai thanh đảo chiều tăng xuất hiện ở hai lúc khác nhau. Thanh X có thân tăng rõ, đóng cửa gần đỉnh, bóng dưới vừa phải. Thanh Y nhỏ hơn hẳn các thanh trước, thân nhỏ, bóng trên dài. Theo Brooks, thanh nào là tín hiệu tốt hơn, và vì sao?
 
-**Đáp án:** **Thanh X.** Brooks coi thanh đảo chiều tăng tốt là thanh có thân tăng rõ và bóng dưới vừa phải: giá đã bị đẩy xuống rồi được mua lên tới tận lúc đóng cửa. Thanh Y yếu: nhỏ hơn hẳn các thanh trước, thân nhỏ, và có bóng dài ở phía đối diện, cho thấy bên mua đã mất tự tin vào cuối thanh (Nguồn [4]).
+**Đáp án:** **Thanh X.** Brooks coi thanh đảo chiều tăng tốt là thanh có thân tăng rõ và bóng dưới vừa phải: giá đã bị đẩy xuống rồi được mua lên tới tận lúc đóng cửa. Thanh Y yếu: nhỏ hơn hẳn các thanh trước, thân nhỏ, và có bóng dài ở phía đối diện, cho thấy bên mua đã mất tự tin vào cuối thanh.
 
 ## Câu hỏi thường gặp
 

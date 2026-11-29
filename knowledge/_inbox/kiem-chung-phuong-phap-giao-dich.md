@@ -65,7 +65,7 @@ research:
 
 ## Mục đích
 
-**Kiểm chứng phương pháp giao dịch** là kiểm tra xem một cách giao dịch có lợi thế thật hay chỉ trông tốt nhờ may mắn, trước khi dùng tiền thật. Cách phổ biến nhất là **kiểm thử quá khứ** (backtest): mô phỏng xem cách đó đã cho kết quả ra sao trên dữ liệu cũ (Nguồn [1]). Bailey và cộng sự chứng minh rằng chỉ cần thử một số không nhiều cấu hình khác nhau là đã dễ tìm được một cấu hình có kết quả quá khứ rất đẹp, hiện tượng họ gọi là **quá khớp khi kiểm thử** (backtest overfitting). Thử càng nhiều cấu hình, xác suất kết quả bị quá khớp càng cao (Nguồn [1]).
+**Kiểm chứng phương pháp giao dịch** là kiểm tra xem một cách giao dịch có lợi thế thật hay chỉ trông tốt nhờ may mắn, trước khi dùng tiền thật. Cách phổ biến nhất là **kiểm thử quá khứ** (backtest): mô phỏng xem cách đó đã cho kết quả ra sao trên dữ liệu cũ. Bailey và cộng sự chứng minh rằng chỉ cần thử một số không nhiều cấu hình khác nhau là đã dễ tìm được một cấu hình có kết quả quá khứ rất đẹp, hiện tượng họ gọi là **quá khớp khi kiểm thử** (backtest overfitting). Thử càng nhiều cấu hình, xác suất kết quả bị quá khớp càng cao (Nguồn [1]).
 
 ## Mục tiêu bài học
 
@@ -130,13 +130,13 @@ Tự làm trước, rồi mới mở đáp án. Các tình huống là **giả �
 
 Bạn thử 200 bộ tham số khác nhau cho một cách giao dịch trên 3 năm dữ liệu, rồi chọn bộ có kết quả tốt nhất. Có nên tin kết quả của bộ đó không? Cần làm gì thêm?
 
-**Đáp án:** **Chưa nên tin.** Thử càng nhiều cấu hình, kết quả tốt nhất càng dễ là quá khớp; theo ví dụ của Bailey và cộng sự, 5 năm dữ liệu chỉ nên thử tối đa khoảng 45 cấu hình độc lập, mà ở đây là 200 lần trên 3 năm (Nguồn [1]). Cần ghi rõ đã thử 200 lần, đòi kết quả trong mẫu cao hơn, và kiểm lại trên phần dữ liệu chưa dùng (Nguồn [1][2]).
+**Đáp án:** **Chưa nên tin.** Thử càng nhiều cấu hình, kết quả tốt nhất càng dễ là quá khớp; theo ví dụ của Bailey và cộng sự, 5 năm dữ liệu chỉ nên thử tối đa khoảng 45 cấu hình độc lập, mà ở đây là 200 lần trên 3 năm. Cần ghi rõ đã thử 200 lần, đòi kết quả trong mẫu cao hơn, và kiểm lại trên phần dữ liệu chưa dùng.
 
 ### Câu 2: Năm lệnh thắng liên tiếp
 
 Bạn vừa thắng 5 lệnh liên tiếp với một cách giao dịch mới. Đã đủ để kết luận cách này có hiệu quả chưa?
 
-**Đáp án:** **Chưa.** Theo Elder, một lệnh hay vài lệnh thắng không làm bạn thành người thắng; cần một chuỗi lệnh có kết quả tốt trong thời gian dài, và chỉ ghi chép đầy đủ mới cho thấy điều đó (Nguồn [4]). Wyckoff thì khuyên tập trên giấy hai, ba năm trước khi giao dịch thật (Nguồn [5], tr. 17–18).
+**Đáp án:** **Chưa.** Theo Elder, một lệnh hay vài lệnh thắng không làm bạn thành người thắng; cần một chuỗi lệnh có kết quả tốt trong thời gian dài, và chỉ ghi chép đầy đủ mới cho thấy điều đó. Wyckoff thì khuyên tập trên giấy hai, ba năm trước khi giao dịch thật.
 
 ## Câu hỏi còn mở
 

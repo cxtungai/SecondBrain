@@ -80,7 +80,7 @@ Sau bài này bạn sẽ:
 - **Nến tăng dài**: bên mua kiểm soát. **Nến giảm dài**: bên bán kiểm soát (Nguồn [1]).
 - Vị trí đổi ý nghĩa: một nến giảm dài sau đợt tăng dài có thể đánh dấu bước ngoặt hoặc kháng cự. Sau đợt giảm dài, nó có thể là dấu hiệu bán tháo hoảng loạn (Nguồn [1]).
 - **Marubozu** (nến không bóng): tăng thì mở ở giá thấp nhất và đóng ở giá cao nhất; một bên thắng tuyệt đối suốt phiên (Nguồn [1]).
-- Brooks chia mọi thanh thành hai loại: **thanh [[xu-huong-gia|xu hướng]]** (có thân rõ, một bên kiểm soát) và **thanh cân bằng** (thân nhỏ, như một vùng đi ngang thu nhỏ) (Nguồn [2]). Trong xu hướng mạnh, thanh xu hướng không có bóng ở phía đóng cửa cho thấy sức mạnh kéo dài tới tận cuối phiên (Nguồn [2]).
+- Brooks chia mọi thanh thành hai loại: **thanh [[xu-huong-gia|xu hướng]]** (có thân rõ, một bên kiểm soát) và **thanh cân bằng** (thân nhỏ, như một vùng đi ngang thu nhỏ). Trong xu hướng mạnh, thanh xu hướng không có bóng ở phía đóng cửa cho thấy sức mạnh kéo dài tới tận cuối phiên (Nguồn [2]).
 
 ### Đọc bóng nến: giá đã bị từ chối ở đâu
 
@@ -91,7 +91,7 @@ Sau bài này bạn sẽ:
 
 ### Đọc nến trong bối cảnh
 
-Một cây nến chỉ là một phần thông tin. Brooks nhắc: một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh; phải xem nó trong bối cảnh các thanh trước (Nguồn [2]). Ví dụ, một nến bóng dưới dài nhưng chồng lấn nhiều lên các nến trước có thể chỉ là đi ngang ở khung nhỏ hơn (Nguồn [2]). Cách dùng cụ thể:
+Một cây nến chỉ là một phần thông tin. Brooks nhắc: một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh; phải xem nó trong bối cảnh các thanh trước. Ví dụ, một nến bóng dưới dài nhưng chồng lấn nhiều lên các nến trước có thể chỉ là đi ngang ở khung nhỏ hơn (Nguồn [2]). Cách dùng cụ thể:
 
 - nhóm 1–3 nến có hình dạng đặc trưng (búa, nhấn chìm, sao mai…) → xem [[mau-hinh-nen]];
 - nến tại [[ho-tro-va-khang-cu|hỗ trợ – kháng cự]] hay đường xu hướng → có ý nghĩa hơn nến giữa khoảng trống;
@@ -126,31 +126,31 @@ Tự làm trước, rồi mới mở đáp án. Mọi con số giá là **giả 
 
 Một phiên mở cửa ở 100, lên cao nhất 102, xuống thấp nhất 88 và đóng cửa ở 101. Thân nến và hai bóng nến nằm ở đâu? Phiên này cho biết gì về bên mua và bên bán?
 
-**Đáp án:** Thân nến tăng, nhỏ, từ 100 lên 101. Bóng trên ngắn, từ 101 lên 102. Bóng dưới rất dài, từ 88 lên 100. Bóng dưới dài, bóng trên ngắn nghĩa là bên bán đã đẩy giá xuống sâu nhưng bên mua kéo lên lại (Nguồn [1]). Brooks đọc kiểu bóng dưới dài này là lực bán đã bị từ chối và bên mua kiểm soát thanh (Nguồn [2]). Hình dạng này gần với nến búa; tiêu chí của từng mô hình nằm ở bài [[mau-hinh-nen]].
+**Đáp án:** Thân nến tăng, nhỏ, từ 100 lên 101. Bóng trên ngắn, từ 101 lên 102. Bóng dưới rất dài, từ 88 lên 100. Bóng dưới dài, bóng trên ngắn nghĩa là bên bán đã đẩy giá xuống sâu nhưng bên mua kéo lên lại. Brooks đọc kiểu bóng dưới dài này là lực bán đã bị từ chối và bên mua kiểm soát thanh. Hình dạng này gần với nến búa; tiêu chí của từng mô hình nằm ở bài [[mau-hinh-nen]].
 
 ### Câu 2: Điều cây nến không cho biết
 
 Hai phiên cùng mở 100, cao nhất 108, thấp nhất 97, đóng 105. Phiên A lên 108 trước rồi mới xuống 97; phiên B xuống 97 trước rồi mới lên 108. Trên biểu đồ nến, hai cây nến có khác nhau không? Muốn biết giá đi lên trước hay xuống trước thì làm gì?
 
-**Đáp án:** Hai cây nến **giống hệt nhau**, vì nến không cho biết thứ tự giao dịch giữa lúc mở và lúc đóng cửa (Nguồn [1]). Muốn biết thì xem khung thời gian nhỏ hơn (Nguồn [2]).
+**Đáp án:** Hai cây nến **giống hệt nhau**, vì nến không cho biết thứ tự giao dịch giữa lúc mở và lúc đóng cửa. Muốn biết thì xem khung thời gian nhỏ hơn.
 
 ### Câu 3: Doji giữa vùng đi ngang
 
 Giữa một vùng giá đi ngang, xuất hiện một doji (giá mở gần bằng giá đóng). Đó có phải tín hiệu đảo chiều không?
 
-**Đáp án:** **Không, nếu chỉ dựa vào nó.** Doji đứng một mình thì trung tính; ý nghĩa đến từ bối cảnh trước nó và xác nhận sau nó (Nguồn [1]). Brooks cũng nhắc một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh (Nguồn [2]).
+**Đáp án:** **Không, nếu chỉ dựa vào nó.** Doji đứng một mình thì trung tính; ý nghĩa đến từ bối cảnh trước nó và xác nhận sau nó. Brooks cũng nhắc một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh.
 
 ### Câu 4: Cùng một cây nến, hai vị trí
 
 Một nến giảm dài xuất hiện (a) ngay sau một đợt tăng dài, (b) ngay sau một đợt giảm dài. Ý nghĩa của nó khác nhau thế nào?
 
-**Đáp án:** (a) Sau đợt tăng dài, nến giảm dài có thể đánh dấu bước ngoặt hoặc kháng cự. (b) Sau đợt giảm dài, nó có thể là dấu hiệu bán tháo hoảng loạn (Nguồn [1]). Cùng một hình dạng, vị trí làm đổi ý nghĩa.
+**Đáp án:** (a) Sau đợt tăng dài, nến giảm dài có thể đánh dấu bước ngoặt hoặc kháng cự. (b) Sau đợt giảm dài, nó có thể là dấu hiệu bán tháo hoảng loạn. Cùng một hình dạng, vị trí làm đổi ý nghĩa.
 
 ### Câu 5: Ai phát minh ra biểu đồ nến?
 
 Nhiều trang viết "Homma phát minh ra biểu đồ nến ở thế kỷ 18". Câu này có chắc chắn đúng không?
 
-**Đáp án:** **Còn tranh cãi.** Ngay Wikipedia chỉ viết ông "đôi khi được coi là" cha đẻ của biểu đồ nến (Nguồn [3][4]). Trong *Beyond Candlesticks* (1994), Nison cho rằng ít có khả năng Homma đã dùng biểu đồ nến, và nhiều khả năng nó ra đời đầu thời Minh Trị, cuối thế kỷ 19 (Nguồn [3]).
+**Đáp án:** **Còn tranh cãi.** Ngay Wikipedia chỉ viết ông "đôi khi được coi là" cha đẻ của biểu đồ nến. Trong *Beyond Candlesticks* (1994), Nison cho rằng ít có khả năng Homma đã dùng biểu đồ nến, và nhiều khả năng nó ra đời đầu thời Minh Trị, cuối thế kỷ 19.
 
 ## Câu hỏi thường gặp
 

@@ -68,7 +68,7 @@ research:
 
 ## Định nghĩa
 
-**Lệnh giao dịch** là chỉ thị mua hoặc bán một chứng khoán gửi qua công ty môi giới. Theo SEC (Ủy ban Chứng khoán Mỹ), ba loại lệnh phổ biến nhất là **lệnh thị trường**, **lệnh giới hạn** và **lệnh dừng** (Nguồn [1]). Mỗi loại đổi một thứ lấy một thứ: lệnh thị trường chắc chắn được khớp nhưng không chắc giá, lệnh giới hạn chắc giá nhưng chỉ khớp khi giá chạm mức đã đặt (Nguồn [1]).
+**Lệnh giao dịch** là chỉ thị mua hoặc bán một chứng khoán gửi qua công ty môi giới. Theo SEC (Ủy ban Chứng khoán Mỹ), ba loại lệnh phổ biến nhất là **lệnh thị trường**, **lệnh giới hạn** và **lệnh dừng**. Mỗi loại đổi một thứ lấy một thứ: lệnh thị trường chắc chắn được khớp nhưng không chắc giá, lệnh giới hạn chắc giá nhưng chỉ khớp khi giá chạm mức đã đặt (Nguồn [1]).
 
 ## Mục tiêu bài học
 
@@ -134,19 +134,19 @@ Tự làm trước, rồi mới mở đáp án. Mọi con số giá là **giả 
 
 Chọn loại lệnh cho từng việc: (a) muốn mua ngay, chấp nhận giá thị trường; (b) chỉ muốn mua nếu giá từ 25.000 trở xuống; (c) đang giữ cổ phiếu mua ở 30.000, muốn tự động bán nếu giá xuống 28.000.
 
-**Đáp án:** (a) **Lệnh thị trường**: chắc được khớp, không chắc giá (Nguồn [1]). (b) **Lệnh giới hạn mua ở 25.000**: chỉ khớp ở 25.000 hoặc thấp hơn, và có thể không khớp (Nguồn [1]). (c) **Lệnh dừng bán, giá dừng 28.000**, đặt dưới giá thị trường (Nguồn [1][2]). Trên HOSE, lệnh này không có trong danh sách lệnh của Sở, nên phải dùng lệnh điều kiện của công ty chứng khoán nếu công ty có (Nguồn [3][4]).
+**Đáp án:** (a) **Lệnh thị trường**: chắc được khớp, không chắc giá. (b) **Lệnh giới hạn mua ở 25.000**: chỉ khớp ở 25.000 hoặc thấp hơn, và có thể không khớp. (c) **Lệnh dừng bán, giá dừng 28.000**, đặt dưới giá thị trường. Trên HOSE, lệnh này không có trong danh sách lệnh của Sở, nên phải dùng lệnh điều kiện của công ty chứng khoán nếu công ty có.
 
 ### Câu 2: Giá mở cửa nhảy qua mức dừng
 
 Bạn đặt lệnh dừng bán ở 28.000. Sáng hôm sau, giá mở cửa ở 26.500. Lệnh của bạn khớp quanh giá nào? Nếu thay bằng lệnh dừng giới hạn với giá giới hạn 27.800 thì sao?
 
-**Đáp án:** Với **lệnh dừng**, giá 28.000 chỉ là điểm kích hoạt. Lệnh thành lệnh thị trường và khớp quanh giá đang có, tức khoảng 26.500, không phải 28.000 (Nguồn [2]). Với **lệnh dừng giới hạn** 27.800, lệnh chỉ được khớp từ 27.800 trở lên. Giá đang ở 26.500 nên lệnh **không khớp**, và bạn vẫn giữ cổ phiếu nếu giá tiếp tục giảm (Nguồn [2]).
+**Đáp án:** Với **lệnh dừng**, giá 28.000 chỉ là điểm kích hoạt. Lệnh thành lệnh thị trường và khớp quanh giá đang có, tức khoảng 26.500, không phải 28.000. Với **lệnh dừng giới hạn** 27.800, lệnh chỉ được khớp từ 27.800 trở lên. Giá đang ở 26.500 nên lệnh **không khớp**, và bạn vẫn giữ cổ phiếu nếu giá tiếp tục giảm.
 
 ### Câu 3: Vào lệnh theo kiểu Brooks
 
 Thanh tín hiệu tăng có đỉnh 50.300. Bạn muốn chỉ mua khi giá vượt đỉnh thanh này. Nên đặt loại lệnh gì, ở đâu? Vì sao Brooks thích cách này?
 
-**Đáp án:** Đặt **lệnh dừng mua** trên đỉnh thanh tín hiệu một bước giá, đối xứng với ví dụ bán một bước giá dưới đáy thanh của Brooks (Nguồn [6]). Lệnh chỉ khớp khi giá đã đi theo hướng bạn dự định, nên Brooks khuyên người mới vào lệnh theo cách này (Nguồn [5]). Trên HOSE, cần lệnh điều kiện của công ty chứng khoán, hoặc tự theo dõi rồi đặt lệnh khi giá vượt 50.300 (Nguồn [3][4]).
+**Đáp án:** Đặt **lệnh dừng mua** trên đỉnh thanh tín hiệu một bước giá, đối xứng với ví dụ bán một bước giá dưới đáy thanh của Brooks. Lệnh chỉ khớp khi giá đã đi theo hướng bạn dự định, nên Brooks khuyên người mới vào lệnh theo cách này. Trên HOSE, cần lệnh điều kiện của công ty chứng khoán, hoặc tự theo dõi rồi đặt lệnh khi giá vượt 50.300.
 
 ## Câu hỏi còn mở
 

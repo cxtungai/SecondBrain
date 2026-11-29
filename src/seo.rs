@@ -212,16 +212,16 @@ pub fn note_hints(note: &Note, today: &str) -> Vec<Hint> {
     if note.kind == "topic" {
         // Lộ trình học: cấu trúc tri thức của chủ đề, không phải mẹo SEO. Chỉ gồm các cấp chủ đề cần
         // (người dùng dặn 2026-11-26: nhiều chủ đề chỉ cần Biết, Hiểu) — không nhắc "thiếu cấp".
-        let mut levels: Vec<usize> = note.learning_path.iter().map(|l| l.level).collect();
-        levels.sort_unstable();
-        levels.dedup();
-        let label = if levels.is_empty() {
+        // Tên cấp chỉ hiện trong hộp gợi ý (Bàn làm việc), không lên trang (người dùng dặn 2026-11-29).
+        let path = &note.learning_path;
+        let label = if path.is_empty() {
             "Chưa có mục \"Lộ trình học\"".to_string()
         } else {
-            format!("Lộ trình học: {}", levels.iter().map(|&l| crate::kb::level_name(l)).collect::<Vec<_>>().join(" → "))
+            let levels: Vec<&str> = path.iter().map(|l| l.level.map(crate::kb::level_name).unwrap_or("chưa ghi cấp")).collect();
+            format!("Lộ trình học: {} chặng ({})", path.len(), levels.join(" → "))
         };
-        h(&mut out, !levels.is_empty(), label,
-            "Thêm \"## Lộ trình học\" với các cấp chủ đề thật sự cần (thường \"### 1. Biết\" và \"### 2. Hiểu\"; thêm Vận dụng … Sáng tạo khi người đọc cần làm, so sánh, đánh giá), dưới mỗi cấp liệt kê [[bài]].");
+        h(&mut out, !path.is_empty(), label,
+            "Thêm \"## Lộ trình học\" với các chặng chủ đề thật sự cần (thường hai chặng: là gì, và vì sao / gồm những gì). Tiêu đề chặng là câu tự nhiên; cấp ghi ẩn ngay dưới, vd. <!-- cấp 2 · Hiểu -->. Dưới mỗi chặng liệt kê [[bài]].");
     }
     if note.kind != "topic" {
         h(&mut out, !note.sources.is_empty(), format!("{} nguồn", note.sources.len()), "Nguồn có tên, ngày và điểm uy tín giúp người đọc lẫn AI tin và trích dẫn.");

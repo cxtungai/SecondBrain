@@ -8,36 +8,41 @@ created: {{date}}
 updated: {{date}}
 ---
 
-<!-- Ghi chú chủ đề là trang giới thiệu (cấp 1 · Biết) và bản đồ nội dung: dẫn người đọc qua các cấp
-     của "Lộ trình học". Web tự đọc mục này: thứ tự đọc, "Cấp 2 · Hiểu — bài 3/8", nút bài trước / bài tiếp,
-     thẻ lộ trình ở đầu trang (chỉ các cấp có trong mục này). -->
+<!-- Ghi chú chủ đề là trang giới thiệu và bản đồ nội dung: dẫn người đọc qua các chặng của "Lộ trình học".
+     Web tự đọc mục này: thứ tự đọc, "Bài 3/8 trong lộ trình …", nút bài trước / bài tiếp,
+     thẻ lộ trình ở đầu trang (chỉ các chặng có trong mục này). -->
 
 ## Tổng quan
-<!-- Biết: X là gì, bắt nguồn từ đâu, nguyên lý cốt lõi, gồm những phần nào. Câu định nghĩa dẫn tài liệu gốc. -->
+<!-- X là gì, bắt nguồn từ đâu, nguyên lý cốt lõi, gồm những phần nào. Câu định nghĩa dẫn tài liệu gốc. -->
 
 ## Lộ trình học
-<!-- CHỈ giữ các cấp chủ đề thật sự cần (người dùng dặn: không bắt đủ 6 cấp, tránh máy móc):
-       - khái niệm, kiến thức nền → thường chỉ Biết + Hiểu;
-       - kỹ năng, quy trình, công cụ → thêm Vận dụng;
+<!-- CHỈ giữ các chặng chủ đề thật sự cần (người dùng dặn: không bắt đủ 6 cấp, tránh máy móc):
+       - khái niệm, kiến thức nền → thường hai chặng: là gì (Biết) + vì sao, gồm những gì (Hiểu);
+       - kỹ năng, quy trình, công cụ → thêm chặng làm thế nào (Vận dụng);
        - phương pháp nhiều trường phái, hiệu quả còn tranh cãi → có thể đủ 6 cấp (ví dụ: Price action).
-     Mở mỗi cấp bằng một câu nói cấp đó trả lời câu hỏi gì. Dưới cấp: mỗi bài một dòng "- " gồm liên kết wiki
+     Tiêu đề chặng là câu tự nhiên cho người đọc, KHÔNG ghi tên cấp. Cấp Bloom chỉ để agent biết viết thế nào,
+     ghi ẩn ngay dưới tiêu đề bằng một dòng chú thích như hai chặng mẫu bên dưới ("cấp 2 · Hiểu";
+     tên cấp: Biết, Hiểu, Vận dụng, Phân tích, Đánh giá, Sáng tạo).
+     Mở mỗi chặng bằng một câu nói chặng đó trả lời câu hỏi gì. Dưới chặng: mỗi bài một dòng "- " gồm liên kết wiki
      tới bài và một câu mô tả; bài định viết mà chưa có vẫn ghi liên kết (thành việc cần nghiên cứu).
-     Nội dung ngắn thì viết thẳng dưới tiêu đề cấp, không cần tách bài con. -->
+     Nội dung ngắn thì viết thẳng dưới tiêu đề chặng, không cần tách bài con. -->
 
-### 1. Biết — X là gì
+### X là gì
+<!-- cấp 1 · Biết -->
 <!-- Thường là phần Tổng quan ở trên. -->
 
-### 2. Hiểu — vì sao, cơ chế ra sao
+### Vì sao X hoạt động như vậy
+<!-- cấp 2 · Hiểu -->
 <!-- Ghi chú concept: thành phần, cơ chế, hiểu sai thường gặp. -->
 
-<!-- Thêm khi chủ đề cần (xoá khối chú thích này nếu không dùng):
-### 3. Vận dụng — làm thế nào
+<!-- Thêm khi chủ đề cần (xoá khối chú thích này nếu không dùng). Đặt tiêu đề tự nhiên, dòng cấp ghi ngay dưới:
+### Làm X thế nào                                    (cấp 3 · Vận dụng)
     framework / case-study: các bước, ví dụ có số, lỗi khi làm.
-### 4. Phân tích, tổng hợp — so sánh và ghép các yếu tố
+### So sánh các cách làm X                           (cấp 4 · Phân tích, tổng hợp)
     so sánh trường phái / biến thể, tách một ví dụ thật thành từng phần.
-### 5. Đánh giá — hiệu quả tới đâu, giới hạn ở đâu
+### X hiệu quả tới đâu, giới hạn ở đâu               (cấp 5 · Đánh giá)
     fact: bằng chứng nghiên cứu, số liệu, giới hạn, khi nào không nên dùng.
-### 6. Sáng tạo — kết hợp và tự xây cách làm
+### Kết hợp X với cách khác                          (cấp 6 · Sáng tạo)
     cách kết hợp đã có người viết (tác giả gốc, nguồn uy tín), không bịa chiến lược.
 -->
 

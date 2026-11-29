@@ -12,7 +12,7 @@ Người dùng dặn ngày 2026-11-26: tối ưu SEO/GEO được, nhưng **khô
 | Gọi đúng tên chủ thể thay cho "Nó / Điều này" | Đổi hay "làm đẹp" kết luận cho hấp dẫn |
 | Tách đoạn quá dài theo ý, mỗi đoạn một ý trọn vẹn | Cắt vụn bài thành mẩu nhỏ "cho AI dễ đọc". Google nói không cần: hệ thống tự hiểu nhiều chủ đề trên một trang |
 | Dùng bảng khi so sánh, danh sách đánh số khi có các bước | Viết một bản riêng cho AI, hay làm hàng loạt trang cho từng biến thể câu hỏi. Google coi việc sau là spam "nội dung hàng loạt" |
-| Gắn `(Nguồn [n])` đúng chỗ nguồn đó nói | Nhồi từ khoá (nghiên cứu GEO: gần như vô ích) |
+| Gắn `(Nguồn [n])` đúng chỗ nguồn đó nói, một lần cho các câu liền nhau cùng nguồn | Nhồi từ khoá (nghiên cứu GEO: gần như vô ích) |
 | Trích ngắn nguyên văn tài liệu gốc kèm số trang | Bỏ điều kiện, giới hạn, chỗ "còn tranh cãi" cho câu gọn hơn |
 | Nêu mục giới hạn / khi nào không áp dụng (từ nguồn đã có) | Tạo trích dẫn, đánh giá hay "chuyên gia" không có thật |
 

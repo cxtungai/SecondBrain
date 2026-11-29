@@ -2,7 +2,7 @@
 //! Dùng chung cho `secondbrain build` (ghi ra dist/) và Bàn làm việc (phục vụ trực tiếp, có bản nháp).
 
 use crate::articles::{intent_label, Article, INTENTS};
-use crate::kb::{level_in, level_name, Kb, Level, Note};
+use crate::kb::{level_name, Kb, Level, Note};
 use crate::project::Loaded;
 use crate::render::{extract_exercises, exercises_id, extract_faq, extract_headings, render_html, to_portable_markdown, LinkTarget};
 use crate::schema::{self, credibility_info, source_kind_label, status_info, type_label, NOTE_TYPES, STATUSES};
@@ -576,53 +576,44 @@ impl Site {
             json!({"name": note.title, "href": self.note_url(&note.slug)}),
         ];
         // Bài trước / bài tiếp theo thứ tự đọc của chủ đề; bài đầu thì "bài trước" là chính chủ đề (bài giới thiệu).
-        let lesson = |n: &Note, topic: &Note| {
-            let mut c = self.note_card(n);
-            c["level_name"] = json!(level_in(topic, &n.slug).map(level_name));
-            c
-        };
         let lesson_nav = place.as_ref().map(|p| {
             json!({
                 "topic": self.link(p.topic),
-                "prev": p.prev.map(|n| lesson(n, p.topic)).unwrap_or_else(|| {
+                "prev": p.prev.map(|n| self.note_card(n)).unwrap_or_else(|| {
                     let mut c = self.note_card(p.topic);
-                    c["level_name"] = json!(if p.topic.learning_path.is_empty() { "Chủ đề chính" } else { level_name(1) });
+                    c["intro"] = json!(true);
                     c
                 }),
-                "next": p.next.map(|n| lesson(n, p.topic)),
+                "next": p.next.map(|n| self.note_card(n)),
             })
         });
-        // Thẻ "Lộ trình học" ở đầu trang chủ đề: chỉ các cấp chủ đề này dùng (người dùng dặn 2026-11-26:
-        // nhiều chủ đề chỉ cần Biết, Hiểu — không bắt đủ 6 cấp).
-        let ladder: Vec<Json> = {
-            let mut levels: Vec<usize> = note.learning_path.iter().map(|l| l.level).collect();
-            levels.sort_unstable();
-            levels.dedup();
-            levels
-                .into_iter()
-                .map(|lv| {
-                    let found: Vec<_> = note.learning_path.iter().filter(|l| l.level == lv).collect();
-                    let shown = |s: &&String| kb.get(s).is_some_and(|n| with_drafts || !n.inbox);
-                    let count = found.iter().flat_map(|l| l.notes.iter()).filter(shown).count();
-                    let all = found.iter().map(|l| l.notes.len() + l.gaps.len()).sum::<usize>();
-                    let mut parts: Vec<String> = vec![];
-                    if lv == 1 {
-                        parts.push("Bài này".into());
-                    } else if all == 0 {
-                        // Cấp viết thẳng trong bài chủ đề, không tách bài con.
-                        parts.push("Ngay trong bài này".into());
-                    }
-                    if count > 0 {
-                        parts.push(format!("{count} bài"));
-                    }
-                    if all > count {
-                        parts.push(format!("{} bài còn thiếu", all - count));
-                    }
-                    json!({"level": lv, "name": level_name(lv), "id": found.first().map(|l| l.id.clone()),
-                        "status": parts.join(" · "), "empty": all > 0 && count == 0})
-                })
-                .collect()
-        };
+        // Thẻ "Lộ trình học" ở đầu trang chủ đề: các chặng theo thứ tự viết, gọi bằng tiêu đề chặng.
+        // Người dùng dặn (2026-11-29): tên cấp Bloom chỉ để agent biết cách viết, không hiện cho người đọc;
+        // và (2026-11-26) chỉ các chặng chủ đề cần, không bắt đủ 6 cấp.
+        let ladder: Vec<Json> = note
+            .learning_path
+            .iter()
+            .enumerate()
+            .map(|(k, l)| {
+                let shown = |s: &&String| kb.get(s).is_some_and(|n| with_drafts || !n.inbox);
+                let count = l.notes.iter().filter(shown).count();
+                let all = l.notes.len() + l.gaps.len();
+                let mut parts: Vec<String> = vec![];
+                if l.level == Some(1) {
+                    parts.push("Bài này".into());
+                } else if all == 0 {
+                    // Chặng viết thẳng trong bài chủ đề, không tách bài con.
+                    parts.push("Ngay trong bài này".into());
+                }
+                if count > 0 {
+                    parts.push(format!("{count} bài"));
+                }
+                if all > count {
+                    parts.push(format!("{} bài còn thiếu", all - count));
+                }
+                json!({"num": k + 1, "title": l.heading, "id": l.id, "status": parts.join(" · "), "empty": all > 0 && count == 0})
+            })
+            .collect();
         let sources: Vec<Json> = note
             .sources
             .iter()
@@ -678,7 +669,7 @@ impl Site {
             "toc": if headings.len() >= 3 { self.toc(&note.body) } else { vec![] },
             "sources": sources, "parent": parent.map(|p| self.link(p)), "lesson_nav": lesson_nav,
             "place": place.as_ref().map(|p| json!({"topic": self.link(p.topic), "index": p.index, "total": p.total,
-                "level": p.level, "level_name": p.level.map(level_name)})),
+                "stage": p.stage.map(|(k, l)| json!({"num": k, "title": l.heading, "id": l.id}))})),
             "is_topic": note.kind == "topic", "ladder": ladder,
             "read_minutes": (note.word_count as f64 / 220.0).round().max(1.0) as usize,
             "exercises": extract_exercises(&note.body).len(), "exercises_id": exercises_id(&note.body),
@@ -1028,8 +1019,9 @@ impl Site {
         if !n.learning_path.is_empty() {
             // Lộ trình học: chỉ giữ bài đã đăng, bài còn thiếu ghi riêng.
             let kb = self.kb();
+            // Mỗi chặng: tiêu đề người đọc thấy, kèm cấp Bloom cho agent (`level`, `level_name`; có thể trống).
             m["learning_path"] = json!(n.learning_path.iter().map(|l| json!({
-                "level": l.level, "name": level_name(l.level),
+                "title": l.heading, "level": l.level, "level_name": l.level.map(level_name),
                 "notes": l.notes.iter().filter(|s| kb.get(s).is_some_and(|x| !x.inbox)).collect::<Vec<_>>(),
                 "missing": l.gaps.iter().cloned().chain(l.notes.iter().filter(|s| kb.get(s).is_some_and(|x| x.inbox)).cloned()).collect::<Vec<_>>(),
             })).collect::<Vec<_>>());
@@ -1424,13 +1416,14 @@ mod tests {
     }
 
     #[test]
-    fn lo_trinh_hoc_sau_cap() {
+    fn lo_trinh_hoc_theo_chang() {
         let note = |path: &str, title: &str, kind: &str, body: &str| FileEntry {
             path: path.into(),
             raw: format!("---\ntitle: {title}\ntype: {kind}\nsummary: Mẫu.\nstatus: draft\ncreated: 2026-01-01\n---\n{body}\n"),
         };
-        let topic = "Giới thiệu, nhắc [[c]] trước.\n\n## Lộ trình học\n\n### 1. Biết — là gì\n\nPhần trên.\n\n\
-            ### 2. Hiểu\n\n- [[b]]\n- [[a]]\n\n### 3. Vận dụng: làm thế nào\n\n- [[c]]\n- [[chua-co]]\n\n\
+        // Tiêu đề chặng là câu tự nhiên, cấp ghi ẩn (dòng chú thích dưới tiêu đề, hoặc ngay trong dòng tiêu đề).
+        let topic = "Giới thiệu, nhắc [[c]] trước.\n\n## Lộ trình học\n\n### PA là gì\n<!-- cấp 1 · Biết -->\n\nPhần trên.\n\n\
+            ### Vì sao giá chạy\n<!-- cấp: Hiểu -->\n\n- [[b]]\n- [[a]]\n\n### Làm thế nào <!-- cấp 3 -->\n\n- [[c]]\n- [[chua-co]]\n\n\
             ### Đọc thêm\n\n- [[a]]\n\n### 6. Sáng tạo\n\n```\n[[trong-code]]\n```\n\n## Tài liệu gốc\n\n- [[sach]]\n";
         let files = vec![
             note("knowledge/_inbox/pa.md", "PA", "topic", topic),
@@ -1441,42 +1434,55 @@ mod tests {
         ];
         let kb = Kb::build(&files, true);
         let pa = kb.get("pa").unwrap();
-        let levels: Vec<(usize, Vec<&str>, Vec<&str>)> = pa
+        let stages: Vec<(&str, Option<usize>, Vec<&str>, Vec<&str>)> = pa
             .learning_path
             .iter()
-            .map(|l| (l.level, l.notes.iter().map(String::as_str).collect(), l.gaps.iter().map(String::as_str).collect()))
+            .map(|l| (l.heading.as_str(), l.level, l.notes.iter().map(String::as_str).collect(), l.gaps.iter().map(String::as_str).collect()))
             .collect();
-        assert_eq!(levels, [(1, vec![], vec![]), (2, vec!["b", "a"], vec![]), (3, vec!["c"], vec!["chua-co"]), (6, vec![], vec![])]);
-        assert_eq!(pa.learning_path[2].id, "3-van-dung-lam-the-nao");
+        assert_eq!(
+            stages,
+            [
+                ("PA là gì", Some(1), vec![], vec![]),
+                ("Vì sao giá chạy", Some(2), vec!["b", "a"], vec![]),
+                ("Làm thế nào", Some(3), vec!["c"], vec!["chua-co"]),
+                ("Đọc thêm", None, vec!["a"], vec![]),
+                ("6. Sáng tạo", Some(6), vec![], vec![]),
+            ]
+        );
+        assert_eq!(pa.learning_path[2].id, "lam-the-nao");
         // Thứ tự đọc theo lộ trình (không theo lần nhắc đầu), tài liệu gốc ngoài lộ trình xếp cuối.
         assert_eq!(kb.reading_order(pa, true).iter().map(|n| n.slug.as_str()).collect::<Vec<_>>(), ["b", "a", "c", "sach"]);
-        assert_eq!(kb.role_label(kb.get("a").unwrap()), "Hiểu · Bài 2/4");
+        assert_eq!(kb.role_label(kb.get("a").unwrap()), "Chặng 2 · Bài 2/4");
         assert_eq!(kb.role_label(kb.get("sach").unwrap()), "Tài liệu gốc · 4/4");
         let p = kb.place(kb.get("c").unwrap(), true).unwrap();
-        assert_eq!((p.level, p.prev.map(|n| n.slug.as_str()), p.next.map(|n| n.slug.as_str())), (Some(3), Some("a"), Some("sach")));
-        assert!(kb.issues.iter().any(|i| i.message.contains("Đọc thêm") && i.level == Level::Warning));
+        assert_eq!((p.stage.map(|(k, _)| k), p.prev.map(|n| n.slug.as_str()), p.next.map(|n| n.slug.as_str())), (Some(3), Some("a"), Some("sach")));
+        let warns: Vec<&str> = kb.issues.iter().filter(|i| i.level == Level::Warning).map(|i| i.message.as_str()).collect();
+        assert!(warns.iter().any(|m| m.contains("\"### Đọc thêm\" chưa ghi cấp")), "{warns:?}");
+        assert!(warns.iter().any(|m| m.contains("\"### 6. Sáng tạo\" ghi tên cấp")), "{warns:?}");
+        assert!(!warns.iter().any(|m| m.contains("PA là gì") || m.contains("Vì sao giá chạy") || m.contains("Làm thế nào")));
 
         let articles = Articles::build(&[], &kb, true);
         let site = Site::new(Loaded { config: Config::default(), config_error: None, kb, articles, figures: Default::default() }, "/Repo", None, false)
             .into_review(Review { repo: Some("chu/kho".into()), branch: Some("main".into()) });
         let topic_page = String::from_utf8(site.render("duyet/notes/pa/").unwrap().body).unwrap();
-        // Chỉ các cấp chủ đề dùng (1, 2, 3, 6) — không bắt đủ 6 cấp; cấp không có bài con thì viết ngay trong bài.
-        assert!(topic_page.contains("Lộ trình học · 4 cấp"), "{topic_page}");
-        assert!(!topic_page.contains("<span class=\"ladder-num\">Cấp 4</span>"));
-        assert!(topic_page.contains("href=\"#2-hieu\""));
+        // Thẻ lộ trình gọi chặng bằng tiêu đề, không hiện tên cấp Bloom (người dùng dặn 2026-11-29).
+        assert!(topic_page.contains("<h2>Lộ trình học</h2>"), "{topic_page}");
+        assert!(topic_page.contains("<strong>Vì sao giá chạy</strong>") && topic_page.contains("href=\"#vi-sao-gia-chay\""));
+        assert!(!topic_page.contains("Cấp 2") && !topic_page.contains(">Hiểu<") && !topic_page.contains("ladder-num\">Cấp"));
         assert!(topic_page.contains("1 bài còn thiếu"));
         assert!(topic_page.contains("Ngay trong bài này"));
-        assert!(topic_page.contains("lộ trình học</a> tới cấp Sáng tạo."));
+        assert!(topic_page.contains("lộ trình học</a> (5 chặng)."));
         let b = String::from_utf8(site.render("duyet/notes/b/").unwrap().body).unwrap();
-        assert!(b.contains("Cấp 2 · <strong>Hiểu</strong>"));
-        assert!(b.contains("← Bài trước · Biết") && b.contains("Bài tiếp · Hiểu →"));
+        assert!(b.contains("Bài <strong>1/4</strong> trong lộ trình") && b.contains("#vi-sao-gia-chay\">Vì sao giá chạy</a>"), "{b}");
+        assert!(b.contains("← Bài giới thiệu") && b.contains("Bài tiếp →"));
+        assert!(!b.contains("Hiểu"));
         let sach = String::from_utf8(site.render("duyet/notes/sach/").unwrap().body).unwrap();
         assert!(sach.contains("Hết lộ trình"));
     }
 
     #[test]
     fn mau_chu_de_chi_co_cap_bat_dau() {
-        // Mẫu chủ đề chỉ bật Biết + Hiểu; cấp 3–6 nằm trong chú thích nên không được đọc (không ép đủ 6 cấp).
+        // Mẫu chủ đề chỉ bật hai chặng (Biết + Hiểu); chặng 3–6 nằm trong chú thích nên không được đọc (không ép đủ 6 cấp).
         let tpl = include_str!("../knowledge/_templates/topic.md");
         let body = tpl.splitn(3, "---").nth(2).unwrap();
         let files = vec![FileEntry {
@@ -1484,9 +1490,16 @@ mod tests {
             raw: format!("---\ntitle: Mẫu\ntype: topic\nsummary: Mẫu.\nstatus: draft\ncreated: 2026-01-01\n---\n{body}"),
         }];
         let kb = Kb::build(&files, true);
-        let levels: Vec<usize> = kb.get("mau").unwrap().learning_path.iter().map(|l| l.level).collect();
-        assert_eq!(levels, [1, 2]);
-        assert!(!kb.issues.iter().any(|i| i.message.contains("Lộ trình học: \"###")), "không có cảnh báo tiêu đề cấp lạ");
+        let levels: Vec<Option<usize>> = kb.get("mau").unwrap().learning_path.iter().map(|l| l.level).collect();
+        assert_eq!(levels, [Some(1), Some(2)]);
+        assert!(!kb.issues.iter().any(|i| i.message.contains("Lộ trình học:")), "không có cảnh báo về chặng");
+        // Chú thích hướng dẫn trong mẫu không lọt ra trang.
+        let articles = Articles::build(&[], &kb, true);
+        let site = Site::new(Loaded { config: Config::default(), config_error: None, kb, articles, figures: Default::default() }, "/Repo", None, false)
+            .into_review(Review { repo: Some("chu/kho".into()), branch: Some("main".into()) });
+        let page = String::from_utf8(site.render("duyet/notes/mau/").unwrap().body).unwrap();
+        let visible = regex::Regex::new(r"(?s)<!--.*?-->").unwrap().replace_all(&page, "").to_string();
+        assert!(page.contains("Mở mỗi chặng") && !visible.contains("Mở mỗi chặng") && !visible.contains("tên cấp:"), "{visible}");
     }
 
     #[test]
@@ -1495,8 +1508,8 @@ mod tests {
             path: path.into(),
             raw: format!("---\ntitle: {title}\ntype: {kind}\nsummary: Mẫu.\nstatus: draft\ncreated: 2026-01-01\n---\n{body}\n"),
         };
-        let topic = "Giới thiệu.\n\n## Lộ trình học\n\n### 1. Biết\n\nTrên.\n\n### 2. Hiểu\n\n- [[du]]\n- [[thieu]]\n\n\
-            ### 3. Vận dụng\n\n- [[nua]]\n\n### 5. Đánh giá\n\n- [[danh-gia]]\n";
+        let topic = "Giới thiệu.\n\n## Lộ trình học\n\n### Là gì\n<!-- cấp 1 · Biết -->\n\nTrên.\n\n### Vì sao\n<!-- cấp 2 · Hiểu -->\n\n- [[du]]\n- [[thieu]]\n\n\
+            ### Làm thế nào\n<!-- cấp 3 · Vận dụng -->\n\n- [[nua]]\n\n### Có hiệu quả không\n<!-- cấp 5 · Đánh giá -->\n\n- [[danh-gia]]\n";
         let full = "D là gì.\n\n## Mục tiêu bài học\n\n- Nêu được D\n\n## Bài tập\n\n### Câu 1: D là gì?\n\n**Đáp án:** D là …\n\n### Câu 2\n\nĐề.\n";
         let files = vec![
             note("knowledge/_inbox/chu-de.md", "Chủ đề", "topic", topic),

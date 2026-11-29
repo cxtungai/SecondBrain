@@ -161,7 +161,7 @@ Trang Second Brain (2026-11-26) làm theo đúng thứ tự trên:
 
 ### Trang tri thức mới nên làm bước nào trước?
 
-Làm nền kỹ thuật và đăng ký Search Console trước, vì trang chưa được lập chỉ mục thì không thể xuất hiện, kể cả trong AI Overviews (Nguồn [1]). Sau đó dồn sức vào nội dung đã kiểm chứng: Google xem đây là yếu tố ảnh hưởng lâu dài nhất (Nguồn [1]).
+Làm nền kỹ thuật và đăng ký Search Console trước, vì trang chưa được lập chỉ mục thì không thể xuất hiện, kể cả trong AI Overviews. Sau đó dồn sức vào nội dung đã kiểm chứng: Google xem đây là yếu tố ảnh hưởng lâu dài nhất (Nguồn [1]).
 
 ### Có cần làm gì riêng để xuất hiện trong AI Overviews không?
 

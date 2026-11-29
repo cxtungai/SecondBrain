@@ -104,7 +104,7 @@ research:
 
 **Price action** (hành động giá) là phương pháp đọc thị trường và ra quyết định giao dịch dựa trên chính diễn biến của giá: giá đang có xu hướng hay đi ngang, phản ứng thế nào ở các vùng giá quan trọng, và từng thanh giá cho thấy bên mua hay bên bán đang kiểm soát (Nguồn [1][2]). Theo Al Brooks, tác giả hệ thống hoá price action hiện đại, price action là bất kỳ cách thể hiện nào của chuyển động giá; người giao dịch nên đọc chính giá thay vì phủ chỉ báo lên biểu đồ (Nguồn [4]). Đây là một nhánh của [[phan-tich-ky-thuat|phân tích kỹ thuật]].
 
-> Ghi chú này chỉ cung cấp kiến thức, **không phải khuyến nghị đầu tư**. Giao dịch ngắn hạn có rủi ro mất vốn rất cao; xem cấp 5 "Đánh giá" trong phần Lộ trình học.
+> Ghi chú này chỉ cung cấp kiến thức, **không phải khuyến nghị đầu tư**. Giao dịch ngắn hạn có rủi ro mất vốn rất cao; xem chặng "Phương pháp hiệu quả tới đâu, giới hạn ở đâu" trong phần Lộ trình học.
 
 ## Tổng quan
 
@@ -113,7 +113,7 @@ research:
 | Truyền thống | Tài liệu gốc đã đọc | Đóng góp cho price action |
 | --- | --- | --- |
 | **Lý thuyết Dow** | Hamilton, *The Stock Market Barometer* (1922), có trích xã luận của Dow | Giá phản ánh hiểu biết của cả thị trường; ba cấp chuyển động; "đường đi ngang" là tích luỹ hoặc phân phối (Nguồn [5]) |
-| **Wyckoff** | *Studies in Tape Reading* (1910), *How I Trade and Invest in Stocks and Bonds* (1922) | Đọc giá và khối lượng để biết bên lớn đang gom hay xả hàng; mỗi chiến dịch giá đi qua ba giai đoạn gom hàng – đẩy giá – xả hàng; giao dịch thuận xu hướng, luôn có dừng lỗ (Nguồn [6], Nguồn [7] tr. 39, 48). Bản đồ sách 1922: [[wyckoff-how-i-trade-and-invest]] |
+| **Wyckoff** | *Studies in Tape Reading* (1910), *How I Trade and Invest in Stocks and Bonds* (1922) | Đọc giá và khối lượng để biết bên lớn đang gom hay xả hàng; mỗi chiến dịch giá đi qua ba giai đoạn gom hàng – đẩy giá – xả hàng; giao dịch thuận xu hướng, luôn có dừng lỗ (Nguồn [6]) (Nguồn [7], tr. 39, 48). Bản đồ sách 1922: [[wyckoff-how-i-trade-and-invest]] |
 | **Nến Nhật** | Nison, chương 1 *Japanese Candlestick Charting Techniques* (bản tiếng Đức) | Cách vẽ giá cho thấy ngay bên thắng trong từng phiên, kết hợp với công cụ phương Tây (Nguồn [8]) |
 
 Al Brooks (từ 2009) hệ thống hoá các ý trên thành cách đọc **từng thanh giá**, thường trên biểu đồ nến 5 phút (Nguồn [1][2]).
@@ -124,7 +124,7 @@ Al Brooks (từ 2009) hệ thống hoá các ý trên thành cách đọc **từ
 2. **Giá phản ánh hiểu biết của cả thị trường, kể cả về tương lai.** Theo Hamilton, chuyển động giá thể hiện tổng hiểu biết của Phố Wall, nhất là về những gì sắp xảy ra. Tin đã biết là tin đã được tính vào giá (Nguồn [5]). Vì vậy người theo price action đọc phản ứng của giá, thay vì tự đoán tin tức.
 3. **Thị trường luân phiên giữa xu hướng và đi ngang, lồng vào nhau ở mọi khung thời gian.** Mọi xu hướng chứa những vùng đi ngang nhỏ hơn; mọi vùng đi ngang chứa những xu hướng nhỏ hơn. Phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn (Nguồn [2]). Lý thuyết Dow đã chia chuyển động giá thành ba cấp diễn ra đồng thời: chính, thứ cấp và hằng ngày (Nguồn [5]).
 4. **Xu hướng là yếu tố chính.** Wyckoff đặt nguyên tắc đầu tiên của mình là "yếu tố chính là xu hướng": thuận xu hướng thì cơ hội thành công gấp ba, bốn lần đi ngược nó (Nguồn [7], tr. 48). Ông kể đã rút ra điều này từ lúc mới vào nghề: trong các điều kiện kỹ thuật, yếu tố quan trọng nhất là xu hướng của thị trường (Nguồn [7], tr. 19). Brooks cũng cho rằng xu hướng có quán tính và phần lớn nỗ lực đảo chiều thất bại. Ông nêu con số khoảng 80% như một ước tính từ kinh nghiệm (Nguồn [4]).
-5. **Mọi thứ là xác suất và chủ quan; lợi thế luôn nhỏ.** Brooks gọi những gì ông viết là "nguyên tắc" chứ không phải "quy tắc": giao dịch là chủ quan, lợi thế nhỏ và nhanh mất, vì đây là trò chơi tổng bằng không với những người chơi rất giỏi (Nguồn [3]). Ông dùng các từ "thường", "có lẽ" cho những điều chỉ đúng khoảng 60% số lần (Nguồn [2]). Ông cũng nhắc rằng nếu mức lời bằng mức lỗ thì phải thắng trên 60% số lệnh mới đáng làm (Nguồn [2]).
+5. **Mọi thứ là xác suất và chủ quan; lợi thế luôn nhỏ.** Brooks gọi những gì ông viết là "nguyên tắc" chứ không phải "quy tắc": giao dịch là chủ quan, lợi thế nhỏ và nhanh mất, vì đây là trò chơi tổng bằng không với những người chơi rất giỏi (Nguồn [3]). Ông dùng các từ "thường", "có lẽ" cho những điều chỉ đúng khoảng 60% số lần. Ông cũng nhắc rằng nếu mức lời bằng mức lỗ thì phải thắng trên 60% số lệnh mới đáng làm (Nguồn [2]).
 
 ### Bốn thứ người giao dịch price action đọc
 
@@ -154,40 +154,45 @@ Chỉ báo là phép tính từ giá, nên luôn đi sau giá. Brooks cho rằng
 
 ## Lộ trình học
 
-Price action là một phương pháp giao dịch bằng tiền thật, có nhiều trường phái và hiệu quả còn tranh cãi, nên lộ trình đi đủ 6 cấp, từ biết tới tự xây cách làm. Mỗi cấp trả lời một câu hỏi và dựa trên cấp trước nó. Cấp nào nội dung ngắn thì viết ngay dưới tiêu đề cấp, không tách bài riêng.
+Price action là một phương pháp giao dịch bằng tiền thật, có nhiều trường phái và hiệu quả còn tranh cãi. Vì vậy lộ trình không dừng ở hiểu và làm được, mà đi tiếp tới so sánh các trường phái, xem bằng chứng về hiệu quả, rồi mới tới tự xây cách làm. Mỗi chặng dựa trên chặng trước. Chặng nào nội dung ngắn thì viết ngay ở đây, không tách bài riêng.
 
-### 1. Biết — price action là gì
+### Price action là gì
+<!-- cấp 1 · Biết -->
 
 Phần **Tổng quan** của bài này trả lời câu hỏi đầu tiên: price action là gì, bắt nguồn từ đâu, dựa trên nguyên lý nào và đọc những gì trên biểu đồ.
 
-### 2. Hiểu — vì sao giá chuyển động như vậy
+### Vì sao giá chuyển động như vậy
+<!-- cấp 2 · Hiểu -->
 
-Cấp Hiểu giải thích từng thành phần mà price action đọc: chúng là gì, hình thành ra sao và vì sao có ý nghĩa. Mỗi bài có mục tiêu và bài tập tự kiểm tra.
+Các bài dưới đây giải thích từng thành phần mà price action đọc: chúng là gì, hình thành ra sao và vì sao có ý nghĩa. Mỗi bài có mục tiêu và bài tập tự kiểm tra.
 
 - [[xu-huong-gia]]: xu hướng tăng, giảm, đi ngang theo lý thuyết Dow và Brooks.
 - [[ho-tro-va-khang-cu]]: vùng giá nơi đà giảm hoặc đà tăng thường dừng lại.
 - [[bieu-do-nen-nhat]]: cách đọc thân và bóng nến.
 
-### 3. Vận dụng — từ biểu đồ tới một lệnh cụ thể
+### Từ biểu đồ tới một lệnh cụ thể
+<!-- cấp 3 · Vận dụng -->
 
-Cấp Vận dụng đưa các thành phần vào một lệnh: nhận ra tín hiệu, chọn loại lệnh, vào lệnh, đặt dừng lỗ, tính khối lượng và quản lý lệnh.
+Các bài dưới đây đưa những thành phần đó vào một lệnh: nhận ra tín hiệu, chọn loại lệnh, vào lệnh, đặt dừng lỗ, tính khối lượng và quản lý lệnh.
 
 - [[mau-hinh-nen]]: các mô hình nến và cách đánh giá thanh tín hiệu.
 - [[cac-loai-lenh-giao-dich]]: lệnh thị trường, lệnh giới hạn, lệnh dừng; các loại lệnh trên sàn HOSE.
 - [[quy-trinh-giao-dich-price-action]]: các bước từ đọc bối cảnh tới quản lý lệnh.
 - [[quan-ly-rui-ro-giao-dich]]: quy tắc 2%, cách tính khối lượng lệnh, giới hạn một chuỗi lệnh thua.
 
-### 4. Phân tích, tổng hợp — ghép nhiều yếu tố thành một nhận định
+### Ghép nhiều yếu tố thành một nhận định
+<!-- cấp 4 · Phân tích, tổng hợp -->
 
-Cấp Phân tích, tổng hợp so sánh các trường phái và ghép nhận định trên nhiều khung thời gian. Bảng "Nguồn gốc" ở phần Tổng quan là bản so sánh tóm tắt.
+Chặng này so sánh các trường phái và ghép nhận định trên nhiều khung thời gian. Bảng "Nguồn gốc" ở phần Tổng quan là bản so sánh tóm tắt.
 
 - [[so-sanh-cac-truong-phai-price-action]]: Dow, Wyckoff, nến Nhật và Brooks giống và khác nhau ở đâu; một hiện tượng, bốn cách gọi.
 
 **Đọc nhiều khung thời gian cùng lúc.** Lý thuyết Dow chia chuyển động giá thành ba cấp diễn ra đồng thời: chính, thứ cấp và hằng ngày (Nguồn [5]). Wyckoff xét xu hướng dài hạn của cả thị trường trước tiên, gọi nó là "chiếc la bàn", và để vị trí của cổ phiếu trong sóng 30–60 ngày xuống cuối cùng (Nguồn [7], tr. 90–92). Brooks cho rằng phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn (Nguồn [2]). Ghép ba ý này lại (tổng hợp của kho): xác định xu hướng ở khung lớn trước, rồi mới tìm điểm vào ở khung nhỏ hơn.
 
-### 5. Đánh giá — phương pháp hiệu quả tới đâu, giới hạn ở đâu
+### Phương pháp hiệu quả tới đâu, giới hạn ở đâu
+<!-- cấp 5 · Đánh giá -->
 
-Cấp Đánh giá nhìn price action bằng bằng chứng và giới hạn của chính nó, trước khi dùng bằng tiền thật.
+Chặng này nhìn price action bằng bằng chứng và giới hạn của chính nó, trước khi dùng bằng tiền thật.
 
 **Hạn chế của phương pháp:**
 
@@ -201,14 +206,15 @@ Cấp Đánh giá nhìn price action bằng bằng chứng và giới hạn củ
 - [[ty-le-nha-giao-dich-ca-nhan-thua-lo]]: phần lớn người giao dịch cá nhân ngắn hạn thua lỗ. Ở Việt Nam, Ngân hàng Nhà nước chưa cấp phép cho sàn forex nào; chi tiết trong ghi chú này.
 - [[kiem-chung-phuong-phap-giao-dich]]: vì sao kết quả kiểm thử quá khứ đẹp chưa chứng minh được gì, và các bước tự kiểm chứng trước khi dùng tiền thật.
 
-### 6. Sáng tạo — kết hợp price action với phương pháp khác
+### Kết hợp price action với phương pháp khác
+<!-- cấp 6 · Sáng tạo -->
 
-Cấp Sáng tạo là ghép price action với cách làm khác và tự xây cách làm của riêng mình. Ở đây chỉ ghi những cách kết hợp mà chính tác giả gốc đã viết ra, không tự nghĩ chiến lược mới.
+Chặng cuối là ghép price action với cách làm khác và tự xây cách làm của riêng mình. Ở đây chỉ ghi những cách kết hợp mà chính tác giả gốc đã viết ra, không tự nghĩ chiến lược mới.
 
 - **Giá cùng khối lượng.** Wyckoff đọc giá cùng khối lượng trên băng giá để biết bên lớn đang gom hay đang xả hàng (Nguồn [6]).
 - **Kỹ thuật cùng nền tảng doanh nghiệp.** Wyckoff xét theo thứ tự: xu hướng thị trường, ngành, công ty, ban lãnh đạo, tài chính, rồi mới tới vị trí kỹ thuật của cổ phiếu (Nguồn [7], tr. 90–92). Ông ví doanh nghiệp tốt như cỗ máy ô tô, còn vị thế kỹ thuật là tia lửa điện quyết định *khi nào* mua (Nguồn [7], tr. 178–179).
 - **Nến Nhật cùng công cụ phương Tây.** Nison dành nửa sau cuốn sách của mình cho việc kết hợp nến với các công cụ phân tích phương Tây (Nguồn [8]); phần này kho chưa đọc được.
-- **Tự xây cách làm của mình.** Wyckoff tự đặt sáu nguyên tắc giao dịch cho bản thân và khuyên tập trên giấy hai, ba năm trước khi giao dịch thật (Nguồn [7], tr. 17–18, 48–50). Một cách làm riêng cần đủ ba phần đã có trong lộ trình (tổng hợp của kho): quy trình vào lệnh và quản lý rủi ro ở cấp Vận dụng, cách tự kiểm chứng ở cấp Đánh giá.
+- **Tự xây cách làm của mình.** Wyckoff tự đặt sáu nguyên tắc giao dịch cho bản thân và khuyên tập trên giấy hai, ba năm trước khi giao dịch thật (Nguồn [7], tr. 17–18, 48–50). Một cách làm riêng cần đủ ba phần đã có ở các chặng trước (tổng hợp của kho): quy trình vào lệnh, quản lý rủi ro, và cách tự kiểm chứng.
 
 ## Tài liệu gốc
 
@@ -220,7 +226,7 @@ Bản đồ từng cuốn sách gốc đã đọc trọn: ý cốt lõi, quy t�
 
 - **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba); nửa sau *Studies in Tape Reading* (1910) của Wyckoff và các chương XI–XXII sách của Hamilton; sách gốc của Nison phần mô hình nến; sách của Schabacker (1932) và Edwards & Magee (1948) về mẫu hình cổ điển.
 - Chưa có tài liệu price action viết riêng cho cổ phiếu Việt Nam (biên độ trần/sàn, chu kỳ thanh toán).
-- **Cấp Phân tích và Sáng tạo còn mỏng:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (đọc nhiều khung thời gian), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
+- **Phần ghép nhiều khung thời gian và phần kết hợp phương pháp còn mỏng:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (đọc nhiều khung thời gian), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
 
 ## Câu hỏi thường gặp
 

@@ -84,7 +84,7 @@ research:
 
 ## Mục đích
 
-**Quản lý rủi ro** trong giao dịch là quyết định trước mỗi lệnh được phép mất bao nhiêu tiền, rồi tính khối lượng lệnh từ con số đó, để không một lệnh hay một chuỗi lệnh xấu nào làm hỏng tài khoản. Alexander Elder gọi quy tắc 2% và quy tắc 6% là "hai trụ cột" của quản lý vốn: quy tắc 2% chống một khoản lỗ thảm hoạ (ông ví là "cá mập cắn"), quy tắc 6% chống một chuỗi lệnh xấu (ông ví là "cá piranha cắn") (Nguồn [1]). Ông ví quản lý rủi ro như dây an toàn của người đi trên dây: nó cứu mạng bạn khi trượt chân (Nguồn [1]).
+**Quản lý rủi ro** trong giao dịch là quyết định trước mỗi lệnh được phép mất bao nhiêu tiền, rồi tính khối lượng lệnh từ con số đó, để không một lệnh hay một chuỗi lệnh xấu nào làm hỏng tài khoản. Alexander Elder gọi quy tắc 2% và quy tắc 6% là "hai trụ cột" của quản lý vốn: quy tắc 2% chống một khoản lỗ thảm hoạ (ông ví là "cá mập cắn"), quy tắc 6% chống một chuỗi lệnh xấu (ông ví là "cá piranha cắn"). Ông ví quản lý rủi ro như dây an toàn của người đi trên dây: nó cứu mạng bạn khi trượt chân (Nguồn [1]).
 
 ## Mục tiêu bài học
 
@@ -116,7 +116,7 @@ Ví dụ của Elder: tài khoản 100.000 USD, mua cổ phiếu giá 40 USD, d�
 
 ### Bước 4 — Giới hạn một chuỗi lệnh xấu: quy tắc 6%
 
-Quy tắc 2% chỉ giới hạn từng lệnh. Theo Elder, quy tắc 6% bảo vệ tài khoản khỏi thiệt hại của **một chuỗi lệnh xấu**: nó buộc bạn lùi lại khi thua lỗ bắt đầu dồn lên, ngược với điều phần lớn người giao dịch làm là giao dịch cuống cuồng hơn để gỡ (Nguồn [2]). Ông dặn áp dụng quy tắc này **trước khi** vào lệnh, để biết mình còn chịu thêm rủi ro của một lệnh mới hay không (Nguồn [2]). Theo tên quy tắc, mức giới hạn là 6% tài khoản; cách tính cụ thể nằm ở phần sách chưa đọc được (xem "Câu hỏi còn mở").
+Quy tắc 2% chỉ giới hạn từng lệnh. Theo Elder, quy tắc 6% bảo vệ tài khoản khỏi thiệt hại của **một chuỗi lệnh xấu**: nó buộc bạn lùi lại khi thua lỗ bắt đầu dồn lên, ngược với điều phần lớn người giao dịch làm là giao dịch cuống cuồng hơn để gỡ. Ông dặn áp dụng quy tắc này **trước khi** vào lệnh, để biết mình còn chịu thêm rủi ro của một lệnh mới hay không (Nguồn [2]). Theo tên quy tắc, mức giới hạn là 6% tài khoản; cách tính cụ thể nằm ở phần sách chưa đọc được (xem "Câu hỏi còn mở").
 
 ### Bước 5 — Hiểu toán học của thua lỗ
 
@@ -161,25 +161,25 @@ Tài khoản giao dịch 150 triệu đồng, bạn theo quy tắc 2%. Bạn đ�
 
 **Gợi ý:** Tính số tiền tối đa được mất trước, rồi chia cho rủi ro mỗi cổ phiếu.
 
-**Đáp án:** Rủi ro tối đa: 150 triệu × 2% = **3 triệu đồng** (Nguồn [1]). Rủi ro mỗi cổ phiếu: 40.000 − 38.500 = 1.500 đồng. Khối lượng tối đa: 3.000.000 ÷ 1.500 = **2.000 cổ phiếu**.
+**Đáp án:** Rủi ro tối đa: 150 triệu × 2% = **3 triệu đồng**. Rủi ro mỗi cổ phiếu: 40.000 − 38.500 = 1.500 đồng. Khối lượng tối đa: 3.000.000 ÷ 1.500 = **2.000 cổ phiếu**.
 
 ### Câu 2: Gỡ lại một khoản lỗ
 
 Tài khoản mất 25%. Phải lãi bao nhiêu phần trăm trên phần còn lại mới hoà vốn? Theo Elder, mất một phần ba vốn thì sao?
 
-**Đáp án:** Mất 25% thì cần lãi 25 ÷ 75 ≈ **33,3%**. Mất một phần ba thì cần lãi **50%** trên phần còn lại, đúng ví dụ của Elder (Nguồn [1]). Lỗ càng lớn, mức lãi cần để gỡ càng tăng nhanh.
+**Đáp án:** Mất 25% thì cần lãi 25 ÷ 75 ≈ **33,3%**. Mất một phần ba thì cần lãi **50%** trên phần còn lại, đúng ví dụ của Elder. Lỗ càng lớn, mức lãi cần để gỡ càng tăng nhanh.
 
 ### Câu 3: Sau một chuỗi lệnh thua
 
 Bạn vừa thua ba lệnh liên tiếp, mỗi lệnh khoảng 2% tài khoản, và đang muốn vào ngay lệnh thứ tư để gỡ. Theo quy tắc 6% của Elder, nên làm gì? Vì sao?
 
-**Đáp án:** **Lùi lại, không vào thêm lệnh.** Quy tắc 6% được đặt ra để chặn thiệt hại của một chuỗi lệnh xấu, buộc người giao dịch lùi lại khi thua lỗ dồn lên. Elder chỉ ra rằng phần lớn người giao dịch làm ngược lại: giao dịch cuống cuồng và tự đào hố sâu hơn (Nguồn [2]).
+**Đáp án:** **Lùi lại, không vào thêm lệnh.** Quy tắc 6% được đặt ra để chặn thiệt hại của một chuỗi lệnh xấu, buộc người giao dịch lùi lại khi thua lỗ dồn lên. Elder chỉ ra rằng phần lớn người giao dịch làm ngược lại: giao dịch cuống cuồng và tự đào hố sâu hơn.
 
 ### Câu 4: Kéo dừng lỗ để mua được nhiều hơn
 
 Ở câu 1, bạn muốn mua 6.000 cổ phiếu nên dời dừng lỗ từ 38.500 lên 39.500 (rủi ro chỉ còn 500 đồng mỗi cổ phiếu). Cách làm này có ổn không?
 
-**Đáp án:** **Không.** Mức dừng lỗ phải đặt ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai, rồi mới tính khối lượng từ đó; ví dụ của Elder cũng chọn mức dừng lỗ trước rồi mới chia ra khối lượng (Nguồn [1]). Dời dừng lỗ sát lại chỉ để mua nhiều hơn dễ bị quét ra trước khi giá chạy đúng hướng, như ví dụ Brooks kể (Nguồn [7]).
+**Đáp án:** **Không.** Mức dừng lỗ phải đặt ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai, rồi mới tính khối lượng từ đó; ví dụ của Elder cũng chọn mức dừng lỗ trước rồi mới chia ra khối lượng. Dời dừng lỗ sát lại chỉ để mua nhiều hơn dễ bị quét ra trước khi giá chạy đúng hướng, như ví dụ Brooks kể.
 
 ## Câu hỏi còn mở
 

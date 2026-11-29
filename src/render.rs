@@ -91,7 +91,7 @@ pub fn extract_faq(markdown: &str) -> Vec<Faq> {
                         }
                     } else if in_faq {
                         if let Some(c) = current {
-                            let text = markdown_to_plain(&markdown[range.clone()]);
+                            let text = markdown_to_plain(&strip_citations(&markdown[range.clone()]));
                             let a = &mut faq[c].answer;
                             if !a.is_empty() {
                                 a.push(' ');
@@ -331,6 +331,41 @@ fn learning_blocks(mut events: Vec<Event<'_>>) -> Vec<Event<'_>> {
     out
 }
 
+/// Chỗ dẫn nguồn trong bài: "(Nguồn [2])", "(Nguồn [1][3])", "(Nguồn [7], tr. 90–92)".
+/// Nhóm 1: các số; nhóm 2: vị trí trong tài liệu (trang, mục, bảng), có thể trống.
+pub static CITATION_GROUP: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"[ \t]*\(Nguồn\s+((?:\[\d{1,2}\][ \t]*,?[ \t]*)+)(?:,?[ \t]*([^()\n]*?))?\)").unwrap());
+static CITE_NUM: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[(\d{1,2})\]").unwrap());
+
+/// Người dùng dặn (2026-11-29): "(Nguồn [n])" chen giữa câu làm bài khó đọc, đọc không liền mạch.
+/// Trên trang web, chỗ dẫn nguồn thành số nhỏ trên dòng ("[2]", như Wikipedia), bấm xem nguồn ngay tại chỗ
+/// (`assets/app.js`); không có JavaScript thì nhảy tới mục "Nguồn tham khảo". File .md và bản cho AI giữ nguyên chữ.
+fn citations_to_html(text: &str) -> String {
+    CITATION_GROUP
+        .replace_all(text, |c: &regex::Captures| {
+            let loc = c.get(2).map(|m| m.as_str().trim().trim_end_matches(',').trim()).unwrap_or("");
+            let links: String = CITE_NUM
+                .captures_iter(&c[1])
+                .map(|n| {
+                    let n = &n[1];
+                    let (data, title) = if loc.is_empty() {
+                        (String::new(), format!("Nguồn {n}"))
+                    } else {
+                        (format!(" data-loc=\"{}\"", escape_html(loc)), format!("Nguồn {n}, {}", escape_html(loc)))
+                    };
+                    format!("<a href=\"#nguon-{n}\" data-cite=\"{n}\"{data} title=\"{title}\">[{n}]</a>")
+                })
+                .collect();
+            format!("<sup class=\"cite\">{links}</sup>")
+        })
+        .to_string()
+}
+
+/// Bỏ chỗ dẫn nguồn khỏi một đoạn chữ thuần (vd. câu trả lời FAQ đưa cho Google, nơi số nguồn không có nghĩa).
+pub fn strip_citations(text: &str) -> String {
+    CITATION_GROUP.replace_all(text, "").to_string()
+}
+
 /// Render markdown của ghi chú/bài viết sang HTML.
 /// `resolve(đích, heading)` trả về đích liên kết; `gap_href(đích)` cho liên kết tới ghi chú chưa có.
 pub fn render_html(
@@ -339,10 +374,12 @@ pub fn render_html(
     gap_href: &dyn Fn(&str) -> String,
 ) -> String {
     let ids: Vec<String> = all_headings(markdown).into_iter().map(|h| h.id).collect();
-    // Đổi wikilink (ngoài code) thành thẻ <a> trước khi parse.
+    // Đổi chỗ dẫn nguồn và wikilink (ngoài code) thành thẻ HTML trước khi parse. Nguồn trước,
+    // để chữ trong tooltip của wikilink không bị đổi.
     let pre = map_outside_code(markdown, |text| {
+        let text = citations_to_html(text);
         WIKILINK
-            .replace_all(text, |c: &regex::Captures| {
+            .replace_all(&text, |c: &regex::Captures| {
                 let target = c[1].trim();
                 let heading = c.get(2).map(|m| m.as_str().trim());
                 let label = c.get(3).map(|m| m.as_str().trim());
@@ -451,6 +488,20 @@ pub fn to_portable_markdown(markdown: &str, resolve: &dyn Fn(&str) -> Option<(St
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn nguon_thanh_so_nho() {
+        let md = "A đúng (Nguồn [2]). B đúng (Nguồn [1][3]). C (Nguồn [7], tr. 90–92). Mã `(Nguồn [4])`.\n\n\
+            ## Câu hỏi thường gặp\n\n### X?\n\nX là Y (Nguồn [2]).\n";
+        let html = render_html(md, &|_, _| None, &|t| t.to_string());
+        assert!(html.contains("A đúng<sup class=\"cite\"><a href=\"#nguon-2\" data-cite=\"2\" title=\"Nguồn 2\">[2]</a></sup>."), "{html}");
+        assert!(html.contains("<a href=\"#nguon-1\" data-cite=\"1\" title=\"Nguồn 1\">[1]</a><a href=\"#nguon-3\""), "{html}");
+        assert!(html.contains("data-cite=\"7\" data-loc=\"tr. 90–92\" title=\"Nguồn 7, tr. 90–92\">[7]</a></sup>."), "{html}");
+        assert!(html.contains("<code>(Nguồn [4])</code>"), "trong code giữ nguyên");
+        assert_eq!(html.matches("(Nguồn [").count(), 1, "chỉ còn chỗ trong code");
+        // Câu trả lời FAQ đưa cho Google bỏ số nguồn (ngoài trang, số không có nghĩa).
+        assert_eq!(extract_faq(md)[0].answer, "X là Y.");
+    }
 
     #[test]
     fn faq_and_headings() {

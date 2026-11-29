@@ -18,9 +18,9 @@
         <span>⏱ ~{{ read_minutes }} phút đọc</span>
         {% if exercises %}<a class="meta-exercises" href="#{{ exercises_id }}">📝 {{ exercises }} bài tập tự kiểm tra</a>{% endif %}
       </div>
-      {% if is_topic and ladder %}<p class="note-role">⭐ <strong>Chủ đề chính</strong> — cấp 1 · Biết: bài giới thiệu. Đọc trước, rồi đi theo <a href="#lo-trinh">lộ trình học</a>{% if ladder|length > 1 %} tới cấp {{ (ladder|last).name }}{% endif %}.</p>
+      {% if is_topic and ladder %}<p class="note-role">⭐ <strong>Chủ đề chính</strong> — bài giới thiệu. Đọc trước, rồi đi theo <a href="#lo-trinh">lộ trình học</a>{% if ladder|length > 1 %} ({{ ladder|length }} chặng){% endif %}.</p>
       {% elif is_topic %}<p class="note-role">⭐ <strong>Chủ đề chính</strong> — bài tổng quan, đọc trước rồi đi theo các bài con bên dưới.</p>
-      {% elif place and place.level %}<p class="note-role">🪜 Cấp {{ place.level }} · <strong>{{ place.level_name }}</strong> — bài {{ place.index }}/{{ place.total }} trong lộ trình <a href="{{ place.topic.url }}">{{ place.topic.title }}</a></p>
+      {% elif place and place.stage %}<p class="note-role">🪜 Bài <strong>{{ place.index }}/{{ place.total }}</strong> trong lộ trình <a href="{{ place.topic.url }}">{{ place.topic.title }}</a> · <a href="{{ place.topic.url }}#{{ place.stage.id }}">{{ place.stage.title }}</a></p>
       {% elif place and c.type == 'source' %}<p class="note-role">📚 <strong>Tài liệu gốc</strong> của chủ đề <a href="{{ place.topic.url }}">{{ place.topic.title }}</a> — bản đồ sách để tra cứu, có số trang.</p>
       {% elif place %}<p class="note-role">📖 Bài con <strong>{{ place.index }}/{{ place.total }}</strong> của chủ đề <a href="{{ place.topic.url }}">{{ place.topic.title }}</a></p>{% endif %}
       <h1>{{ c.title }}</h1>
@@ -49,15 +49,15 @@
 
     {% if ladder %}
     <nav class="ladder card" id="lo-trinh" aria-label="Lộ trình học">
-      <h2>Lộ trình học · {{ ladder|length }} cấp</h2>
+      <h2>Lộ trình học</h2>
       <ol>
         {% for l in ladder %}
         <li class="ladder-step{% if l.empty %} ladder-step--empty{% endif %}">
-          {% if l.id %}<a href="#{{ l.id }}">{% else %}<span>{% endif %}
-            <span class="ladder-num">Cấp {{ l.level }}</span>
-            <strong>{{ l.name }}</strong>
-            <small>{{ l.status }}</small>
-          {% if l.id %}</a>{% else %}</span>{% endif %}
+          <a href="#{{ l.id }}">
+            <span class="ladder-num" aria-hidden="true">{{ l.num }}</span>
+            <span class="ladder-text"><strong>{{ l.title }}</strong>
+            <small>{{ l.status }}</small></span>
+          </a>
         </li>
         {% endfor %}
       </ol>
@@ -83,7 +83,7 @@
       <h2>Nguồn tham khảo</h2>
       <ol class="source-list source-list--full">
         {% for s in sources %}
-        <li>
+        <li id="nguon-{{ loop.index }}">
           {% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.title }}</a>{% else %}<strong>{{ s.title }}</strong>{% endif %}
           {% if s.primary %}<span class="badge badge-primary" title="Do chính người đặt ra / hệ thống hoá khái niệm viết, hoặc văn bản chính thức">📜 Tài liệu gốc</span>{% endif %}
           <span class="src-meta">{{ s.meta }}{% if s.accessed %}{% if s.meta %} · {% endif %}truy cập {{ s.accessed }}{% endif %}</span>
@@ -99,12 +99,12 @@
     <nav class="lesson-nav" aria-label="Bài trước và bài tiếp trong “{{ lesson_nav.topic.title }}”">
       {% set p = lesson_nav.prev %}
       <a class="card lesson-prev" href="{{ p.url }}" data-type="{{ p.type }}">
-        <span class="stat-line">← Bài trước{% if p.level_name %} · {{ p.level_name }}{% endif %}</span>
+        <span class="stat-line">← {% if p.intro %}Bài giới thiệu{% else %}Bài trước{% endif %}</span>
         <strong>{{ p.title }}</strong>
       </a>
       {% if lesson_nav.next %}{% set n = lesson_nav.next %}
       <a class="card lesson-next" href="{{ n.url }}" data-type="{{ n.type }}">
-        <span class="stat-line">Bài tiếp{% if n.level_name %} · {{ n.level_name }}{% endif %} →</span>
+        <span class="stat-line">Bài tiếp →</span>
         <strong>{{ n.title }}</strong>
       </a>
       {% else %}

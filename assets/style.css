@@ -1012,15 +1012,14 @@ mark {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.5rem;
 }
 
-.ladder-step > a,
-.ladder-step > span {
+.ladder-step > a {
   display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
+  align-items: flex-start;
+  gap: 0.6rem;
   height: 100%;
   padding: 0.55rem 0.7rem;
   border: 1px solid var(--border);
@@ -1035,14 +1034,37 @@ mark {
   background: var(--accent-soft);
 }
 
-.ladder-num,
+.ladder-num {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ladder-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.ladder-step strong {
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
 .ladder-step small {
   font-size: 0.8rem;
   color: var(--muted);
 }
 
-.ladder-step--empty > a,
-.ladder-step--empty > span {
+.ladder-step--empty > a {
   border-style: dashed;
   background: transparent;
 }
@@ -1125,7 +1147,7 @@ mark {
 
 @media (max-width: 560px) {
   .ladder ol {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
 
   .lesson-nav {
@@ -1510,3 +1532,67 @@ mark {
 .nen-chu { font-size: 11px; fill: var(--muted); }
 .nen-gia { font-weight: 600; fill: var(--text); }
 .nen-nhan { font-size: 11px; font-weight: 700; fill: var(--accent); }
+
+/* ---------- Số nguồn trong bài: "[2]" nhỏ trên dòng, bấm xem nguồn tại chỗ ---------- */
+.prose sup.cite {
+  font-size: 0.68em;
+  line-height: 0;
+  vertical-align: super;
+  white-space: nowrap;
+  margin-left: 0.08em;
+}
+
+.prose sup.cite a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 0 0.08em;
+  border-radius: 3px;
+}
+
+.prose sup.cite a:hover,
+.prose sup.cite a[aria-expanded="true"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.source-list li {
+  scroll-margin-top: 1rem;
+}
+
+.source-list li:target {
+  background: var(--accent-soft);
+  border-radius: 6px;
+}
+
+.cite-pop {
+  position: absolute;
+  z-index: 50;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.14);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.cite-pop-head {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
+}
+
+.cite-pop-body > * {
+  display: block;
+  margin: 0.15rem 0;
+}
+
+.cite-pop-body .badge {
+  display: inline-block;
+}
+
+.cite-pop-more {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+}

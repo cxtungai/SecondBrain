@@ -79,7 +79,7 @@ pub struct Note {
     pub backlinks: Vec<String>,
     /// Bản nháp này cập nhật cho ghi chú đã đăng nào (slug gốc).
     pub updates: Option<String>,
-    /// Chủ đề: lộ trình học (các cấp chủ đề dùng, tối đa 6) đọc từ mục "## Lộ trình học" (rỗng nếu chưa có).
+    /// Chủ đề: các chặng của lộ trình học, đọc từ mục "## Lộ trình học" (rỗng nếu chưa có).
     #[serde(skip)]
     pub learning_path: Vec<PathLevel>,
 }
@@ -92,7 +92,7 @@ pub fn level_name(level: usize) -> &'static str {
     level.checked_sub(1).and_then(|i| LEVELS.get(i)).copied().unwrap_or("")
 }
 
-/// Cấp (1–6) của một tiêu đề cấp 3 trong mục "Lộ trình học": "2. Hiểu — vì sao…" → 2.
+/// Cấp (1–6) theo tên cấp: "Hiểu", "2 · Hiểu", "2. Hiểu — vì sao…" → 2.
 pub fn level_of_heading(text: &str) -> Option<usize> {
     const KEYS: [(&str, usize); 7] =
         [("biet", 1), ("hieu", 2), ("van-dung", 3), ("phan-tich", 4), ("tong-hop", 4), ("danh-gia", 5), ("sang-tao", 6)];
@@ -101,11 +101,27 @@ pub fn level_of_heading(text: &str) -> Option<usize> {
     KEYS.iter().find(|(k, _)| s == *k || s.starts_with(&format!("{k}-"))).map(|&(_, l)| l)
 }
 
-/// Một cấp trong lộ trình học của chủ đề.
+/// Cấp ghi ẩn cho agent dưới tiêu đề một chặng: `<!-- cấp 2 · Hiểu -->` (hoặc `<!-- cấp: Hiểu -->`).
+/// Người dùng dặn (2026-11-29): sáu cấp chỉ để agent biết viết và cấu trúc tri thức thế nào,
+/// không đưa tên cấp vào tiêu đề người đọc thấy.
+static LEVEL_MARK: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<!--\s*cấp\s*:?\s*(.*?)\s*-->").unwrap());
+static OLD_LEVEL_HEADING: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[1-6]\.\s").unwrap());
+static COMMENT: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
+
+fn level_mark(line: &str) -> Option<usize> {
+    let inner = LEVEL_MARK.captures(line)?.get(1)?.as_str().trim().to_string();
+    match inner.chars().next()?.to_digit(10) {
+        Some(d @ 1..=6) => Some(d as usize),
+        _ => level_of_heading(&inner),
+    }
+}
+
+/// Một chặng trong lộ trình học của chủ đề: một tiêu đề cấp 3 trong mục "## Lộ trình học".
 #[derive(Debug, Clone, Serialize)]
 pub struct PathLevel {
-    pub level: usize,
-    /// Chữ của tiêu đề cấp 3 và id của nó trên trang.
+    /// Cấp Bloom (1–6) ghi ẩn cho agent; `None` nếu chặng chưa ghi cấp.
+    pub level: Option<usize>,
+    /// Chữ của tiêu đề chặng (người đọc thấy) và id của nó trên trang.
     pub heading: String,
     pub id: String,
     /// Bài đã có (slug), theo thứ tự trong mục.
@@ -115,54 +131,77 @@ pub struct PathLevel {
 }
 
 struct RawLevel {
-    level: usize,
+    level: Option<usize>,
     heading: String,
     targets: Vec<String>,
+    /// Tiêu đề kiểu cũ ghi tên cấp ("2. Hiểu — …").
+    old_style: bool,
 }
 
-/// Đọc mục "## Lộ trình học" của chủ đề: mỗi "### <cấp>" cùng các [[liên kết]] bên dưới.
-/// Trả về các cấp và những tiêu đề cấp 3 không khớp cấp nào.
-fn parse_learning_path(body: &str) -> (Vec<RawLevel>, Vec<String>) {
-    let (mut levels, mut unknown): (Vec<RawLevel>, Vec<String>) = (vec![], vec![]);
+/// Đọc mục "## Lộ trình học" của chủ đề: mỗi "### <chặng>" (theo thứ tự viết), cấp ghi ẩn
+/// `<!-- cấp N -->` ngay dưới tiêu đề hoặc trong dòng tiêu đề, cùng các [[liên kết]] của chặng.
+fn parse_learning_path(body: &str) -> Vec<RawLevel> {
+    let mut stages: Vec<RawLevel> = vec![];
     let (mut inside, mut current) = (false, None::<usize>);
-    for line in content_lines(body) {
+    let (mut fence, mut comment) = (false, false);
+    for line in body.lines() {
         let t = line.trim_start();
-        if let Some((hashes, text)) = atx_heading(t) {
-            let text = markdown_to_plain(text);
-            if hashes <= 2 {
-                inside = hashes == 2 && slugify(&text).starts_with("lo-trinh");
-                current = None;
-            } else if inside && hashes == 3 {
-                current = level_of_heading(&text).map(|level| {
-                    levels.push(RawLevel { level, heading: text.clone(), targets: vec![] });
-                    levels.len() - 1
-                });
-                if current.is_none() {
-                    unknown.push(text);
+        if comment {
+            comment = !t.contains("-->");
+            continue;
+        }
+        if t.starts_with("```") || t.starts_with("~~~") {
+            fence = !fence;
+            continue;
+        }
+        if fence {
+            continue;
+        }
+        if t.starts_with("<!--") {
+            // Chú thích một dòng: có thể là dấu cấp của chặng đang đọc. Chú thích nhiều dòng (hướng dẫn trong mẫu) bỏ qua.
+            if !t.contains("-->") {
+                comment = true;
+            } else if let (true, Some(c)) = (inside, current) {
+                if stages[c].level.is_none() {
+                    stages[c].level = level_mark(t);
                 }
             }
             continue;
         }
+        if let Some((hashes, text)) = atx_heading(t) {
+            if hashes <= 2 {
+                inside = hashes == 2 && slugify(&markdown_to_plain(text)).starts_with("lo-trinh");
+                current = None;
+            } else if inside && hashes == 3 {
+                let heading = markdown_to_plain(&COMMENT.replace_all(text, "")).trim().to_string();
+                let old_style = OLD_LEVEL_HEADING.is_match(&heading) && level_of_heading(&heading).is_some();
+                let level = level_mark(text).or_else(|| if old_style { level_of_heading(&heading) } else { None });
+                stages.push(RawLevel { level, heading, targets: vec![], old_style });
+                current = Some(stages.len() - 1);
+            }
+            continue;
+        }
         if let (true, Some(c)) = (inside, current) {
-            levels[c].targets.extend(extract_wikilinks(line).into_iter().map(|w| w.target));
+            stages[c].targets.extend(extract_wikilinks(line).into_iter().map(|w| w.target));
         }
     }
-    (levels, unknown)
+    stages
 }
 
-/// Vị trí của một bài trong lộ trình chủ đề: thứ tự, cấp, bài trước và bài tiếp.
+/// Vị trí của một bài trong lộ trình chủ đề: thứ tự, chặng, bài trước và bài tiếp.
 pub struct Place<'a> {
     pub topic: &'a Note,
     pub index: usize,
     pub total: usize,
-    pub level: Option<usize>,
+    /// Chặng của lộ trình có bài này: số thứ tự (từ 1) và chặng.
+    pub stage: Option<(usize, &'a PathLevel)>,
     pub prev: Option<&'a Note>,
     pub next: Option<&'a Note>,
 }
 
-/// Cấp của một bài trong lộ trình của chủ đề (cấp đầu tiên liệt kê bài đó).
-pub fn level_in(topic: &Note, slug: &str) -> Option<usize> {
-    topic.learning_path.iter().find(|l| l.notes.iter().any(|s| s == slug)).map(|l| l.level)
+/// Chặng đầu tiên của lộ trình liệt kê bài này: số thứ tự (từ 1) và chặng.
+pub fn stage_in<'a>(topic: &'a Note, slug: &str) -> Option<(usize, &'a PathLevel)> {
+    topic.learning_path.iter().enumerate().find(|(_, l)| l.notes.iter().any(|s| s == slug)).map(|(i, l)| (i + 1, l))
 }
 
 pub fn is_inbox_path(path: &str) -> bool {
@@ -526,9 +565,23 @@ impl Kb {
             if kb.all[i].kind != "topic" {
                 continue;
             }
-            let (raw, unknown) = parse_learning_path(&kb.all[i].body);
+            let raw = parse_learning_path(&kb.all[i].body);
             let mut path = Vec::new();
+            let mut stage_issues = Vec::new();
             for r in raw {
+                if r.old_style {
+                    let l = r.level.unwrap_or(1);
+                    stage_issues.push(format!(
+                        "Lộ trình học: tiêu đề \"### {}\" ghi tên cấp — cấp chỉ để agent biết cách viết; đặt tiêu đề là câu tự nhiên và ghi cấp ẩn ngay dưới: <!-- cấp {l} · {} -->",
+                        r.heading,
+                        level_name(l)
+                    ));
+                } else if r.level.is_none() {
+                    stage_issues.push(format!(
+                        "Lộ trình học: chặng \"### {}\" chưa ghi cấp — thêm ngay dưới tiêu đề một dòng như <!-- cấp 2 · Hiểu --> (Biết, Hiểu, Vận dụng, Phân tích, Đánh giá, Sáng tạo)",
+                        r.heading
+                    ));
+                }
                 let (mut notes, mut gaps): (Vec<String>, Vec<String>) = (vec![], vec![]);
                 for t in r.targets {
                     match kb.resolve_idx(&t) {
@@ -545,13 +598,8 @@ impl Kb {
                 }
                 path.push(PathLevel { level: r.level, id: slugify(&r.heading), heading: r.heading, notes, gaps });
             }
-            for u in unknown {
-                kb.issues.push(Issue {
-                    path: kb.all[i].path.clone(),
-                    level: Level::Warning,
-                    message: format!("Lộ trình học: \"### {u}\" không khớp cấp nào — dùng Biết, Hiểu, Vận dụng, Phân tích/tổng hợp, Đánh giá, Sáng tạo"),
-                    draft: kb.all[i].inbox,
-                });
+            for message in stage_issues {
+                kb.issues.push(Issue { path: kb.all[i].path.clone(), level: Level::Warning, message, draft: kb.all[i].inbox });
             }
             kb.all[i].learning_path = path;
         }
@@ -560,7 +608,7 @@ impl Kb {
         let mut checked: HashSet<&str> = HashSet::new();
         let mut lesson_issues = Vec::new();
         for topic in kb.all.iter().filter(|n| n.kind == "topic") {
-            for l in topic.learning_path.iter().filter(|l| l.level == 2 || l.level == 3) {
+            for (l, lv) in topic.learning_path.iter().filter_map(|l| l.level.filter(|v| *v == 2 || *v == 3).map(|v| (l, v))) {
                 for s in &l.notes {
                     let n = &kb.all[kb.by_slug[s]];
                     if !n.inbox || n.kind == "source" || !checked.insert(n.slug.as_str()) {
@@ -577,7 +625,7 @@ impl Kb {
                         lesson_issues.push(Issue {
                             path: n.path.clone(),
                             level: Level::Warning,
-                            message: format!("Bài cấp {} · {} của lộ trình \"{}\" chưa có {}", l.level, level_name(l.level), topic.title, missing.join(" và ")),
+                            message: format!("Bài cấp {lv} · {} của lộ trình \"{}\" chưa có {}", level_name(lv), topic.title, missing.join(" và ")),
                             draft: true,
                         });
                     }
@@ -672,10 +720,10 @@ impl Kb {
     }
 
     /// Nhãn vai trò của một bản nháp trong Khu duyệt bài / Bàn làm việc:
-    /// "Hiểu · Bài 2/8" (chủ đề có lộ trình học), "Bài con 2/8", "Tài liệu gốc · 8/8"…
+    /// "Chặng 2 · Bài 3/8" (chủ đề có lộ trình học), "Bài con 2/8", "Tài liệu gốc · 8/8"…
     pub fn role_label(&self, note: &Note) -> String {
         match self.place(note, true) {
-            Some(Place { level: Some(l), index, total, .. }) => format!("{} · Bài {index}/{total}", level_name(l)),
+            Some(Place { stage: Some((k, _)), index, total, .. }) => format!("Chặng {k} · Bài {index}/{total}"),
             Some(Place { index, total, .. }) if note.kind == "source" => format!("Tài liệu gốc · {index}/{total}"),
             Some(Place { index, total, .. }) => format!("Bài con {index}/{total}"),
             None => "Chưa thuộc chủ đề".into(),
@@ -692,7 +740,7 @@ impl Kb {
         topics
     }
 
-    /// Thứ tự đọc các bài con của một chủ đề: trước hết theo "## Lộ trình học" (cấp 1 → 6), rồi
+    /// Thứ tự đọc các bài con của một chủ đề: trước hết theo "## Lộ trình học" (thứ tự các chặng), rồi
     /// các bài khác theo thứ tự chủ đề nhắc tới lần đầu; ghi chú `source` (bản đồ tài liệu gốc)
     /// không nằm trong lộ trình thì xếp cuối vì là tài liệu tra cứu, không phải bài học.
     pub fn reading_order(&self, topic: &Note, with_drafts: bool) -> Vec<&Note> {
@@ -713,7 +761,7 @@ impl Kb {
         ordered
     }
 
-    /// Chủ đề mà ghi chú thuộc về, vị trí trong thứ tự đọc (từ 1), cấp trong lộ trình, bài trước và bài tiếp.
+    /// Chủ đề mà ghi chú thuộc về, vị trí trong thứ tự đọc (từ 1), chặng trong lộ trình, bài trước và bài tiếp.
     /// `with_drafts`: tính cả chủ đề và bài con đang là bản nháp (Khu duyệt bài, Bàn làm việc).
     pub fn place(&self, note: &Note, with_drafts: bool) -> Option<Place<'_>> {
         if note.kind == "topic" {
@@ -726,7 +774,7 @@ impl Kb {
                 topic: t,
                 index: pos + 1,
                 total: order.len(),
-                level: level_in(t, &note.slug),
+                stage: stage_in(t, &note.slug),
                 prev: pos.checked_sub(1).map(|p| order[p]),
                 next: order.get(pos + 1).copied(),
             })

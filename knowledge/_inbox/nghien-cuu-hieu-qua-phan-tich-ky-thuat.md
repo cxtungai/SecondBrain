@@ -109,7 +109,7 @@ Bản báo cáo năm 2004 của cùng hai tác giả đếm 92 nghiên cứu: 58
 
 ### Vì sao price action khó kiểm chứng trực tiếp
 
-Lo, Mamaysky và Wang cho rằng rào cản lớn nhất khi kiểm tra phân tích kỹ thuật là tính chủ quan: hình dạng trên biểu đồ thường "nằm trong mắt người xem" (Nguồn [3]). Điều này càng đúng với [[price-action]], vốn dựa vào việc người giao dịch tự đọc biểu đồ. Muốn kiểm tra, nhà nghiên cứu phải biến mẫu hình thành quy tắc máy tính (Nguồn [3]). Kết quả kiểm tra quy tắc đó chưa chắc phản ánh cách một người giao dịch cụ thể đọc biểu đồ.
+Lo, Mamaysky và Wang cho rằng rào cản lớn nhất khi kiểm tra phân tích kỹ thuật là tính chủ quan: hình dạng trên biểu đồ thường "nằm trong mắt người xem". Điều này càng đúng với [[price-action]], vốn dựa vào việc người giao dịch tự đọc biểu đồ. Muốn kiểm tra, nhà nghiên cứu phải biến mẫu hình thành quy tắc máy tính (Nguồn [3]). Kết quả kiểm tra quy tắc đó chưa chắc phản ánh cách một người giao dịch cụ thể đọc biểu đồ.
 
 ## Cách dùng trong content
 

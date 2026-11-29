@@ -48,7 +48,7 @@ research:
   agent: claude
 ---
 
-**Dữ liệu có cấu trúc** (structured data) là đoạn mã theo **định dạng chuẩn** gắn trong trang, mô tả trang và phân loại nội dung. Ví dụ: đây là bài viết, tác giả là ai, đăng ngày nào. Nhờ đó Google hiểu trang rõ hơn, và trang có thể hiện thành **kết quả nổi bật** (rich results) (Nguồn [1]). Google khuyên dùng định dạng **JSON-LD**, với bộ từ vựng chủ yếu của **schema.org** (Nguồn [1]). Dữ liệu có cấu trúc **không bắt buộc** để xuất hiện trong AI Overviews hay AI Mode, nhưng vẫn nên dùng như một phần của SEO (Nguồn [4]).
+**Dữ liệu có cấu trúc** (structured data) là đoạn mã theo **định dạng chuẩn** gắn trong trang, mô tả trang và phân loại nội dung. Ví dụ: đây là bài viết, tác giả là ai, đăng ngày nào. Nhờ đó Google hiểu trang rõ hơn, và trang có thể hiện thành **kết quả nổi bật** (rich results). Google khuyên dùng định dạng **JSON-LD**, với bộ từ vựng chủ yếu của **schema.org** (Nguồn [1]). Dữ liệu có cấu trúc **không bắt buộc** để xuất hiện trong AI Overviews hay AI Mode, nhưng vẫn nên dùng như một phần của SEO (Nguồn [4]).
 
 ## Cách hoạt động
 

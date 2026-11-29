@@ -164,13 +164,13 @@ Tự làm trước, rồi mới mở đáp án.
 
 Trong bốn truyền thống, truyền thống nào đặt khối lượng làm trọng tâm, và để trả lời câu hỏi gì?
 
-**Đáp án:** **Wyckoff.** Ông đọc giá cùng khối lượng trên băng giá để biết cổ phiếu đang được bên lớn gom vào hay xả ra (Nguồn [5]). Trong phần tài liệu gốc kho đã đọc, ba truyền thống còn lại không lấy khối lượng làm trọng tâm.
+**Đáp án:** **Wyckoff.** Ông đọc giá cùng khối lượng trên băng giá để biết cổ phiếu đang được bên lớn gom vào hay xả ra. Trong phần tài liệu gốc kho đã đọc, ba truyền thống còn lại không lấy khối lượng làm trọng tâm.
 
 ### Câu 2: Cùng là giá đi ngang
 
 Giá chạy qua lại trong một khoảng hẹp suốt nhiều tuần. Dow, Wyckoff và Brooks gọi giai đoạn này là gì?
 
-**Đáp án:** Dow gọi là "tạo một đường", giai đoạn tích luỹ hoặc phân phối (Nguồn [4]). Wyckoff gọi là gom hàng hoặc xả hàng, tuỳ bên lớn đang mua vào hay bán ra (Nguồn [6], tr. 38–39). Brooks gọi là vùng đi ngang (trading range) (Nguồn [1][2]).
+**Đáp án:** Dow gọi là "tạo một đường", giai đoạn tích luỹ hoặc phân phối. Wyckoff gọi là gom hàng hoặc xả hàng, tuỳ bên lớn đang mua vào hay bán ra. Brooks gọi là vùng đi ngang (trading range).
 
 ## Câu hỏi còn mở
 
