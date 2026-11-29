@@ -53,10 +53,10 @@ sources:
     kind: book
     credibility: 3
     primary: true
-    credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, nhưng chỉ đọc được chương mở đầu bản dịch tiếng Đức; phần tiêu chí từng mô hình chưa đọc được.
+    credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây; đọc toàn văn chương mở đầu bản dịch tiếng Đức (tr. 17–30). Phần tiêu chí từng mô hình chưa đọc được.
     accessed: 2026-11-25
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-11-29
 research:
   keyword: Price action
   date: 2026-11-25
@@ -65,13 +65,13 @@ research:
 
 ## Mục đích
 
-**Mô hình nến** là một nhóm 1–3 cây [[bieu-do-nen-nhat|nến Nhật]] có hình dạng đặc trưng, được người giao dịch [[price-action]] dùng làm **tín hiệu** cho thấy bên mua hoặc bên bán đang giành lại thế chủ động. Mô hình không tự đứng một mình. Nó chỉ có ý nghĩa khi đủ ba điều kiện (Nguồn [1][2]):
+**Mô hình nến** là một nhóm 1–3 cây [[bieu-do-nen-nhat|nến Nhật]] có hình dạng đặc trưng, được người giao dịch [[price-action]] dùng làm **tín hiệu** cho thấy bên mua hoặc bên bán đang giành lại thế chủ động. Theo Nison, nến thường báo đảo chiều sớm, trước tín hiệu của các chỉ báo truyền thống trên biểu đồ thanh hay biểu đồ điểm và hình (Nguồn [6], tr. 17). Mô hình không tự đứng một mình. Nó chỉ có ý nghĩa khi đủ ba điều kiện (Nguồn [1][2]):
 
 1. **Có [[xu-huong-gia|xu hướng]] trước đó để đảo chiều.** Mô hình đảo chiều tăng phải xuất hiện trong xu hướng giảm, và ngược lại. ChartSchool đánh giá xu hướng trong khoảng 1–4 tuần gần nhất (Nguồn [1][2]).
 2. **Ở vị trí có ý nghĩa**, ví dụ chạm [[ho-tro-va-khang-cu|hỗ trợ – kháng cự]] hoặc đường xu hướng. Một mô hình nhấn chìm tăng ở đỉnh mới không phải tín hiệu đảo chiều; nó có thể chỉ là tiếp diễn (Nguồn [2]).
 3. **Được xác nhận.** Phần lớn mô hình cần xác nhận trong 1–3 phiên tiếp theo: với mô hình tăng là khoảng trống giá tăng, một nến tăng dài, hoặc một phiên tăng với khối lượng lớn; với mô hình giảm thì ngược lại (Nguồn [2][3]).
 
-Chính Nison, người đưa nến Nhật sang phương Tây, dành nửa sau cuốn sách của mình cho việc **kết hợp nến với công cụ phân tích phương Tây**. Ông cũng nhắc rằng mô hình ngoài thực tế không cần giống hệt hình minh hoạ mới cho tín hiệu đáng tin, và các biến thể của mô hình gốc vẫn cho biết nhiều điều về trạng thái thị trường (Nguồn [6]). Brooks nói cùng ý: "gần đúng là đủ" (Nguồn [4]). Các trang tóm tắt sách Nison cũng nhắc không nên dùng nến một mình (Nguồn [1][2]).
+Chính Nison, người đưa nến Nhật sang phương Tây, dành nửa sau cuốn sách của mình cho việc **kết hợp nến với công cụ phân tích phương Tây**, vì nến cho nhiều tín hiệu nhưng không cho mục tiêu giá (Nguồn [6], tr. 26). Ông ghi rằng sách Nhật coi nhiều mô hình là quan trọng khi xuất hiện quanh đỉnh hoặc đáy, mà đỉnh, đáy ở đâu thì tuỳ cách hiểu; ông gợi ý dùng thêm một chỉ báo dao động để xem thị trường đã mua hay bán quá đà chưa (Nguồn [6], tr. 25). Ông cũng nhắc rằng mô hình ngoài thực tế không cần giống hệt hình minh hoạ mới cho tín hiệu đáng tin, và các biến thể của mô hình gốc vẫn cho biết nhiều điều về trạng thái thị trường (Nguồn [6]). Brooks nói cùng ý: "gần đúng là đủ" (Nguồn [4]). Các trang tóm tắt sách Nison cũng nhắc không nên dùng nến một mình (Nguồn [1][2]).
 
 ## Mục tiêu bài học
 
@@ -138,7 +138,8 @@ Người giao dịch chưa mua ngay mà chờ **xác nhận**: phiên sau tăng 
 - **Bằng chứng học thuật trái chiều.** Một nghiên cứu trên cổ phiếu Dow Jones 1992–2002 không thấy chiến lược nến giúp thắng thị trường (Nguồn [5]). Xem thêm [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]].
 - Các trang hướng dẫn **không đưa số liệu** về tỷ lệ thành công của từng mô hình. Những con số "mô hình X thắng 70%" trên mạng cần nguồn kiểm chứng.
 - Quy tắc xác nhận không hoàn toàn thống nhất. Ví dụ, có ví dụ trong ChartSchool cho rằng sao mai doji không cần xác nhận thêm ngoài nến thứ ba, trong khi quy tắc chung là phần lớn mô hình cần xác nhận (Nguồn [2]).
-- **Tài liệu gốc chưa đọc được:** phần mô tả từng mô hình trong sách của Nison (chỉ đọc được chương mở đầu), nên tiêu chí hình thành ở trên lấy qua bản tóm tắt thứ cấp của ChartSchool. Cần đối chiếu với sách gốc trước khi đăng.
+- **Định nghĩa từng mô hình không thống nhất ngay trong tài liệu Nhật.** Nison kể các nguồn ông đọc đôi khi đặt tiêu chí khác nhau cho cùng một mô hình; khi đó ông chọn quy tắc làm mô hình đáng tin hơn. Ví dụ, với mô hình mây đen che phủ (dark cloud cover), ông chọn cách hiểu giá mở cửa phải trên đỉnh của phiên trước, chứ không chỉ trên giá đóng cửa phiên trước (Nguồn [6], tr. 24).
+- **Tài liệu gốc chưa đọc được:** phần mô tả từng mô hình trong sách của Nison (mới đọc được chương mở đầu), nên tiêu chí hình thành ở trên lấy qua bản tóm tắt thứ cấp của ChartSchool. Cần đối chiếu với sách gốc trước khi đăng.
 - Tên gọi khác nhau giữa các tác giả: "pin bar" và "inside bar" là tên của người giao dịch price action, gần với búa/sao băng và harami trong hệ thống nến Nhật.
 
 ## Ý chính cần nhớ

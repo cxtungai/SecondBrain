@@ -91,7 +91,7 @@ Với web thường, cách báo Google là **sitemap có ngày sửa đúng**.
 
 ## Ví dụ
 
-Trang tri thức Second Brain dùng IndexNow trong quy trình đăng bài trên GitHub:
+Trang tri thức [[second-brain|Second Brain]] dùng IndexNow trong quy trình đăng bài trên GitHub:
 
 1. Trước khi đăng, so sitemap đang chạy với sitemap mới, lấy ra các trang mới, vừa sửa hoặc vừa bỏ.
 2. Đăng web, kiểm tra web thật.

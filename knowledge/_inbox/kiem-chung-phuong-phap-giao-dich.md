@@ -79,7 +79,7 @@ Sau bài này bạn sẽ:
 
 ### Bước 1 — Viết cách giao dịch thành quy tắc đủ rõ
 
-Muốn kiểm chứng thì phải biết chính xác mình đang kiểm cái gì: bối cảnh, setup, điểm vào, dừng lỗ, mục tiêu (xem [[quy-trinh-giao-dich-price-action]]). Với giới nghiên cứu, tính chủ quan là rào cản lớn nhất khi muốn kiểm chứng phân tích kỹ thuật: cách đọc biểu đồ bằng mắt phải được biến thành quy tắc mà máy tính làm lại được (Nguồn [3]). Price action theo kiểu tự đọc từng thanh vì vậy rất khó kiểm bằng dữ liệu quá khứ.
+Muốn kiểm chứng thì phải biết chính xác mình đang kiểm cái gì: bối cảnh, setup, điểm vào, dừng lỗ, mục tiêu (xem [[quy-trinh-giao-dich-price-action]]). Với giới nghiên cứu, tính chủ quan là rào cản lớn nhất khi muốn kiểm chứng [[phan-tich-ky-thuat|phân tích kỹ thuật]]: cách đọc biểu đồ bằng mắt phải được biến thành quy tắc mà máy tính làm lại được (Nguồn [3]). Price action theo kiểu tự đọc từng thanh vì vậy rất khó kiểm bằng dữ liệu quá khứ.
 
 ### Bước 2 — Hiểu kiểm thử quá khứ nói được gì
 

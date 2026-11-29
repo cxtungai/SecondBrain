@@ -53,7 +53,7 @@ Theo đề xuất, file `llms.txt` đặt ở gốc web (`/llms.txt`) hoặc ở
 
 - **Trang web làm cho người đọc:** thông tin bị bọc trong menu, quảng cáo, JavaScript; chuyển lại thành chữ sạch vừa khó vừa thiếu chính xác.
 - **Cửa sổ ngữ cảnh** của mô hình AI vẫn quá nhỏ để chứa cả web.
-- **Sitemap** liệt kê mọi trang cho công cụ tìm kiếm, nhưng quá dài, không có bản Markdown, không có link ra ngoài.
+- **[[sitemap-xml|Sitemap]]** liệt kê mọi trang cho công cụ tìm kiếm, nhưng quá dài, không có bản Markdown, không có link ra ngoài.
 
 llms.txt là **bản tóm tắt có chọn lọc** cho AI (Nguồn [1]).
 
@@ -70,7 +70,7 @@ Hướng dẫn chính thức của Google về AI trong tìm kiếm xếp llms.t
 
 ## Ví dụ
 
-Trang tri thức Second Brain tự sinh `llms.txt`:
+Trang tri thức [[second-brain|Second Brain]] tự sinh `llms.txt`:
 
 - tiêu đề là tên web;
 - đoạn tóm tắt là mô tả web;
@@ -83,7 +83,7 @@ File nằm ở thư mục con của web (`/SecondBrain/llms.txt`), đúng với 
 ## Hiểu sai thường gặp
 
 - **"Có llms.txt thì lên AI Overviews."** Sai với Google: Google Search bỏ qua file này (Nguồn [2]).
-- **"llms.txt thay cho robots.txt hoặc sitemap."** Không: robots.txt cho bot biết được đọc gì, sitemap liệt kê mọi trang, còn llms.txt là bản tóm tắt chọn lọc cho AI. Ba file làm ba việc khác nhau (Nguồn [1]).
+- **"llms.txt thay cho robots.txt hoặc sitemap."** Không: [[robots-txt|robots.txt]] cho bot biết được đọc gì, sitemap liệt kê mọi trang, còn llms.txt là bản tóm tắt chọn lọc cho AI. Ba file làm ba việc khác nhau (Nguồn [1]).
 - **"llms.txt là chuẩn chính thức."** Hiện vẫn là đề xuất của một tác giả, được nhiều nơi dùng, chưa có tổ chức tiêu chuẩn nào phê duyệt (Nguồn [1]).
 
 ## Câu hỏi còn mở

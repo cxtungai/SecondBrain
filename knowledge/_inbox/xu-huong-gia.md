@@ -14,7 +14,7 @@ sources:
     kind: book
     credibility: 4
     primary: true
-    credibility_note: Tài liệu gốc của lý thuyết Dow, có trích nguyên văn xã luận của Dow; phạm vi công cộng, đọc nguyên văn chương I–X.
+    credibility_note: Tài liệu gốc của lý thuyết Dow, có trích nguyên văn xã luận của Dow; phạm vi công cộng, đọc nguyên văn chương I–XXII (tr. 1–274); bốn trang cuối và phụ lục bảng số chưa đọc được nguyên văn.
     accessed: 2026-11-25
   - title: "Trading Price Action Trends — Chapter 1 (trích đoạn của nhà xuất bản)"
     url: https://media.wiley.com/product_data/excerpt/10/11180665/1118066510-72.pdf
@@ -66,7 +66,7 @@ sources:
     credibility_note: Tài liệu gốc, đọc toàn văn chương 1.
     accessed: 2026-11-25
 created: 2026-11-25
-updated: 2026-11-26
+updated: 2026-11-29
 research:
   keyword: Price action
   date: 2026-11-25
@@ -99,14 +99,15 @@ Hamilton viết rằng Dow đã chỉ ra ba chuyển động diễn ra đồng t
 
 - **Nhịp điều chỉnh sâu bao nhiêu?** Dow viết rằng một chuyển động chính thường kèm một chuyển động thứ cấp ngược chiều **ít nhất ba phần tám** đợt chạy chính. Ví dụ của ông: tăng 10 điểm thì hay điều chỉnh khoảng 4 điểm (Nguồn [1]).
 - **Không biết trước độ dài.** Dow viết không thể biết trước một chuyển động chính sẽ kéo dài bao lâu (Nguồn [1]).
-- **Khó phân biệt điều chỉnh với đảo chiều.** Theo Dow, khó đánh giá đợt tăng đã kết thúc chưa, vì một nhịp giảm có thể chỉ là chuyển động thứ cấp mạnh bất thường. Hamilton thêm rằng nhịp thứ cấp rất dễ bị nhầm là khởi đầu của một xu hướng chính mới (Nguồn [1]).
+- **Khó phân biệt điều chỉnh với đảo chiều.** Theo Dow, khó đánh giá đợt tăng đã kết thúc chưa, vì một nhịp giảm có thể chỉ là chuyển động thứ cấp mạnh bất thường. Hamilton thêm rằng nhịp thứ cấp rất dễ bị nhầm là khởi đầu của một xu hướng chính mới (Nguồn [1]). Theo ông, lúc chuyển sang nhịp thứ cấp, thị trường đổi hướng đột ngột; còn lúc quay lại xu hướng chính thì chậm hơn, và hay được báo trước bằng một "đường" tích luỹ hoặc phân phối (Nguồn [1], tr. 144).
 - **Wyckoff dùng ba cấp này thế nào.** Ông hiểu lý thuyết Dow là ba chuyển động diễn ra cùng lúc: xu hướng dài kéo dài nhiều năm, các sóng 30–60 ngày, và các sóng nhỏ từ một tới vài ngày (Nguồn [5], tr. 30). Lưu ý con số ông nhớ (30–60 ngày) khác với con số Dow viết theo Hamilton (10–60 ngày). Wyckoff thấy tiền thật nằm ở các sóng 30–60 ngày, vì ở đó việc gom hay xả hàng lộ rõ ngay từ giai đoạn chuẩn bị (Nguồn [5], tr. 38).
-- **Xác nhận chéo.** Trong lý thuyết Dow gốc, hai chỉ số (công nghiệp và đường sắt) phải xác nhận lẫn nhau; hầu như không có chuyển động chính nào mà hai chỉ số không cùng hướng (Nguồn [1]). Ý xác nhận chéo này gần với việc xem khung thời gian lớn hơn hoặc chỉ số chung của thị trường (tổng hợp của kho).
+- **Xác nhận chéo.** Trong lý thuyết Dow gốc, hai chỉ số (công nghiệp và đường sắt) phải xác nhận lẫn nhau; hầu như không có chuyển động chính nào mà hai chỉ số không cùng hướng (Nguồn [1]). Hai chỉ số không cần đổi chiều cùng một ngày; theo Hamilton, cùng hướng là đủ (Nguồn [1], tr. 152–153, 158). Việc xác nhận chỉ có tác dụng khi cả hai chỉ số đều là cổ phiếu được mua bán tự do: giai đoạn 1918–1920, cổ phiếu đường sắt được chính phủ bảo lãnh, chạy như trái phiếu, nên không còn xác nhận chỉ số công nghiệp (Nguồn [1], tr. 186–193). Ý xác nhận chéo này gần với việc xem khung thời gian lớn hơn hoặc chỉ số chung của thị trường (tổng hợp của kho).
 
 ### "Đường đi ngang": tích luỹ hay phân phối
 
 - Giá đi ngang trong biên độ hẹp nghĩa là đang có tích luỹ hoặc phân phối, và chưa biết là bên nào cho tới khi giá thoát ra (Nguồn [1]).
 - **Giá vượt lên trên đường** là tín hiệu tăng mạnh: có thể chỉ là nhịp hồi thứ cấp trong thị trường giảm, hoặc là khởi đầu một xu hướng tăng chính. **Giá thủng xuống dưới đường** cho thấy thị trường đã "bão hoà" (Nguồn [1]).
+- **Ví dụ của Hamilton (1914):** từ tháng 5 tới tháng 7/1914, hai chỉ số đi ngang thành một đường kéo dài 66 phiên (công nghiệp) và 71 phiên (đường sắt). Chỉ số đường sắt báo động trước, ngày 25/6, nhưng hôm sau lại quay về đường; tới ngày 27/7, tám ngày trước khi quân Đức tràn vào Bỉ, chỉ số công nghiệp xác nhận lời báo động đó (Nguồn [1], tr. 172–174). Theo Hamilton, đường này hoá ra là đường phân phối, vì những người châu Âu nắm tin tốt nhất đã bán cổ phiếu Mỹ ra (Nguồn [1], tr. 173, 176).
 - Wyckoff mô tả cùng hiện tượng ở cấp từng cổ phiếu: các nhóm đầu cơ lớn gom cổ phiếu mà không làm giá tăng, rồi mới đẩy giá lên (Nguồn [5], tr. 99). Ông chia một chiến dịch tăng giá thành ba giai đoạn: gom hàng (vài tuần tới vài tháng), đẩy giá, rồi xả hàng; chiến dịch giảm giá thì ngược lại (Nguồn [5], tr. 39). Xem [[wyckoff-how-i-trade-and-invest]].
 
 ### Brooks: xu hướng và đi ngang là một dải liên tục

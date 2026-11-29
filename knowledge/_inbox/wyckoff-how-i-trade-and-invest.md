@@ -51,7 +51,7 @@ research:
 | Tên gốc | Nội dung | Trang |
 | --- | --- | --- |
 | *The Main Factor Is the Trend* | Thuận xu hướng thì cơ hội thành công gấp 3–4 lần. Mua trong xu hướng giảm thì chỉ thoát được ở nhịp hồi. | tr. 48 |
-| *Risk Should Almost Invariably Be Limited* | Tập thói quen đặt dừng lỗ 2–3 điểm sau mọi lệnh giao dịch ngắn hạn. | tr. 48 |
+| *Risk Should Almost Invariably Be Limited* | Tập thói quen đặt [[cac-loai-lenh-giao-dich|dừng lỗ]] 2–3 điểm sau mọi lệnh giao dịch ngắn hạn. | tr. 48 |
 | *Anticipated Profits Should Be at Least Three or Four Times the Amount of the Risk* | Phải tính trước là sẽ có lệnh thua. Bảo vệ lãi bằng cách dời dừng lỗ hoặc bán một nửa để hạ giá vốn nửa còn lại. | tr. 49 |
 | *One Should Be Able to Deal Freely on Both Sides of the Market* | Không bán khống được thì nên làm nhà đầu tư. | tr. 49 |
 | *Dealings Should Be in the Active Stocks* | Cổ phiếu phải chạy mới có lãi; đừng giam vốn ở mã ì ạch. | tr. 49–50 |

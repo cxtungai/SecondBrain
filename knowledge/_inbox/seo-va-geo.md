@@ -68,6 +68,8 @@ Google nói **nội dung độc đáo, hữu ích, không đại trà** ảnh h�
 - [[du-lieu-co-cau-truc|Dữ liệu có cấu trúc]]: JSON-LD theo schema.org, các kiểu dùng cho trang tri thức.
 - [[llms-txt|llms.txt]]: file tóm tắt cho AI agent; Google Search không dùng.
 - [[indexnow|IndexNow]]: báo ngay cho Bing và các công cụ khác khi có trang mới.
+- [[robots-txt|robots.txt]]: cho bot biết được đọc đường dẫn nào; không chặn được trang hiện trên Google.
+- [[sitemap-xml|Sitemap]]: danh sách trang gửi cho công cụ tìm kiếm; Google dùng ngày sửa nếu đúng, bỏ qua mức ưu tiên.
 
 ## Mô hình & phương pháp
 
@@ -75,7 +77,6 @@ Google nói **nội dung độc đáo, hữu ích, không đại trà** ảnh h�
 
 ## Câu hỏi còn mở
 
-- [[sitemap-xml]], [[robots-txt]]: chưa có ghi chú riêng.
 - Chưa có nghiên cứu GEO cho nội dung tiếng Việt.
 
 ## Câu hỏi thường gặp
@@ -96,4 +97,4 @@ Từ nền kỹ thuật và đăng ký Search Console, rồi dồn sức vào n�
 
 - [[generative-engine-optimization]]
 - [[quy-trinh-seo-geo-cho-trang-tri-thuc]]
-- [[du-lieu-co-cau-truc]], [[llms-txt]], [[indexnow]]
+- [[du-lieu-co-cau-truc]], [[llms-txt]], [[indexnow]], [[robots-txt]], [[sitemap-xml]]

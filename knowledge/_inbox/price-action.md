@@ -54,7 +54,7 @@ sources:
     kind: book
     credibility: 4
     primary: true
-    credibility_note: Tài liệu gốc của lý thuyết Dow (người kế tục Dow, có trích nguyên văn xã luận của Dow); phạm vi công cộng, đọc nguyên văn chương I–X và các đoạn về ba cấp chuyển động ở chương XIII (tr. 153), XV (tr. 172).
+    credibility_note: Tài liệu gốc của lý thuyết Dow (người kế tục Dow, có trích nguyên văn xã luận của Dow); phạm vi công cộng, đọc nguyên văn chương I–XXII (tr. 1–274); bốn trang cuối và phụ lục bảng số chưa đọc được nguyên văn.
     accessed: 2026-11-25
   - title: "Studies in Tape Reading"
     url: https://archive.org/details/studiesintapere00wyckgoog
@@ -64,7 +64,7 @@ sources:
     kind: book
     credibility: 4
     primary: true
-    credibility_note: Tài liệu gốc của Wyckoff, phạm vi công cộng; đọc nguyên văn chương I–VI (khoảng nửa đầu sách).
+    credibility_note: Tài liệu gốc của Wyckoff, phạm vi công cộng; đọc nguyên văn cả 14 chương. Bản chữ được nhận dạng từ bản quét nên có lỗi chữ và số trang không rõ; vì vậy dẫn theo chương.
     accessed: 2026-11-25
   - title: "How I Trade and Invest in Stocks and Bonds"
     url: https://archive.org/details/cu31924031269552
@@ -249,7 +249,7 @@ Xu hướng và vùng đi ngang lồng vào nhau ở mọi khung (nguyên lý 3)
 | Kiểu giao dịch | Tài liệu gốc nói gì |
 | --- | --- |
 | **Scalping**: chốt lời nhỏ, thường trước nhịp điều chỉnh đầu tiên | Brooks tự scalp nhiều lệnh mỗi ngày (Nguồn [10]). Nhưng theo ông, lời của một lệnh scalp thường nhỏ hơn rủi ro, nên phải thắng ít nhất 70% số lệnh; ông cho đó là mục tiêu không thực tế với phần lớn người giao dịch (Nguồn [11]). Bob Volman, tác giả một cuốn riêng về scalping forex, nghĩ khác: ông thừa nhận chênh lệch giá và phí ăn sâu vào lời của người scalp, nhưng cho rằng scalp có lãi đều đặn không phải ảo tưởng và không nhất thiết mất nhiều năm học (Nguồn [14], tr. 5), xem [[sach-bob-volman]]. |
-| **Giao dịch trong ngày** (day trading): đóng lệnh trong phiên | Các ví dụ của Brooks chủ yếu là biểu đồ 5 phút trong ngày (Nguồn [1][2]). Wyckoff năm 1910 tả người đọc băng giá "thuần tuý" là người không giữ cổ phiếu qua đêm (Nguồn [6], chương I). Tới năm 1922, ông lại thấy mua bán liên tục trong ngày chủ yếu làm lợi cho môi giới vì phí và thuế (Nguồn [7], tr. 120–121). |
+| **Giao dịch trong ngày** (day trading): đóng lệnh trong phiên | Các ví dụ của Brooks chủ yếu là biểu đồ 5 phút trong ngày (Nguồn [1][2]). Wyckoff năm 1910 tả người đọc băng giá "thuần tuý" là người không giữ cổ phiếu qua đêm (Nguồn [6], chương I). Trong cùng sách, ông coi việc chọn giao dịch trong ngày hay theo sóng dài là chuyện tính cách, không nói được kiểu nào lời hơn, và dặn tách riêng hai kiểu: lệnh giữ dài có dừng lỗ riêng, để nó không chi phối lệnh trong ngày (Nguồn [6], chương IX). Tới năm 1922, ông lại thấy mua bán liên tục trong ngày chủ yếu làm lợi cho môi giới vì phí và thuế (Nguồn [7], tr. 120–121). |
 | **Swing**: giữ lệnh qua một hoặc vài nhịp điều chỉnh; ở khung lớn là vài giờ tới vài ngày | Brooks viết swing phải là nền tảng của mọi người giao dịch, và gọi lệnh swing là lệnh nhắm lời ít nhất gấp đôi rủi ro, dù là lệnh trong ngày (Nguồn [10][11]). Người theo biểu đồ ngày, nhắm một nhịp nhanh kéo dài một tới vài ngày, thì theo ông chốt một phần ở lần giá chững lại đầu tiên rồi dời dừng lỗ về hoà vốn (Nguồn [13], tr. 419). Wyckoff có kết quả tốt nhất khi chờ điểm ngoặt quan trọng và giao dịch theo sóng 10–20 điểm (Nguồn [7], tr. 120–121). |
 | **Dài hạn**: theo xu hướng chính, nhiều tháng tới vài năm | Theo lý thuyết Dow, xu hướng chính kéo dài một tới ba năm, sóng thứ cấp từ vài ngày tới nhiều tuần, còn dao động hằng ngày là chuyển động "ít quan trọng nhất" (Nguồn [5], tr. 153, 172). Brooks gọi người giữ từ sáu tháng tới nhiều năm là nhà đầu tư: họ mua theo yếu tố cơ bản của doanh nghiệp (Nguồn [13], tr. 419). Khi đầu tư, Wyckoff cũng chọn cổ phiếu theo doanh nghiệp và dùng vị trí kỹ thuật để chọn lúc mua (xem chặng cuối). |
 
@@ -277,9 +277,9 @@ Xu hướng và vùng đi ngang lồng vào nhau ở mọi khung (nguyên lý 3)
 
 Chặng cuối là ghép price action với cách làm khác và tự xây cách làm của riêng mình. Ở đây chỉ ghi những cách kết hợp mà chính tác giả gốc đã viết ra, không tự nghĩ chiến lược mới.
 
-- **Giá cùng khối lượng.** Đây là cách Wyckoff đọc băng giá ngay từ đầu (xem bảng "Nguồn gốc"); kho chưa có bài riêng về cách đọc khối lượng.
+- **Giá cùng khối lượng.** Đây là cách Wyckoff đọc băng giá ngay từ đầu (xem bảng "Nguồn gốc"). Theo ông, một đợt tăng lành mạnh có khối lượng tăng khi giá lên, nhỏ lại khi giá điều chỉnh, và đỉnh sau cao hơn đỉnh trước; ông coi đây là cách duy nhất ông biết để vào từ đầu đợt và ra lúc đợt lên tới đỉnh điểm. Ông cũng cảnh báo khối lượng lớn bất thường trong một khoảng giá hẹp thường là dấu hiệu bị làm giá (Nguồn [6], chương X). Hamilton ghi khối lượng thường lớn hơn trong thị trường tăng và nhỏ lại trong thị trường giảm, nhưng điều đáng xem là lượng hàng được hấp thụ hơn là con số khối lượng (Nguồn [5], tr. 136, 177). Kho chưa có bài riêng về cách đọc khối lượng.
 - **Kỹ thuật cùng nền tảng doanh nghiệp.** Giữa bước xét xu hướng thị trường và bước xét vị trí kỹ thuật (chặng "Ghép nhiều yếu tố"), Wyckoff còn xét ngành, tình hình công ty, ban lãnh đạo, tài chính và lợi nhuận (Nguồn [7], tr. 90–92). Ông ví doanh nghiệp tốt như cỗ máy ô tô, còn vị thế kỹ thuật là tia lửa điện quyết định *khi nào* mua (Nguồn [7], tr. 178–179).
-- **Nến Nhật cùng công cụ phương Tây.** Nison dành nửa sau cuốn sách của mình cho việc kết hợp nến với các công cụ phân tích phương Tây (Nguồn [8]); phần này kho chưa đọc được.
+- **Nến Nhật cùng công cụ phương Tây.** Nison dành nửa sau cuốn sách của mình cho việc kết hợp nến với các công cụ phân tích phương Tây, vì nến không cho mục tiêu giá (Nguồn [8], tr. 26); phần này kho chưa đọc được.
 - **Tự xây cách làm của mình.** Wyckoff tự đặt sáu nguyên tắc giao dịch cho bản thân và khuyên tập trên giấy hai, ba năm trước khi giao dịch thật (Nguồn [7], tr. 17–18, 48–50). Một cách làm riêng cần đủ ba phần đã có ở các chặng trước (tổng hợp của kho): quy trình vào lệnh, quản lý rủi ro, và cách tự kiểm chứng.
 
 ## Tài liệu gốc
@@ -291,10 +291,10 @@ Bản đồ từng cuốn sách gốc: ý cốt lõi, quy tắc giữ đúng tê
 
 ## Câu hỏi còn mở
 
-- **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*; phần còn lại của chương này và mục cùng tên trong sách năm 2009 chưa đọc được); nửa sau *Studies in Tape Reading* (1910) của Wyckoff và phần lớn các chương XI–XXII sách của Hamilton; sách gốc của Nison phần mô hình nến; sách của Schabacker (1932) và Edwards & Magee (1948) về mẫu hình cổ điển.
+- **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*; phần còn lại của chương này và mục cùng tên trong sách năm 2009 chưa đọc được); sách gốc của Nison phần mô hình nến; sách của Schabacker (1932) và Edwards & Magee (1948) về mẫu hình cổ điển.
 - **Sách nhiều người Việt tìm mà kho mới đọc một phần hoặc chưa đọc:** hai cuốn của Bob Volman mới đọc bản đọc thử ([[sach-bob-volman]]); sách của Lance Beggs chưa đọc.
 - **SMC / ICT** (nhiều người tìm "price action và smc"): chưa viết. Người đặt ra các khái niệm ICT (Michael J. Huddleston) dạy qua video, trang của ông không có định nghĩa dạng văn bản. Các bài kiểm chứng order block, fair value gap tìm được (11/2026) đều là backtest của blog hoặc bên bán phần mềm, chưa có nghiên cứu bình duyệt.
-- **Phần ghép nhiều khung thời gian và phần kết hợp phương pháp còn mỏng:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (đọc nhiều khung thời gian), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
+- **Phần ghép nhiều khung thời gian và phần kết hợp phương pháp còn mỏng:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (đọc nhiều khung thời gian; tìm lại ngày 29/11/2026, không thấy bài gốc năm 1986 hay bản đọc thử chính thức của sách), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
 
 ## Câu hỏi thường gặp
 

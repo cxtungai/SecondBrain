@@ -71,7 +71,7 @@ Với kiểu `FAQPage`, trang thường không còn được hiện nổi bật 
 
 ## Ví dụ
 
-Một ghi chú tri thức trên Second Brain có khối JSON-LD kiểu `Article`:
+Một ghi chú tri thức trên [[second-brain|Second Brain]] có khối JSON-LD kiểu `Article`:
 
 - `headline`, `description`;
 - `datePublished`, `dateModified` lấy từ ngày tạo và ngày sửa;

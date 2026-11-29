@@ -138,7 +138,7 @@ Dùng **chuyển hướng** từ địa chỉ cũ sang địa chỉ mới: đây
 
 ## Ví dụ áp dụng
 
-Trang Second Brain (2026-11-26) làm theo đúng thứ tự trên:
+Trang [[second-brain|Second Brain]] (2026-11-26) làm theo đúng thứ tự trên:
 
 - **Kiểm web thật** thấy 4 lỗi nền: thiếu canonical; robots.txt nằm trong thư mục con nên không có tác dụng; trang chủ thiếu dữ liệu cấu trúc; không có ảnh khi chia sẻ link. Sửa trong chương trình dựng web.
 - **Đăng ký Google**, tài sản kiểu "Tiền tố URL", xác minh bằng thẻ HTML. **Bing** nhập từ Google. Gửi **Brave**.
@@ -179,4 +179,4 @@ Bing có báo cáo AI Performance cho Copilot và câu trả lời AI của Bing
 
 - [[seo-va-geo]]: bản đồ chủ đề
 - [[generative-engine-optimization]], [[du-lieu-co-cau-truc]], [[llms-txt]], [[indexnow]]
-- [[sitemap-xml]], [[robots-txt]]: chưa có ghi chú riêng
+- [[sitemap-xml]], [[robots-txt]]
