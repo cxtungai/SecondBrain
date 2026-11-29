@@ -1,7 +1,7 @@
 //! Kho tri thức: đọc ghi chú, kiểm tra, dựng đồ thị liên kết (links, backlinks, gaps, tags).
 
 use crate::mentions::{find_unlinked_mentions, Mention};
-use crate::render::{atx_heading, content_lines, extract_exercises, has_objectives};
+use crate::render::{atx_heading, citation_uses, content_lines, extract_exercises, has_keypoints, has_objectives};
 use crate::schema::{self, Source, KNOWN_FIELDS};
 use crate::text::{count_words, extract_wikilinks, markdown_to_plain, normalize_for_search, slugify, vi_cmp};
 use regex::Regex;
@@ -345,6 +345,18 @@ fn quality_warnings(note: &Note) -> Vec<(Level, String)> {
             out.push((Level::Warning, msg));
         }
     }
+    // Số nguồn: mọi chỗ dẫn [n] phải có trong danh sách, và mọi nguồn phải được dẫn ở đâu đó.
+    let uses = citation_uses(&note.body);
+    let total = note.sources.len();
+    let over: Vec<String> = uses.keys().filter(|&&n| n == 0 || n > total).map(|n| format!("[{n}]")).collect();
+    if !over.is_empty() {
+        out.push((Level::Warning, format!("Dẫn {} nhưng bài chỉ có {total} nguồn trong sources", over.join(""))));
+    }
+    if note.inbox && note.kind != "source" && !uses.is_empty() {
+        for (i, s) in note.sources.iter().enumerate().filter(|(i, _)| !uses.contains_key(&(i + 1))) {
+            out.push((Level::Warning, format!("Nguồn [{}] \"{}\" không được dẫn ở đâu trong bài — dẫn đúng chỗ nó hỗ trợ, hoặc bỏ khỏi sources", i + 1, s.title)));
+        }
+    }
     for e in extract_exercises(&note.body).iter().filter(|e| !e.has_answer) {
         out.push((Level::Warning, format!("Bài tập \"{}\" chưa có đáp án — thêm đoạn mở bằng **Đáp án:** (người đọc bấm mới hiện)", e.question)));
     }
@@ -620,6 +632,9 @@ impl Kb {
                     }
                     if extract_exercises(&n.body).is_empty() {
                         missing.push("mục \"Bài tập\" (mỗi câu một tiêu đề ###, kèm **Đáp án:**)");
+                    }
+                    if n.word_count >= 1500 && !has_keypoints(&n.body) {
+                        missing.push("mục \"Ý chính cần nhớ\" (bài dài: 3–5 ý cốt lõi, đặt trước Bài tập)");
                     }
                     if !missing.is_empty() {
                         lesson_issues.push(Issue {

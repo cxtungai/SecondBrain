@@ -22,6 +22,7 @@ Bài để đăng lên **chính website Second Brain** (kéo traffic, SEO/GEO) �
 - Mở bài trả lời thẳng câu hỏi chính; mỗi phần một ý; ví dụ cụ thể lấy từ case study trong kho nếu có.
 - Trích nguồn gốc (theo `sources` của ghi chú) cho số liệu và khẳng định quan trọng.
 - Chủ đề tài chính / đầu tư / sức khoẻ: không khuyến nghị, không hứa hẹn kết quả, nêu rủi ro.
+- Viết xong, tự kiểm từng câu theo AGENTS.md mục "Tự kiểm sau khi viết": ghi chú gốc có nói đúng vậy không, ai nói (ý kiến của một tác giả không thành sự thật chung), còn giữ chữ rào và giới hạn không.
 
 ## 3. Giao bài
 

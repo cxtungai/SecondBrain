@@ -83,7 +83,8 @@ document.querySelectorAll('a[href="#cach-duyet"]').forEach((a) =>
   document.addEventListener('click', (e) => {
     const a = e.target.closest('.cite a[data-cite]');
     if (!a) {
-      if (box && !box.contains(e.target)) close();
+      // Bấm ra ngoài, hoặc bấm một liên kết trong hộp (tới mục trong bài, tới nguồn): đóng hộp.
+      if (box && (!box.contains(e.target) || e.target.closest('a'))) close();
       return;
     }
     const li = sourceOf(a.dataset.cite);
@@ -120,4 +121,5 @@ document.querySelectorAll('a[href="#cach-duyet"]').forEach((a) =>
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') close();
   });
+  window.addEventListener('resize', close);
 })();

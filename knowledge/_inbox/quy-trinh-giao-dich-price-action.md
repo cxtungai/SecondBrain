@@ -99,9 +99,9 @@ Sau bài này bạn sẽ:
 
 ### Bước 1 — Đọc bối cảnh
 
-- Thị trường đang có [[xu-huong-gia|xu hướng]] hay đi ngang? Xem cả **khung lớn hơn**, vì xu hướng ở khung nhỏ có thể chỉ là một nhịp trong vùng đi ngang của khung lớn (Nguồn [2]).
+- Thị trường đang có [[xu-huong-gia|xu hướng]] hay đi ngang? Xem cả **khung lớn hơn** (tổng hợp của kho), vì theo Brooks xu hướng ở khung nhỏ có thể chỉ là một nhịp trong vùng đi ngang của khung lớn (Nguồn [2]).
 - Xu hướng mạnh hay yếu? Thanh xu hướng không có bóng ở phía đóng cửa cho thấy thị trường một chiều và mạnh (Nguồn [1]).
-- Wyckoff coi xu hướng là "yếu tố chính" (Nguồn [5], tr. 48) và gọi xu hướng dài hạn là chiếc la bàn để định hướng mọi lệnh (Nguồn [5], tr. 91).
+- Wyckoff coi xu hướng là "yếu tố chính" (Nguồn [5], tr. 48) và gọi xu hướng dài hạn là "chiếc la bàn" (Nguồn [5], tr. 91).
 - Với cổ phiếu, Wyckoff xét theo thứ tự: xu hướng dài hạn của thị trường → ngành → tình hình công ty → ban lãnh đạo → tài chính và lợi nhuận → **cuối cùng** mới là vị trí của cổ phiếu trong sóng trung hạn 30–60 ngày (Nguồn [5], tr. 90). Chi tiết ở [[wyckoff-how-i-trade-and-invest]].
 
 ### Bước 2 — Đánh dấu vùng giá
@@ -149,7 +149,7 @@ Theo Brooks, setup = bối cảnh (các thanh bên trái) + thanh tín hiệu (N
 
 ## Ví dụ áp dụng
 
-Cổ phiếu đang tăng (đỉnh sau vượt đỉnh trước) trên biểu đồ ngày. Sau đỉnh 60.000 đồng, giá điều chỉnh ba phiên về 56.000 đồng.
+Ví dụ giả định: cổ phiếu đang tăng (đỉnh sau vượt đỉnh trước) trên biểu đồ ngày. Sau đỉnh 60.000 đồng, giá điều chỉnh ba phiên về 56.000 đồng.
 
 1. **Bối cảnh:** xu hướng tăng, đây là nhịp điều chỉnh. Setup: vào lệnh thuận chiều ở nhịp điều chỉnh.
 2. **Vùng giá:** 55.500–56.500 đồng (đỉnh cũ trước đợt tăng gần nhất).
@@ -178,6 +178,14 @@ Giới hạn chung:
 - Các tỷ lệ (40–60%, 70%, "ba bốn lần") là **kinh nghiệm cá nhân** của các tác giả, không phải số liệu kiểm chứng. Bằng chứng nghiên cứu ở [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]].
 - Dừng lỗ "2–3 điểm" của Wyckoff là cho cổ phiếu Mỹ những năm 1920; ngày nay cần đổi theo biến động của từng mã.
 - Khối lượng lệnh và giới hạn thua lỗ trên toàn tài khoản thuộc về [[quan-ly-rui-ro-giao-dich]].
+
+## Ý chính cần nhớ
+
+- Quy trình gồm sáu bước: đọc bối cảnh, đánh dấu vùng giá, chờ setup hợp bối cảnh, chờ thanh tín hiệu, đặt lệnh (vào lệnh, dừng lỗ, mục tiêu), rồi quản lý lệnh. Brooks nhấn mạnh quản lý lệnh quan trọng hơn chọn tín hiệu.
+- Setup phải hợp bối cảnh: trong xu hướng thì vào thuận chiều ở nhịp điều chỉnh; trong vùng đi ngang thì mua gần cạnh dưới, bán gần cạnh trên. Brooks chỉ giao dịch ngược xu hướng mạnh khi giá đã phá đường xu hướng rồi có thanh đảo chiều mạnh lúc quay lại kiểm tra đỉnh hoặc đáy cũ.
+- Đặt dừng lỗ ngay khi vào lệnh, và chỉ dời theo hướng có lợi. Wyckoff tự nhận phần lớn khoản lỗ lớn của ông là do không đặt dừng lỗ ngay lúc vào lệnh.
+- Mục tiêu phải đủ lớn so với rủi ro: Wyckoff đòi ít nhất gấp ba, bốn lần; Brooks nhắm ít nhất gấp đôi với lệnh theo sóng. Như ví dụ trong bài, mục tiêu hợp lý không đạt tỷ lệ này thì bỏ qua lệnh.
+- Các tỷ lệ trong bài (40–60%, 70%, "ba bốn lần") là kinh nghiệm cá nhân của các tác giả, không phải số liệu đã kiểm chứng.
 
 ## Bài tập
 

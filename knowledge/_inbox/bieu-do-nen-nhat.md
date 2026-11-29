@@ -94,7 +94,7 @@ Sau bài này bạn sẽ:
 Một cây nến chỉ là một phần thông tin. Brooks nhắc: một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh; phải xem nó trong bối cảnh các thanh trước. Ví dụ, một nến bóng dưới dài nhưng chồng lấn nhiều lên các nến trước có thể chỉ là đi ngang ở khung nhỏ hơn (Nguồn [2]). Cách dùng cụ thể:
 
 - nhóm 1–3 nến có hình dạng đặc trưng (búa, nhấn chìm, sao mai…) → xem [[mau-hinh-nen]];
-- nến tại [[ho-tro-va-khang-cu|hỗ trợ – kháng cự]] hay đường xu hướng → có ý nghĩa hơn nến giữa khoảng trống;
+- nến tại [[ho-tro-va-khang-cu|hỗ trợ – kháng cự]] hay đường xu hướng → có ý nghĩa hơn nến giữa khoảng trống (tổng hợp của kho);
 - nến làm thanh tín hiệu để vào lệnh → xem [[quy-trinh-giao-dich-price-action]].
 
 ### Lịch sử (tóm tắt)
@@ -104,7 +104,7 @@ Một cây nến chỉ là một phần thông tin. Brooks nhắc: một thanh �
 
 ## Ví dụ
 
-Một phiên mở cửa ở 100, lên cao nhất 108, xuống thấp nhất 97 và đóng cửa ở 105. Cây nến khi đó có:
+Ví dụ giả định: một phiên mở cửa ở 100, lên cao nhất 108, xuống thấp nhất 97 và đóng cửa ở 105. Cây nến khi đó có:
 
 - thân xanh (tăng) từ 100 lên 105: bên mua thắng phiên;
 - bóng trên từ 105 lên 108: bên bán đã ép giá xuống từ đỉnh 108;
@@ -117,6 +117,13 @@ Một phiên mở cửa ở 100, lên cao nhất 108, xuống thấp nhất 97 v
 - **"Một cây nến đẹp là đủ để vào lệnh."** Cần bối cảnh và xác nhận (Nguồn [1][2]).
 - **"Doji là tín hiệu đảo chiều."** Đứng một mình thì doji trung tính (Nguồn [1]).
 - **"Homma phát minh ra biểu đồ nến."** Điều này còn tranh cãi; chính Nison nghi ngờ nó (Nguồn [3]).
+
+## Ý chính cần nhớ
+
+- Mỗi cây nến thể hiện bốn mức giá của một phiên: giá mở cửa và đóng cửa tạo thành thân nến, giá cao nhất và thấp nhất là hai đầu bóng nến. Nến không cho biết trong phiên giá đi lên trước hay xuống trước.
+- Thân nến cho biết bên nào thắng phiên và thắng mạnh hay yếu: thân dài là một bên kiểm soát, thân ngắn là hai bên giằng co. Brooks chia mọi thanh thành thanh xu hướng và thanh cân bằng.
+- Bóng nến cho biết giá đã bị từ chối ở đâu. Bóng dưới dài: bên bán đẩy giá xuống sâu nhưng bên mua kéo lên lại; bóng trên dài thì ngược lại.
+- Một cây nến phải đọc trong bối cảnh. Doji đứng một mình là trung tính, và Brooks nhắc một thanh đảo chiều đơn lẻ không đủ lý do để vào lệnh.
 
 ## Bài tập
 

@@ -123,7 +123,7 @@ Sau bài này bạn sẽ:
 
 - **Cung – cầu.** Các nguồn giáo dục thứ cấp giải thích hỗ trợ và kháng cự là nơi cung và cầu gặp nhau. Tại hỗ trợ, cầu được cho là đủ mạnh để chặn đà giảm; tại kháng cự, nguồn bán đủ mạnh để chặn đà tăng (Nguồn [3]).
 - **Người kẹt hàng muốn hoà vốn.** Những người đã mua ở một đỉnh cũ rồi bị lỗ thường muốn bán khi giá quay lại mức mua của họ. Lượng bán này tạo kháng cự (ChartSchool gọi là "nguồn cung phía trên") (Nguồn [3]).
-- **Kỳ vọng chung, tự ứng nghiệm.** Nhiều người cùng nhìn một mức giá và cùng hành động ở đó, nên mức giá đó có tác dụng thật (Nguồn [1][4]). Theo Britannica, tác dụng này chủ yếu trong ngắn hạn; về lâu dài, yếu tố cơ bản của tài sản thường lấn át (Nguồn [4]).
+- **Kỳ vọng chung, tự ứng nghiệm.** Một cách giải thích được Osler và Britannica nêu: nhiều người cùng nhìn một mức giá và cùng hành động ở đó, nên mức giá đó có tác dụng thật (Nguồn [1][4]). Theo Britannica, tác dụng này chủ yếu trong ngắn hạn; về lâu dài, yếu tố cơ bản của tài sản thường lấn át (Nguồn [4]).
 - **Lệnh dồn quanh số tròn.** Trên thị trường ngoại hối, lệnh chốt lời dồn mạnh đúng tại số tròn nên giá hay bật lại ở đó. Lệnh cắt lỗ thì nằm ngay bên kia số tròn, nên khi giá vượt qua, các lệnh này khớp và đẩy giá chạy tiếp (Nguồn [2]). Trong dữ liệu của Osler, 96% mức hỗ trợ/kháng cự được công bố tận cùng bằng 0 hoặc 5 (Nguồn [1]).
 
 ### Cách xác định
@@ -132,7 +132,7 @@ Sau bài này bạn sẽ:
 - **Cạnh trên và cạnh dưới của vùng đi ngang** (Nguồn [3]).
 - **Đường xu hướng**: hỗ trợ/kháng cự dạng đường chéo (xem [[xu-huong-gia]]).
 - **Số tròn** và mức giá có nhiều lệnh lớn (Nguồn [1]).
-- **Vùng hay đường?** Mức giá chính xác hợp với vùng đi ngang hẹp và ngắn (dưới khoảng hai tháng). Vùng đi ngang rộng và dài thì nên dùng **vùng** giá (Nguồn [3]). Các công ty chuyên nghiệp cũng ít khi đồng ý với nhau về vị trí chính xác (Nguồn [1]), nên coi hỗ trợ/kháng cự là vùng là cách an toàn hơn.
+- **Vùng hay đường?** Mức giá chính xác hợp với vùng đi ngang hẹp và ngắn (dưới khoảng hai tháng). Vùng đi ngang rộng và dài thì nên dùng **vùng** giá (Nguồn [3]). Các công ty chuyên nghiệp cũng ít khi đồng ý với nhau về vị trí chính xác (Nguồn [1]), nên coi hỗ trợ/kháng cự là vùng là cách an toàn hơn (tổng hợp của kho).
 
 ### Đổi vai khi bị phá
 
@@ -157,7 +157,7 @@ Osler kiểm tra các mức hỗ trợ/kháng cự do 6 công ty (ngân hàng th
 
 ## Ví dụ
 
-Cổ phiếu dao động giữa 40.000 và 46.000 đồng suốt ba tháng: 40.000 là hỗ trợ, 46.000 là kháng cự. Một hôm giá vượt 46.000 và đóng cửa ở 47.500 hai phiên liền (đã qua bộ lọc "nhiều phiên đóng cửa bên ngoài"). Tuần sau giá điều chỉnh về 46.200 rồi bật lên: kháng cự cũ 46.000 đã thành hỗ trợ mới. Người giao dịch price action có thể tìm tín hiệu mua ở nhịp quay lại kiểm tra này, với dừng lỗ dưới khoảng 45.500 (Nguồn [3][5]).
+Ví dụ giả định: cổ phiếu dao động giữa 40.000 và 46.000 đồng suốt ba tháng: 40.000 là hỗ trợ, 46.000 là kháng cự. Một hôm giá vượt 46.000 và đóng cửa ở 47.500 hai phiên liền (đã qua bộ lọc "nhiều phiên đóng cửa bên ngoài"). Tuần sau giá điều chỉnh về 46.200 rồi bật lên: kháng cự cũ 46.000 đã thành hỗ trợ mới. Người giao dịch price action có thể tìm tín hiệu mua ở nhịp quay lại kiểm tra này, với dừng lỗ dưới khoảng 45.500 (Nguồn [3][5]).
 
 ## Hiểu sai thường gặp
 
@@ -165,6 +165,14 @@ Cổ phiếu dao động giữa 40.000 và 46.000 đồng suốt ba tháng: 40.0
 - **"Hỗ trợ là một đường chính xác."** Nên coi đó là một vùng, nhất là với vùng đi ngang rộng (Nguồn [3]).
 - **"Giá vượt kháng cự một chút là phá vỡ."** Cần bộ lọc xác nhận; phá vỡ giả rất thường gặp (Nguồn [5]).
 - **"Dự báo được thì kiếm lời được."** Nghiên cứu của Osler không kiểm tra lợi nhuận (Nguồn [1]).
+
+## Ý chính cần nhớ
+
+- Hỗ trợ là vùng giá nơi đà giảm thường dừng lại, kháng cự là vùng giá nơi đà tăng thường dừng lại. Trong tài liệu gốc, Wyckoff gọi điểm kháng cự là mức giá thị trường quay đầu sau một nhịp hồi; lý thuyết Dow coi hai cạnh của vùng đi ngang hẹp là ranh giới của giai đoạn tích luỹ hoặc phân phối.
+- Các cách giải thích vì sao chúng hình thành: cung và cầu gặp nhau, người kẹt hàng muốn bán hoà vốn, kỳ vọng chung tự ứng nghiệm, và lệnh dồn quanh số tròn trên thị trường ngoại hối.
+- Nên coi hỗ trợ, kháng cự là một vùng hơn là một đường chính xác. Khi bị phá, kháng cự cũ thường thành hỗ trợ mới; quy tắc này lấy từ nguồn thứ cấp, chưa đối chiếu tài liệu gốc.
+- Phá vỡ cần bộ lọc xác nhận. Giá phá ra rồi quay lại ngay là phá vỡ giả; sau đó giá phá theo hướng ngược lại là phá vỡ thất bại, một cái bẫy với người vào theo phá vỡ ban đầu.
+- Nghiên cứu của Osler trên ba tỷ giá (1996–1998): xu hướng trong ngày dừng tại các mức được công bố thường xuyên hơn tại mức ngẫu nhiên, nhưng nghiên cứu không kiểm tra giao dịch theo các mức đó có lãi hay không.
 
 ## Bài tập
 

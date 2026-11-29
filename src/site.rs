@@ -4,7 +4,7 @@
 use crate::articles::{intent_label, Article, INTENTS};
 use crate::kb::{level_name, Kb, Level, Note};
 use crate::project::Loaded;
-use crate::render::{extract_exercises, exercises_id, extract_faq, extract_headings, render_html, to_portable_markdown, LinkTarget};
+use crate::render::{citation_uses, extract_exercises, exercises_id, extract_faq, extract_headings, merge_locs, render_html, to_portable_markdown, LinkTarget};
 use crate::schema::{self, credibility_info, source_kind_label, status_info, type_label, NOTE_TYPES, STATUSES};
 use crate::seo;
 use crate::text::{format_date, markdown_to_plain, slugify, strip_diacritics, today, vi_cmp};
@@ -614,17 +614,24 @@ impl Site {
                 json!({"num": k + 1, "title": l.heading, "id": l.id, "status": parts.join(" · "), "empty": all > 0 && count == 0})
             })
             .collect();
+        // Mỗi nguồn: được dẫn ở những mục nào, những trang nào (như "hướng dẫn nguồn" của NotebookLM).
+        let uses = citation_uses(&note.body);
         let sources: Vec<Json> = note
             .sources
             .iter()
-            .map(|s| {
+            .enumerate()
+            .map(|(i, s)| {
+                let used = uses.get(&(i + 1)).map(|u| {
+                    let shown: Vec<Json> = u.sections.iter().take(4).map(|(name, id)| json!({"name": name, "id": id})).collect();
+                    json!({"sections": shown, "more": u.sections.len().saturating_sub(4), "locs": merge_locs(&u.locs)})
+                });
                 let meta: Vec<String> = [s.kind.as_deref().and_then(source_kind_label).map(String::from), s.author.clone(), s.publisher.clone(), s.date.clone()]
                     .into_iter()
                     .flatten()
                     .collect();
                 json!({"title": s.title, "url": s.url, "meta": meta.join(" · "), "accessed": s.accessed.as_deref().map(format_date),
                     "cred": cred_view(s.credibility.map(|c| c as f64), true, None), "credibility_note": s.credibility_note, "note": s.note,
-                    "primary": s.primary})
+                    "primary": s.primary, "used": used})
             })
             .collect();
         let articles: Vec<Json> = if note.inbox { vec![] } else { self.data.articles.for_note(&note.slug).iter().map(|a| self.article_card(a)).collect() };
@@ -1533,6 +1540,33 @@ mod tests {
         let page = String::from_utf8(site.render("duyet/notes/du/").unwrap().body).unwrap();
         assert!(page.contains("href=\"#bai-tap\">📝 2 bài tập tự kiểm tra</a>"));
         assert!(page.contains("<summary>Xem đáp án</summary>"));
+    }
+
+    #[test]
+    fn nguon_khong_dung_va_y_chinh_bai_dai() {
+        let srcs = "sources:\n  - title: Sách A\n    credibility: 4\n  - title: Sách B\n    credibility: 3\n";
+        let note = |path: &str, kind: &str, body: &str| FileEntry {
+            path: path.into(),
+            raw: format!("---\ntitle: T\ntype: {kind}\nsummary: Mẫu.\nstatus: draft\n{srcs}created: 2026-01-01\n---\n{body}\n"),
+        };
+        let long = format!("D là gì (Nguồn [1], tr. 5). Sai số (Nguồn [3]).\n\n## Mục tiêu bài học\n\n- Nêu được D\n\n## Giải thích\n\n{}\n\n\
+            ## Bài tập\n\n### Câu 1: D?\n\n**Đáp án:** D.\n", "chữ ".repeat(1600));
+        let files = vec![
+            note("knowledge/_inbox/chu.md", "topic", "Giới thiệu (Nguồn [1][2]).\n\n## Lộ trình học\n\n### Vì sao\n<!-- cấp 2 · Hiểu -->\n\n- [[dai]]\n"),
+            note("knowledge/_inbox/dai.md", "concept", &long),
+        ];
+        let kb = Kb::build(&files, true);
+        let msgs: Vec<&str> = kb.issues.iter().filter(|i| i.path.ends_with("/dai.md")).map(|i| i.message.as_str()).collect();
+        assert!(msgs.iter().any(|m| m.contains("Dẫn [3] nhưng bài chỉ có 2 nguồn")), "{msgs:?}");
+        assert!(msgs.iter().any(|m| m.contains("Nguồn [2] \"Sách B\" không được dẫn")), "{msgs:?}");
+        assert!(msgs.iter().any(|m| m.contains("Ý chính cần nhớ")), "{msgs:?}");
+        assert!(!kb.issues.iter().any(|i| i.path.ends_with("/chu.md") && i.message.contains("không được dẫn")));
+
+        let articles = Articles::build(&[], &kb, true);
+        let site = Site::new(Loaded { config: Config::default(), config_error: None, kb, articles, figures: Default::default() }, "/Repo", None, false)
+            .into_review(Review { repo: Some("chu/kho".into()), branch: Some("main".into()) });
+        let page = String::from_utf8(site.render("duyet/notes/dai/").unwrap().body).unwrap();
+        assert!(page.contains("<li id=\"nguon-1\">") && page.contains("Dùng ở mục: Mở đầu · tr. 5"), "{page}");
     }
 
     #[test]

@@ -145,6 +145,8 @@ pub fn atx_heading(line: &str) -> Option<(usize, &str)> {
 
 static EXERCISE_HEADING: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(bai-tap|tu-kiem-tra|cau-hoi-on-tap)").unwrap());
 static OBJECTIVES_HEADING: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(muc-tieu-bai-hoc|sau-bai-nay)").unwrap());
+/// "Ý chính cần nhớ": tóm tắt cuối bài học dài (người dùng đồng ý 2026-11-29).
+static KEYPOINTS_HEADING: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(y-chinh|ghi-nho|tom-tat-bai)").unwrap());
 
 /// Phần ẩn trong một bài tập: đoạn mở bằng **Đáp án:** hoặc **Gợi ý:**.
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -211,10 +213,15 @@ pub fn has_objectives(markdown: &str) -> bool {
     all_headings(markdown).iter().any(|h| h.depth == 2 && OBJECTIVES_HEADING.is_match(&h.id))
 }
 
+pub fn has_keypoints(markdown: &str) -> bool {
+    all_headings(markdown).iter().any(|h| h.depth == 2 && KEYPOINTS_HEADING.is_match(&h.id))
+}
+
 #[derive(Clone, Copy, PartialEq)]
 enum Block {
     Other,
     Objectives,
+    KeyPoints,
     Exercises,
 }
 
@@ -255,7 +262,7 @@ fn reveal_label(events: &mut [Event<'_>], start: usize) -> Option<(Reveal, usize
     Some((kind, j))
 }
 
-/// Mục "Mục tiêu bài học" hiện thành khung; trong mục "Bài tập", đoạn mở bằng **Đáp án:** / **Gợi ý:**
+/// Mục "Mục tiêu bài học" và "Ý chính cần nhớ" hiện thành khung; trong mục "Bài tập", đoạn mở bằng **Đáp án:** / **Gợi ý:**
 /// cùng phần sau nó (tới tiêu đề kế tiếp) thành phần ẩn, bấm mới hiện (thẻ <details>, không cần JavaScript).
 /// Không bọc thẻ nào quanh tiêu đề, để hình minh hoạ vẫn chèn đúng cuối mục (`minh_hoa::insert`).
 fn learning_blocks(mut events: Vec<Event<'_>>) -> Vec<Event<'_>> {
@@ -275,6 +282,8 @@ fn learning_blocks(mut events: Vec<Event<'_>>) -> Vec<Event<'_>> {
                     let id = id.as_deref().unwrap_or("");
                     block = if OBJECTIVES_HEADING.is_match(id) {
                         Block::Objectives
+                    } else if KEYPOINTS_HEADING.is_match(id) {
+                        Block::KeyPoints
                     } else if EXERCISE_HEADING.is_match(id) {
                         Block::Exercises
                     } else {
@@ -283,12 +292,13 @@ fn learning_blocks(mut events: Vec<Event<'_>>) -> Vec<Event<'_>> {
                 }
                 let class = match (block, lv) {
                     (Block::Objectives, 2) => Some("objectives-title"),
+                    (Block::KeyPoints, 2) => Some("keypoints-title"),
                     (Block::Exercises, 2) => Some("exercises-title"),
                     (Block::Exercises, 3) => Some("exercise-title"),
                     _ => None,
                 };
                 classes.extend(class.map(CowStr::from));
-                box_after_title = block == Block::Objectives && lv == 2;
+                box_after_title = matches!(block, Block::Objectives | Block::KeyPoints) && lv == 2;
             } else if block == Block::Exercises && matches!(events[i], Event::Start(Tag::Paragraph)) {
                 if let Some((kind, j)) = reveal_label(&mut events, i + 1) {
                     if let Some(close) = open.take() {
@@ -320,7 +330,7 @@ fn learning_blocks(mut events: Vec<Event<'_>>) -> Vec<Event<'_>> {
         out.push(std::mem::replace(&mut events[i], Event::SoftBreak));
         i += 1;
         if title_ends {
-            out.push(raw_html("<div class=\"objectives\">"));
+            out.push(raw_html(if block == Block::KeyPoints { "<div class=\"keypoints\">" } else { "<div class=\"objectives\">" }));
             open = Some("</div>");
             box_after_title = false;
         }
@@ -359,6 +369,105 @@ fn citations_to_html(text: &str) -> String {
             format!("<sup class=\"cite\">{links}</sup>")
         })
         .to_string()
+}
+
+/// Một nguồn được dẫn ở đâu trong bài: các mục cấp 2 (tên, id; "Mở đầu" nếu trước mục đầu tiên)
+/// và các vị trí trong tài liệu (trang, mục, bảng) theo thứ tự gặp.
+#[derive(Debug, Clone, Default, PartialEq)]
+pub struct CiteUse {
+    pub sections: Vec<(String, String)>,
+    pub locs: Vec<String>,
+}
+
+/// Đếm chỗ dẫn nguồn trong bài theo từng số nguồn (ngoài code và chú thích), như phần
+/// "hướng dẫn nguồn" của NotebookLM: người đọc biết nguồn nào hỗ trợ phần nào của bài.
+pub fn citation_uses(markdown: &str) -> std::collections::BTreeMap<usize, CiteUse> {
+    // Mục gần nhất cấp 2 hoặc 3 (vd. "Bước 2 — Quy tắc 2%" thay vì "Các bước / thành phần"),
+    // trừ câu hỏi trong "Câu hỏi thường gặp": khi đó lấy tên mục cấp 2.
+    let mut heads: Vec<(usize, String, String)> = Vec::new();
+    let mut parent: Option<(String, String)> = None;
+    for (ev, range) in Parser::new_ext(markdown, options()).into_offset_iter() {
+        if let Event::Start(Tag::Heading { level, .. }) = ev {
+            let lv = level_num(level);
+            if lv > 3 {
+                continue;
+            }
+            let first = markdown[range.clone()].lines().next().unwrap_or("");
+            let text = markdown_to_plain(&HEADING_SUFFIX.replace(&HEADING_PREFIX.replace(first, ""), ""));
+            let id = slugify(&text);
+            if lv <= 2 {
+                parent = Some((id.clone(), text.clone()));
+                heads.push((range.start, id, text));
+            } else if let Some((pid, ptext)) = parent.as_ref().filter(|(pid, _)| FAQ_HEADING.is_match(pid)) {
+                heads.push((range.start, pid.clone(), ptext.clone()));
+            } else {
+                heads.push((range.start, id, text));
+            }
+        }
+    }
+    let base = markdown.as_ptr() as usize;
+    let mut out: std::collections::BTreeMap<usize, CiteUse> = Default::default();
+    for line in content_lines(markdown) {
+        let at = line.as_ptr() as usize - base;
+        let section = heads
+            .iter()
+            .rev()
+            .find(|(o, ..)| *o <= at)
+            .map(|(_, id, text)| (text.clone(), id.clone()))
+            .unwrap_or_else(|| ("Mở đầu".to_string(), String::new()));
+        for c in CITATION_GROUP.captures_iter(line) {
+            let loc = c.get(2).map(|m| m.as_str().trim().trim_end_matches(',').trim().to_string()).unwrap_or_default();
+            for n in CITE_NUM.captures_iter(&c[1]) {
+                let Ok(n) = n[1].parse::<usize>() else { continue };
+                let u = out.entry(n).or_default();
+                if !u.sections.contains(&section) {
+                    u.sections.push(section.clone());
+                }
+                if !loc.is_empty() && !u.locs.contains(&loc) {
+                    u.locs.push(loc.clone());
+                }
+            }
+        }
+    }
+    out
+}
+
+/// Gộp các vị trí: "tr. 48", "tr. 36, 92", "mục 4" → "tr. 36, 48, 92; mục 4".
+pub fn merge_locs(locs: &[String]) -> String {
+    let mut pages: Vec<String> = Vec::new();
+    let mut other: Vec<String> = Vec::new();
+    for l in locs {
+        match l.strip_prefix("tr.") {
+            Some(p) => {
+                for part in p.split(',').map(str::trim).filter(|x| !x.is_empty()) {
+                    if !pages.iter().any(|x| x == part) {
+                        pages.push(part.to_string());
+                    }
+                }
+            }
+            None => other.push(l.clone()),
+        }
+    }
+    // Khoảng trang "146–147" và trang đơn 147: bỏ trang đơn đã nằm trong khoảng.
+    let span = |s: &str| -> Option<(u32, u32)> {
+        let mut it = s.split(['–', '-']).map(|x| x.trim().parse::<u32>().ok());
+        let a = it.next()??;
+        let b = it.next().flatten().unwrap_or(a);
+        Some((a, b))
+    };
+    let ranges: Vec<(u32, u32)> = pages.iter().filter_map(|p| span(p)).filter(|(a, b)| a < b).collect();
+    pages.retain(|p| match span(p) {
+        Some((a, b)) if a == b => !ranges.iter().any(|&(x, y)| x <= a && a <= y),
+        _ => true,
+    });
+    let first_num = |s: &String| s.chars().take_while(|c| c.is_ascii_digit()).collect::<String>().parse::<u32>().unwrap_or(u32::MAX);
+    pages.sort_by_key(first_num);
+    let mut parts = Vec::new();
+    if !pages.is_empty() {
+        parts.push(format!("tr. {}", pages.join(", ")));
+    }
+    parts.extend(other);
+    parts.join("; ")
 }
 
 /// Bỏ chỗ dẫn nguồn khỏi một đoạn chữ thuần (vd. câu trả lời FAQ đưa cho Google, nơi số nguồn không có nghĩa).
@@ -488,6 +597,24 @@ pub fn to_portable_markdown(markdown: &str, resolve: &dyn Fn(&str) -> Option<(St
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn y_chinh_va_nguon_dung_o_dau() {
+        let md = "Mở (Nguồn [1]).\n\n## Định nghĩa\n\nA (Nguồn [2], tr. 48). B (Nguồn [2], tr. 36, 92). C (Nguồn [1][3]).\n\n\
+            ## Ý chính cần nhớ\n\n- Một.\n- Hai.\n\n## Bài tập\n\n```\n(Nguồn [9])\n```\n";
+        let u = citation_uses(md);
+        assert_eq!(u[&1].sections, [("Mở đầu".to_string(), String::new()), ("Định nghĩa".to_string(), "dinh-nghia".to_string())]);
+        assert_eq!(merge_locs(&u[&2].locs), "tr. 36, 48, 92");
+        assert_eq!(merge_locs(&["mục 4".to_string(), "tr. 5".to_string()]), "tr. 5; mục 4");
+        assert_eq!(merge_locs(&["tr. 147".to_string(), "tr. 146–147, 42".to_string()]), "tr. 42, 146–147");
+        let faq = citation_uses("## Cách làm\n\n### Bước 1 — Chọn\n\nX (Nguồn [1]).\n\n## Câu hỏi thường gặp\n\n### Y là gì?\n\nY (Nguồn [1]).\n");
+        assert_eq!(faq[&1].sections.iter().map(|s| s.0.as_str()).collect::<Vec<_>>(), ["Bước 1 — Chọn", "Câu hỏi thường gặp"]);
+        assert!(u.contains_key(&3) && !u.contains_key(&9), "trong code không tính");
+        assert!(has_keypoints(md));
+        let html = render_html(md, &|_, _| None, &|t| t.to_string()).replace('\n', "");
+        assert!(html.contains("keypoints-title") && html.contains("<div class=\"keypoints\"><ul><li>Một.</li>"), "{html}");
+        assert!(html.contains("</ul></div><h2"), "khung đóng trước mục kế tiếp: {html}");
+    }
 
     #[test]
     fn nguon_thanh_so_nho() {

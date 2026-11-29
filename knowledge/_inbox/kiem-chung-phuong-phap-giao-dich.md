@@ -108,7 +108,7 @@ Phí giao dịch và việc có bán khống được hay không có thể làm 
 
 ## Ví dụ áp dụng
 
-Sullivan, Timmermann và White (1999) kiểm lại nghiên cứu nổi tiếng của Brock, Lakonishok và LeBaron (1992), vốn thấy 26 quy tắc kỹ thuật đều thắng việc giữ tiền mặt trên dữ liệu Dow Jones (Nguồn [2]):
+Sullivan, Timmermann và White (1999) kiểm lại nghiên cứu của Brock, Lakonishok và LeBaron (1992), vốn thấy 26 quy tắc kỹ thuật đều thắng việc giữ tiền mặt trên dữ liệu Dow Jones (Nguồn [2]):
 
 1. **Mở rộng phép thử:** họ dựng gần 8.000 biến thể quy tắc và áp lên 100 năm dữ liệu Dow Jones (1897–1996) (Nguồn [2]).
 2. **Trong giai đoạn cũ (1897–1986):** một số quy tắc vẫn thắng mốc chuẩn kể cả sau khi đã tính tới việc thử nhiều quy tắc (Nguồn [2]).

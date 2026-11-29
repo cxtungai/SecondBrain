@@ -126,6 +126,13 @@ Bạn mua 1.000 cổ phiếu ở 30.000 đồng và muốn cắt lỗ nếu giá
 - **"Giá giao dịch gần nhất là giá mình sẽ được khớp."** Với lệnh thị trường, điều đó không chắc (Nguồn [1]).
 - **"Sàn nào cũng có lệnh dừng."** Danh sách lệnh của HOSE không có; lệnh điều kiện là tính năng riêng của từng công ty (Nguồn [3][4]).
 
+## Ý chính cần nhớ
+
+- Theo SEC, mỗi loại lệnh đổi một thứ lấy một thứ: lệnh thị trường chắc được khớp nhưng không chắc giá; lệnh giới hạn chắc giá nhưng chỉ khớp khi giá chạm mức đặt.
+- Giá dừng chỉ là điểm kích hoạt. Lệnh dừng thành lệnh thị trường nên giá khớp có thể lệch xa giá dừng; lệnh dừng giới hạn tránh được giá quá tệ nhưng có thể không khớp, đúng lúc cần thoát nhất.
+- Lệnh dừng mua đặt trên giá hiện tại, lệnh dừng bán đặt dưới. Brooks khuyên người mới vào lệnh bằng lệnh dừng, để lệnh chỉ khớp khi giá đã đi theo hướng mình dự định.
+- Danh sách lệnh của sàn HOSE (LO, MTL, MOK, MAK, ATO, ATC, PLO) không có lệnh dừng. Lệnh điều kiện là tính năng riêng trên hệ thống của từng công ty chứng khoán, cần đọc hướng dẫn của công ty mình dùng.
+
 ## Bài tập
 
 Tự làm trước, rồi mới mở đáp án. Mọi con số giá là **giả định** để luyện tập.

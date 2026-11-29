@@ -124,7 +124,8 @@ Git giữ mọi phiên bản mãi mãi, nên mỗi byte thừa sẽ nằm trong 
 - Lưu vào `knowledge/_inbox/<slug>.md` (slug không dấu, chữ thường, nối bằng `-`). Ghi chú con cũng để trong `_inbox`.
 - `./sb check --inbox` → không còn lỗi cho các file vừa tạo.
 - `./sb seo <slug> --drafts` → xem gợi ý SEO/GEO. Sửa cách trình bày khi hợp lý; gợi ý nào mà sửa sẽ hại độ chính xác thì để nguyên và nêu trong báo cáo.
-- Kiểm số nguồn: mọi nguồn trong `sources` đều được trích, và không có `[n]` nào vượt quá danh sách.
+- Kiểm số nguồn: mọi nguồn trong `sources` đều được trích, và không có `[n]` nào vượt quá danh sách (`./sb check` cảnh báo cả hai).
+- **Tự kiểm từng câu** theo 6 câu hỏi trong AGENTS.md, mục "Tự kiểm sau khi viết": nguồn có nói đúng vậy không, ai nói, còn giữ chữ rào không, có tự mô tả nguồn không, ghép nguồn có đúng không, tóm tắt có thêm bớt gì không. Lỗi hay gặp nhất của AI khi tóm tắt là biến ý kiến của một người thành sự thật chung (Hagar và cộng sự, 2025).
 - `./sb kb mentions <slug>` → thêm các liên kết bị sót.
 - Đọc lại từng số liệu trong bài, so với bảng khẳng định (đúng số, đúng nguồn, đúng bối cảnh).
 - Có dùng harness: `verify` → viết `review-evidence.md` (đã đọc gì, chưa đọc được gì) → `review` → `finish`.

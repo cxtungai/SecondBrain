@@ -94,6 +94,16 @@ Nội dung bài: trích nguồn bằng số thứ tự trong `sources`, ví dụ
 - Câu định nghĩa và số liệu vẫn phải có nguồn trong chính đoạn đó (quy tắc tài liệu gốc ở dưới không đổi).
 - Không dẫn nguồn trong "Mục tiêu bài học" và "Bài tập" (thân bài đã dẫn); mỗi câu trả lời FAQ dẫn một lần là đủ.
 - Trên web, chỗ dẫn hiện thành số nhỏ `[2]` trên dòng (kiểu Wikipedia); bấm vào thì hiện tên nguồn, trang, độ uy tín ngay tại chỗ. File `.md`, `llms.txt` giữ nguyên chữ `(Nguồn [2])` cho AI agent.
+- Mỗi nguồn trong mục "Nguồn tham khảo" tự hiện **"Dùng ở mục: …"** kèm các trang được dẫn (chương trình đếm từ chỗ dẫn trong bài, như phần "hướng dẫn nguồn" của NotebookLM). Nguồn không được dẫn ở đâu, hoặc chỗ dẫn `[n]` vượt quá danh sách nguồn, thì `./sb check` cảnh báo. Muốn nói rõ hơn nguồn hỗ trợ ý gì thì ghi trường `note` của nguồn ("Dùng cho: định nghĩa xu hướng theo Dow").
+
+**Tự kiểm sau khi viết** (người dùng đồng ý 2026-11-29, học từ NotebookLM). Nghiên cứu của Hagar, Agustianto và Diakopoulos (2025) so ba công cụ AI tóm tắt tài liệu: lỗi hay gặp nhất không phải bịa số mà là "tự tin quá mức khi diễn giải": ý kiến của một người thành sự thật chung, và AI tự thêm nhận xét về tài liệu. Công cụ buộc ghi nguồn cho từng ý (NotebookLM) mắc ít lỗi nhất. Viết xong một bài (ghi chú, bài viết, content), đọc lại từng câu và hỏi:
+
+1. **Nguồn có nói đúng như vậy không?** Không tìm thấy trong nguồn thì bỏ, hoặc ghi rõ "(tổng hợp của kho)" nếu là suy ra từ nhiều nguồn.
+2. **Ai nói?** Ý kiến, ước tính, kinh nghiệm của một tác giả giữ tên người nói ("Brooks cho rằng…", "theo ước tính của Brooks, khoảng 80%…"), không viết thành sự thật chung ("phần lớn nỗ lực đảo chiều thất bại").
+3. **Còn giữ chữ rào và điều kiện của nguồn không?** "Thường", "khoảng", "có lẽ", "trong mẫu 1897–1996", "ở thị trường Mỹ" phải còn nguyên.
+4. **Có tự mô tả nguồn không?** Không viết về tài liệu điều nó không tự nói ("sách dành cho người mới", "được giới chuyên môn đánh giá cao"). Đánh giá nguồn chỉ nằm ở điểm uy tín và `credibility_note`.
+5. **Ghép nhiều nguồn có đúng không?** Chỉ viết chung một câu khi các nguồn nói cùng một ý; nói khác nhau thì nêu riêng từng bên.
+6. **Tóm tắt có thêm hay bớt gì không?** `summary`, mở đầu, "Ý chính cần nhớ", câu trả lời FAQ không được có dữ kiện mà thân bài không có, và không được bỏ giới hạn hay chỗ còn tranh cãi.
 
 ## Thang điểm uy tín nguồn
 
@@ -190,6 +200,7 @@ Người dùng dặn (2026-11-26): bài cấp **Hiểu** và **Vận dụng** ph
 - `## Bài tập`: đặt trước "Câu hỏi thường gặp". Số câu tuỳ độ dài bài (bài ngắn 1–2 câu, bài dài tới 5 câu), mỗi câu là `### Câu 1: …`, đề bài ngay dưới, rồi một đoạn mở bằng `**Đáp án:**`; có thể thêm `**Gợi ý:**` trước đáp án. Trên web, gợi ý và đáp án ẩn, bấm mới hiện (phần ẩn kéo tới câu kế tiếp). File `.md`, `llms.txt` và bản cho AI vẫn có đủ đáp án.
 - Mỗi mục tiêu có ít nhất một câu kiểm tra. Ưu tiên câu bắt người đọc tự nhớ lại, tự giải thích, tự làm, hơn là chọn đáp án có sẵn.
 - **Nguồn:** đề và đáp án chỉ dùng điều đã có trong chính bài, đúng định nghĩa gốc, dẫn `(Nguồn [n])` như phần thân bài. Số liệu tự đặt ra để luyện (giá, khối lượng lệnh) ghi rõ "giả định". Không thêm dữ kiện mới chỉ để có câu hỏi.
+- `## Ý chính cần nhớ` (người dùng đồng ý 2026-11-29, như phần tóm tắt cuối chương của OpenStax và bản tóm lược của NotebookLM): bài học dài (từ khoảng 1.500 từ) có mục này ngay trước "Bài tập". 3–5 gạch đầu dòng, mỗi dòng một ý cốt lõi viết thành câu tự đứng được; chỉ gói lại điều thân bài đã nói (không thêm dữ kiện, không dẫn nguồn), giữ người nói và chữ rào như thân bài. Trên web hiện thành khung 📌. `./sb check` nhắc bài cấp Hiểu / Vận dụng dài mà chưa có.
 - Bài tập không phải FAQ: "Câu hỏi thường gặp" trả lời điều người đọc hay hỏi (Google/AI dùng), còn "Bài tập" để người học tự luyện.
 - Hình cho một câu: `minh-hoa/<slug>.md`, mục `## Câu 1: …` (cùng tên tiêu đề câu). Hình nằm sau đề, trước đáp án ẩn.
 - `./sb check` cảnh báo bản nháp cấp Hiểu / Vận dụng thiếu một trong hai mục, và câu bài tập thiếu đáp án. Trang bài hiện "📝 N bài tập tự kiểm tra"; `knowledge.json` có `exercises` (số câu).

@@ -54,7 +54,7 @@ research:
 
 - **Ba định dạng** Google đọc được: JSON-LD, Microdata, RDFa. Cả ba đều được chấp nhận nếu đúng cú pháp, nhưng Google **khuyên dùng JSON-LD**: một khối `<script type="application/ld+json">` tách riêng khỏi phần chữ của trang (Nguồn [1]).
 - **Từ vựng:** phần lớn theo schema.org. Riêng về cách Google xử lý thì tài liệu Google Search Central mới là căn cứ, không phải schema.org (Nguồn [1]).
-- **Nguyên tắc quan trọng nhất:** không đánh dấu thông tin **mà người đọc không thấy trên trang**, kể cả khi thông tin đó đúng (Nguồn [1]). Hướng dẫn về AI của Google cũng nhắc dữ liệu có cấu trúc phải **khớp với chữ hiện trên trang** (Nguồn [4]).
+- **Nguyên tắc:** không đánh dấu thông tin **mà người đọc không thấy trên trang**, kể cả khi thông tin đó đúng (Nguồn [1]). Hướng dẫn về AI của Google cũng nhắc dữ liệu có cấu trúc phải **khớp với chữ hiện trên trang** (Nguồn [4]).
 - **Ít mà đủ hơn nhiều mà sai:** nên điền ít thuộc tính nhưng đầy đủ và chính xác, thay vì cố điền mọi thuộc tính khuyên dùng mà dữ liệu thiếu hoặc sai (Nguồn [1]).
 
 ## Các kiểu dùng cho trang tri thức

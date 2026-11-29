@@ -83,7 +83,7 @@ Sau bài này bạn sẽ:
 
 - nhận ra được thị trường đang tăng, giảm hay đi ngang từ một dãy đỉnh và đáy, theo định nghĩa của Dow;
 - phân biệt được ba cấp chuyển động của lý thuyết Dow, và giải thích được vì sao nhịp điều chỉnh dễ bị nhầm là đảo chiều;
-- giải thích được vì sao Brooks khuyên xem khung thời gian lớn hơn, và vì sao Wyckoff khuyên giao dịch thuận xu hướng.
+- giải thích được vì sao nên xem khung thời gian lớn hơn (từ ý của Brooks về xu hướng lồng trong vùng đi ngang), và vì sao Wyckoff khuyên giao dịch thuận xu hướng.
 
 ## Giải thích
 
@@ -101,7 +101,7 @@ Hamilton viết rằng Dow đã chỉ ra ba chuyển động diễn ra đồng t
 - **Không biết trước độ dài.** Dow viết không thể biết trước một chuyển động chính sẽ kéo dài bao lâu (Nguồn [1]).
 - **Khó phân biệt điều chỉnh với đảo chiều.** Theo Dow, khó đánh giá đợt tăng đã kết thúc chưa, vì một nhịp giảm có thể chỉ là chuyển động thứ cấp mạnh bất thường. Hamilton thêm rằng nhịp thứ cấp rất dễ bị nhầm là khởi đầu của một xu hướng chính mới (Nguồn [1]).
 - **Wyckoff dùng ba cấp này thế nào.** Ông hiểu lý thuyết Dow là ba chuyển động diễn ra cùng lúc: xu hướng dài kéo dài nhiều năm, các sóng 30–60 ngày, và các sóng nhỏ từ một tới vài ngày (Nguồn [5], tr. 30). Lưu ý con số ông nhớ (30–60 ngày) khác với con số Dow viết theo Hamilton (10–60 ngày). Wyckoff thấy tiền thật nằm ở các sóng 30–60 ngày, vì ở đó việc gom hay xả hàng lộ rõ ngay từ giai đoạn chuẩn bị (Nguồn [5], tr. 38).
-- **Xác nhận chéo.** Trong lý thuyết Dow gốc, hai chỉ số (công nghiệp và đường sắt) phải xác nhận lẫn nhau; hầu như không có chuyển động chính nào mà hai chỉ số không cùng hướng (Nguồn [1]). Người giao dịch price action ngày nay hay áp dụng ý này bằng cách xem khung thời gian lớn hơn hoặc chỉ số chung của thị trường.
+- **Xác nhận chéo.** Trong lý thuyết Dow gốc, hai chỉ số (công nghiệp và đường sắt) phải xác nhận lẫn nhau; hầu như không có chuyển động chính nào mà hai chỉ số không cùng hướng (Nguồn [1]). Ý xác nhận chéo này gần với việc xem khung thời gian lớn hơn hoặc chỉ số chung của thị trường (tổng hợp của kho).
 
 ### "Đường đi ngang": tích luỹ hay phân phối
 
@@ -112,7 +112,7 @@ Hamilton viết rằng Dow đã chỉ ra ba chuyển động diễn ra đồng t
 ### Brooks: xu hướng và đi ngang là một dải liên tục
 
 - Hành vi giá trải từ xu hướng cực mạnh (gần như mọi tick đều cao hơn tick trước) tới đi ngang cực hẹp (mỗi nhịp lên một hai tick liền theo một nhịp xuống). Hai trạng thái cực đoan này hiếm và ngắn (Nguồn [2]).
-- Mọi xu hướng chứa những vùng đi ngang nhỏ hơn, và mọi vùng đi ngang chứa những xu hướng nhỏ hơn. Phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn (Nguồn [2]). Vì vậy luôn xem **khung lớn hơn** trước khi giao dịch ở khung nhỏ.
+- Mọi xu hướng chứa những vùng đi ngang nhỏ hơn, và mọi vùng đi ngang chứa những xu hướng nhỏ hơn. Phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn (Nguồn [2]). Vì vậy nên xem **khung lớn hơn** trước khi giao dịch ở khung nhỏ (tổng hợp của kho).
 - Ở cấp một thanh, thanh hoặc là thanh xu hướng (một bên kiểm soát), hoặc là thanh đi ngang (hai bên cân bằng) (Nguồn [6]).
 - Xu hướng tạo cảm giác chắc chắn và gấp gáp; vùng đi ngang làm người giao dịch bối rối (Nguồn [2]).
 
@@ -139,7 +139,7 @@ Hamilton viết rằng Dow đã chỉ ra ba chuyển động diễn ra đồng t
 
 ## Ví dụ
 
-Giá tạo đáy ở 100, lên đỉnh 110, điều chỉnh về 106, rồi vượt 110 lên 115. Đỉnh sau (115) vượt đỉnh trước (110), nên theo định nghĩa của Dow đây là **thị trường tăng**. Nhịp điều chỉnh từ 110 về 106 lấy lại 4/10 đợt tăng, khớp mô tả "ít nhất ba phần tám" của Dow (Nguồn [1]). Người giao dịch thuận xu hướng sẽ chờ nhịp điều chỉnh tiếp theo để tìm tín hiệu mua (Nguồn [5]). Nếu giá thủng xuống dưới 106, đáy gần nhất, thì cần coi chừng xu hướng đã đổi (Nguồn [1]).
+Ví dụ giả định: giá tạo đáy ở 100, lên đỉnh 110, điều chỉnh về 106, rồi vượt 110 lên 115. Đỉnh sau (115) vượt đỉnh trước (110), nên theo định nghĩa của Dow đây là **thị trường tăng**. Nhịp điều chỉnh từ 110 về 106 lấy lại 4/10 đợt tăng, khớp mô tả "ít nhất ba phần tám" của Dow (Nguồn [1]). Người giao dịch thuận xu hướng sẽ chờ nhịp điều chỉnh tiếp theo để tìm tín hiệu mua (Nguồn [5]). Nếu giá thủng xuống dưới 106, đáy gần nhất, thì cần coi chừng xu hướng đã đổi (Nguồn [1]).
 
 ## Hiểu sai thường gặp
 
@@ -147,6 +147,14 @@ Giá tạo đáy ở 100, lên đỉnh 110, điều chỉnh về 106, rồi vư�
 - **"Xu hướng ở khung 5 phút là xu hướng thật."** Nó có thể chỉ là một nhịp trong vùng đi ngang của khung lớn hơn (Nguồn [2]).
 - **"Xu hướng đã đi xa thì sắp đảo chiều."** Brooks cho rằng phần lớn nỗ lực đảo chiều thất bại (Nguồn [4]).
 - **"Lý thuyết Dow là hệ thống để thắng thị trường."** Hamilton viết rõ nó không phải hệ thống kiểu cờ bạc để thắng nhà cái (Nguồn [1]).
+
+## Ý chính cần nhớ
+
+- Theo định nghĩa của Dow, thị trường tăng khi các đỉnh sau vượt đỉnh trước, giảm khi các đáy sau thủng đáy trước. Giá dao động trong biên độ hẹp là đi ngang, tức đang tích luỹ hoặc phân phối, và chưa biết bên nào cho tới khi giá thoát ra.
+- Lý thuyết Dow chia chuyển động giá thành ba cấp diễn ra cùng lúc: chính, thứ cấp và hằng ngày. Nhịp điều chỉnh thứ cấp thường lấy lại ít nhất ba phần tám đợt chạy chính, và rất dễ bị nhầm là khởi đầu một xu hướng mới.
+- Theo Brooks, xu hướng và đi ngang lồng vào nhau: phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn. Vì vậy nên xem khung lớn hơn trước khi giao dịch ở khung nhỏ.
+- Wyckoff coi xu hướng là yếu tố chính: thuận xu hướng thì cơ hội thành công gấp ba, bốn lần đi ngược nó. Brooks ước tính từ kinh nghiệm rằng khoảng 80% nỗ lực đảo chiều xu hướng thất bại.
+- Wyckoff mô tả đám đông mua nhiều nhất gần đỉnh, và thị trường giảm thường nhanh và dữ: lãi trên giấy tích luỹ hai năm có thể mất trong 30–60 ngày.
 
 ## Bài tập
 
@@ -174,9 +182,9 @@ Giá tăng từ 200 lên 240, rồi giảm về 225. Có kết luận được l
 
 ### Câu 4: Xu hướng trên khung 5 phút
 
-Trên biểu đồ 5 phút, giá đang tăng rõ. Theo Brooks, bạn nên xem gì trước khi mua, và vì sao?
+Trên biểu đồ 5 phút, giá đang tăng rõ. Dựa vào ý của Brooks về xu hướng và vùng đi ngang, bạn nên xem gì trước khi mua, và vì sao?
 
-**Đáp án:** Xem **khung thời gian lớn hơn**. Theo Brooks, mọi xu hướng chứa những vùng đi ngang nhỏ hơn, mọi vùng đi ngang chứa những xu hướng nhỏ hơn, và phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn. Xu hướng 5 phút có thể chỉ là một nhịp trong vùng đi ngang của khung lớn.
+**Đáp án:** Xem **khung thời gian lớn hơn** (bài suy ra từ ý của Brooks, không phải lời khuyên nguyên văn của ông). Theo Brooks, mọi xu hướng chứa những vùng đi ngang nhỏ hơn, mọi vùng đi ngang chứa những xu hướng nhỏ hơn, và phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn. Xu hướng 5 phút có thể chỉ là một nhịp trong vùng đi ngang của khung lớn.
 
 ### Câu 5: Vì sao nên thuận xu hướng?
 

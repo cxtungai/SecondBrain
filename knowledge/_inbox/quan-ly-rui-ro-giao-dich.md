@@ -98,7 +98,7 @@ Sau bài này bạn sẽ:
 
 ### Bước 1 — Tách phần vốn dành cho giao dịch
 
-Wyckoff chỉ dùng 5–10% vốn nhàn rỗi để giao dịch; phần lớn vốn để ở chỗ an toàn, có thu nhập (Nguồn [3], tr. 42, 146–147). Ông cho rằng 85–90% thất bại là do giao dịch quá sức hoặc thiếu vốn, và hai thứ đó thực chất là một (Nguồn [3], tr. 137, 163). Ai không thắng được với vốn nhỏ thì chắc chắn sẽ mất nhiều hơn khi dùng vốn lớn (Nguồn [3], tr. 147).
+Wyckoff chỉ dùng 5–10% vốn nhàn rỗi để giao dịch; phần lớn vốn để ở chỗ an toàn, có thu nhập (Nguồn [3], tr. 42, 146–147). Ông cho rằng 85–90% thất bại là do giao dịch quá sức hoặc thiếu vốn, và hai thứ đó thực chất là một (Nguồn [3], tr. 137, 163). Theo ông, ai không thắng được với vốn nhỏ thì chắc chắn sẽ mất nhiều hơn khi dùng vốn lớn (Nguồn [3], tr. 147).
 
 ### Bước 2 — Giới hạn rủi ro mỗi lệnh: quy tắc 2%
 
@@ -112,7 +112,7 @@ Theo thứ tự trong ví dụ của Elder: **chọn mức dừng lỗ trước,
 
 > Khối lượng tối đa = Rủi ro tối đa cho lệnh ÷ Rủi ro mỗi cổ phiếu (giá vào − giá dừng lỗ)
 
-Ví dụ của Elder: tài khoản 100.000 USD, mua cổ phiếu giá 40 USD, dừng lỗ 38 USD, tức rủi ro 2 USD mỗi cổ phiếu. Lấy 2.000 chia cho 2 (Nguồn [1]) thì được tối đa 1.000 cổ phiếu. Mức dừng lỗ đặt ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai (xem [[quy-trinh-giao-dich-price-action]]), không phải ở chỗ để mua được nhiều hơn.
+Ví dụ của Elder: tài khoản 100.000 USD, mua cổ phiếu giá 40 USD, dừng lỗ 38 USD, tức rủi ro 2 USD mỗi cổ phiếu. Lấy 2.000 chia cho 2 (Nguồn [1]) thì được tối đa 1.000 cổ phiếu. Mức dừng lỗ đặt ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai (xem [[quy-trinh-giao-dich-price-action]]), không phải ở chỗ để mua được nhiều hơn (tổng hợp của kho).
 
 ### Bước 4 — Giới hạn một chuỗi lệnh xấu: quy tắc 6%
 
@@ -150,6 +150,14 @@ Ví dụ chỉ minh hoạ cách tính, **không phải khuyến nghị**.
 - **Đừng kéo dừng lỗ sát lại vì sợ.** Brooks kể ví dụ người giao dịch hoảng, kéo dừng lỗ sát lại và bị quét ra ngay trước khi giá chạy đúng hướng (Nguồn [7]).
 - Quy tắc 2% và 6% là **kinh nghiệm của Elder**, không phải kết quả nghiên cứu. Các con số của Wyckoff (5–10% vốn, dừng lỗ 2–3 điểm) là bối cảnh cổ phiếu Mỹ những năm 1920.
 - Quản lý rủi ro chỉ giới hạn thiệt hại của từng lệnh và chuỗi lệnh. Một phương pháp có hiệu quả hay không phải kiểm chứng riêng: xem [[kiem-chung-phuong-phap-giao-dich]] và [[ty-le-nha-giao-dich-ca-nhan-thua-lo]].
+
+## Ý chính cần nhớ
+
+- Quản lý rủi ro là quyết định trước mỗi lệnh được phép mất bao nhiêu tiền, rồi tính khối lượng lệnh từ con số đó. Elder gọi quy tắc 2% và quy tắc 6% là hai trụ cột của quản lý vốn.
+- Quy tắc 2% của Elder: không mạo hiểm quá 2% vốn cho một lệnh. Chọn mức dừng lỗ trước, rồi khối lượng tối đa = rủi ro tối đa ÷ (giá vào − giá dừng lỗ).
+- Quy tắc 6% của Elder giới hạn một chuỗi lệnh xấu: nó buộc người giao dịch lùi lại khi thua lỗ dồn lên, và phải xét trước khi vào lệnh mới.
+- Lỗ càng lớn càng khó gỡ: lỗ x% thì cần lãi x ÷ (100 − x) để hoà vốn; mất một phần ba vốn thì phải lãi 50%.
+- Wyckoff chỉ dùng 5–10% vốn nhàn rỗi để giao dịch. Các con số trong bài là kinh nghiệm của các tác giả, không phải kết quả nghiên cứu; và vì lệnh dừng không đảm bảo giá khớp, thua lỗ thật có thể lớn hơn 2%.
 
 ## Bài tập
 

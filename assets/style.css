@@ -1108,6 +1108,31 @@ mark {
   margin: 0.5rem 0;
 }
 
+/* "Ý chính cần nhớ": tóm tắt cuối bài học dài */
+.prose h2.keypoints-title::before {
+  content: "📌 ";
+}
+
+.prose .keypoints {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 0.25rem 1rem;
+}
+
+.prose .keypoints ul {
+  margin: 0.5rem 0;
+}
+
+.prose .keypoints li + li {
+  margin-top: 0.35rem;
+}
+
+.source-list .src-used a {
+  color: inherit;
+}
+
 .prose h2.exercises-title::before {
   content: "📝 ";
 }

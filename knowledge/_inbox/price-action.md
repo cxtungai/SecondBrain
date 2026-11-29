@@ -120,11 +120,13 @@ Al Brooks (từ 2009) hệ thống hoá các ý trên thành cách đọc **từ
 
 ### Nguyên lý cốt lõi
 
+Năm nguyên lý dưới đây là cách các tác giả gốc nhìn thị trường. Chúng là nền của phương pháp, chưa phải quy luật đã được kiểm chứng (xem chặng "Phương pháp hiệu quả tới đâu, giới hạn ở đâu").
+
 1. **Mỗi thanh giá là kết quả giằng co giữa người mua và người bán.** Trong từng thanh, hoặc một bên kiểm soát (thanh có thân rõ theo một hướng), hoặc hai bên gần cân bằng, như một vùng đi ngang chỉ gồm một thanh (Nguồn [1]). Wyckoff viết rằng thị trường do suy nghĩ của rất nhiều người tạo nên, và trạng thái của những suy nghĩ đó phản ánh vào giá. Mục đích đọc băng giá của ông là biết cổ phiếu đang được bên lớn gom vào hay xả ra, đẩy lên hay dìm xuống, hay bị bỏ mặc (Nguồn [6]). Trong sách năm 1922, ông gọi mọi biểu đồ là "lịch sử cụ thể" của tác động mà nhiều bộ óc để lại lên thị trường, và nghiên cứu giá là nghiên cứu tâm trí con người (Nguồn [7], tr. 36, 92).
 2. **Giá phản ánh hiểu biết của cả thị trường, kể cả về tương lai.** Theo Hamilton, chuyển động giá thể hiện tổng hiểu biết của Phố Wall, nhất là về những gì sắp xảy ra. Tin đã biết là tin đã được tính vào giá (Nguồn [5]). Vì vậy người theo price action đọc phản ứng của giá, thay vì tự đoán tin tức.
 3. **Thị trường luân phiên giữa xu hướng và đi ngang, lồng vào nhau ở mọi khung thời gian.** Mọi xu hướng chứa những vùng đi ngang nhỏ hơn; mọi vùng đi ngang chứa những xu hướng nhỏ hơn. Phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn (Nguồn [2]). Lý thuyết Dow đã chia chuyển động giá thành ba cấp diễn ra đồng thời: chính, thứ cấp và hằng ngày (Nguồn [5]).
 4. **Xu hướng là yếu tố chính.** Wyckoff đặt nguyên tắc đầu tiên của mình là "yếu tố chính là xu hướng": thuận xu hướng thì cơ hội thành công gấp ba, bốn lần đi ngược nó (Nguồn [7], tr. 48). Ông kể đã rút ra điều này từ lúc mới vào nghề: trong các điều kiện kỹ thuật, yếu tố quan trọng nhất là xu hướng của thị trường (Nguồn [7], tr. 19). Brooks cũng cho rằng xu hướng có quán tính và phần lớn nỗ lực đảo chiều thất bại. Ông nêu con số khoảng 80% như một ước tính từ kinh nghiệm (Nguồn [4]).
-5. **Mọi thứ là xác suất và chủ quan; lợi thế luôn nhỏ.** Brooks gọi những gì ông viết là "nguyên tắc" chứ không phải "quy tắc": giao dịch là chủ quan, lợi thế nhỏ và nhanh mất, vì đây là trò chơi tổng bằng không với những người chơi rất giỏi (Nguồn [3]). Ông dùng các từ "thường", "có lẽ" cho những điều chỉ đúng khoảng 60% số lần. Ông cũng nhắc rằng nếu mức lời bằng mức lỗ thì phải thắng trên 60% số lệnh mới đáng làm (Nguồn [2]).
+5. **Theo Brooks, mọi thứ là xác suất và chủ quan; lợi thế luôn nhỏ.** Ông gọi những gì mình viết là "nguyên tắc" chứ không phải "quy tắc": giao dịch là chủ quan, lợi thế nhỏ và nhanh mất, vì đây là trò chơi tổng bằng không với những người chơi rất giỏi (Nguồn [3]). Ông dùng các từ "thường", "có lẽ" cho những điều chỉ đúng khoảng 60% số lần. Ông cũng nhắc rằng nếu mức lời bằng mức lỗ thì phải thắng trên 60% số lệnh mới đáng làm (Nguồn [2]).
 
 ### Bốn thứ người giao dịch price action đọc
 
@@ -150,7 +152,7 @@ Chi tiết ở [[quy-trinh-giao-dich-price-action]]:
 
 ### Vì sao bỏ chỉ báo
 
-Chỉ báo là phép tính từ giá, nên luôn đi sau giá. Brooks cho rằng phủ chỉ báo lên biểu đồ chỉ làm người giao dịch khó thấy giá hơn và giảm cơ hội thành công (Nguồn [4]). Hamilton cũng thấy không cần ghép thêm các chỉ số khác vào chỉ số giá, vì giá đã phản ánh chúng (Nguồn [5]).
+Chỉ báo là phép tính từ giá, nên luôn đi sau giá (tổng hợp của kho). Brooks cho rằng phủ chỉ báo lên biểu đồ chỉ làm người giao dịch khó thấy giá hơn và giảm cơ hội thành công (Nguồn [4]). Hamilton cũng thấy không cần ghép thêm các chỉ số khác vào chỉ số giá, vì giá đã phản ánh chúng (Nguồn [5]).
 
 ## Lộ trình học
 

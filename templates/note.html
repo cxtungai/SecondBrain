@@ -89,6 +89,7 @@
           <span class="src-meta">{{ s.meta }}{% if s.accessed %}{% if s.meta %} · {% endif %}truy cập {{ s.accessed }}{% endif %}</span>
           <span class="src-meta">{{ m.cred(s.cred) }}{% if s.credibility_note %} — {{ s.credibility_note }}{% endif %}</span>
           {% if s.note %}<span class="src-meta">{{ s.note }}</span>{% endif %}
+          {% if s.used %}<span class="src-meta src-used">Dùng ở mục: {% for x in s.used.sections %}{% if x.id %}<a href="#{{ x.id }}">{{ x.name }}</a>{% else %}{{ x.name }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}{% if s.used.more %} và {{ s.used.more }} mục khác{% endif %}{% if s.used.locs %} · {{ s.used.locs }}{% endif %}</span>{% endif %}
         </li>
         {% endfor %}
       </ol>

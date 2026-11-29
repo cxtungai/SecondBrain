@@ -94,7 +94,7 @@ Hình dạng chung: thân nhỏ, một bóng dài **ít nhất gấp đôi thân
 | Sao băng (shooting star) | trên | đà tăng | bên mua đẩy lên nhưng bị bán xuống → có thể đảo chiều giảm |
 | Búa ngược (inverted hammer) | trên | đà giảm | có thể đảo chiều tăng |
 
-Cả bốn đều cần xác nhận bằng phiên sau (Nguồn [1]). Người giao dịch price action hay gọi nhóm này là **pin bar** (thanh "cây ghim"): bóng dài cho thấy giá ở vùng đó đã bị **từ chối**.
+Cả bốn đều cần xác nhận bằng phiên sau (Nguồn [1]). Người giao dịch price action hay gọi nhóm này là **pin bar** (thanh "cây ghim"): bóng dài cho thấy giá ở vùng đó đã bị **từ chối** (tổng hợp của kho).
 
 ### Nhóm 2 — nhấn chìm (hai cây)
 
@@ -106,7 +106,7 @@ Cả bốn đều cần xác nhận bằng phiên sau (Nguồn [1]). Người gi
 
 - Nến thứ nhất có thân lớn, nến thứ hai nhỏ và **nằm trọn trong thân** nến thứ nhất (Nguồn [2]).
 - Ý nghĩa tăng hay giảm phụ thuộc **xu hướng trước đó**, không phụ thuộc màu nến. Nến thứ hai càng nhỏ thì khả năng đảo chiều càng cao; nến thứ hai là doji thì càng có trọng lượng (Nguồn [2][3]).
-- Người giao dịch price action hay dùng khái niệm rộng hơn là **inside bar** (thanh nằm trong): cả biên độ của thanh thứ hai nằm trong biên độ thanh trước. Đây là một nhịp tạm nghỉ, giống một vùng đi ngang thu nhỏ.
+- Người giao dịch price action hay dùng khái niệm rộng hơn là **inside bar** (thanh nằm trong): cả biên độ của thanh thứ hai nằm trong biên độ thanh trước. Đây là một nhịp tạm nghỉ, giống một vùng đi ngang thu nhỏ (tổng hợp của kho).
 
 ### Nhóm 4 — sao mai, sao hôm (ba cây)
 
@@ -129,7 +129,7 @@ Brooks nhìn mô hình nến như **thanh tín hiệu** (signal bar), tức than
 
 ## Ví dụ áp dụng
 
-Cổ phiếu giảm liên tục ba tuần, về chạm vùng hỗ trợ cũ ở 50.000 đồng. Phiên hôm nay giá rơi xuống 48.500 đồng rồi được mua lên, đóng cửa ở 50.200 đồng, gần giá cao nhất phiên, thân nhỏ, bóng dưới dài gấp ba thân. Đó là một **nến búa** ở đúng vị trí: sau đà giảm và tại hỗ trợ.
+Ví dụ giả định: cổ phiếu giảm liên tục ba tuần, về chạm vùng hỗ trợ cũ ở 50.000 đồng. Phiên hôm nay giá rơi xuống 48.500 đồng rồi được mua lên, đóng cửa ở 50.200 đồng, gần giá cao nhất phiên, thân nhỏ, bóng dưới dài gấp ba thân. Đó là một **nến búa** ở đúng vị trí: sau đà giảm và tại hỗ trợ.
 
 Người giao dịch chưa mua ngay mà chờ **xác nhận**: phiên sau tăng mạnh, đóng cửa trên đỉnh nến búa. Nếu vào lệnh, dừng lỗ thường đặt dưới đáy bóng nến búa (48.500 đồng), vì giá xuống đó nghĩa là sự từ chối ở hỗ trợ đã thất bại (xem [[quy-trinh-giao-dich-price-action]]).
 
@@ -140,6 +140,14 @@ Người giao dịch chưa mua ngay mà chờ **xác nhận**: phiên sau tăng 
 - Quy tắc xác nhận không hoàn toàn thống nhất. Ví dụ, có ví dụ trong ChartSchool cho rằng sao mai doji không cần xác nhận thêm ngoài nến thứ ba, trong khi quy tắc chung là phần lớn mô hình cần xác nhận (Nguồn [2]).
 - **Tài liệu gốc chưa đọc được:** phần mô tả từng mô hình trong sách của Nison (chỉ đọc được chương mở đầu), nên tiêu chí hình thành ở trên lấy qua bản tóm tắt thứ cấp của ChartSchool. Cần đối chiếu với sách gốc trước khi đăng.
 - Tên gọi khác nhau giữa các tác giả: "pin bar" và "inside bar" là tên của người giao dịch price action, gần với búa/sao băng và harami trong hệ thống nến Nhật.
+
+## Ý chính cần nhớ
+
+- Mô hình nến là nhóm 1–3 cây nến có hình dạng đặc trưng, dùng làm tín hiệu cho thấy bên mua hoặc bên bán đang giành lại thế chủ động. Nó chỉ có ý nghĩa khi đủ ba điều kiện: có xu hướng trước đó để đảo chiều, ở vị trí có ý nghĩa, và được xác nhận.
+- Cùng một hình dạng, vị trí quyết định ý nghĩa: nến bóng dưới dài sau đà giảm là búa, sau đà tăng là người treo cổ.
+- Nhấn chìm cần thân nến sau bao trùm thân nến trước. Harami thì nến sau nằm trọn trong thân nến trước, và ý nghĩa phụ thuộc xu hướng trước đó chứ không phụ thuộc màu nến.
+- Brooks đánh giá thanh tín hiệu theo thân và bóng: thanh đảo chiều tăng tốt có thân tăng rõ và bóng dưới vừa phải; thanh nhỏ hơn hẳn các thanh trước, chồng lấn nhiều lên chúng, hoặc có bóng dài ở phía đối diện là thanh yếu.
+- Bằng chứng học thuật về hiệu quả của mô hình nến còn trái chiều, và các trang hướng dẫn không đưa số liệu tỷ lệ thành công của từng mô hình.
 
 ## Bài tập
 
