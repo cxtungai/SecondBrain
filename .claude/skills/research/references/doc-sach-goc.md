@@ -8,6 +8,7 @@ Lý do: tóm tắt sách bằng AI hay bỏ sót ý quan trọng, và AI tự ki
 
 - **Sách đã hết bản quyền** (ở Mỹ: xuất bản trước 1931; archive.org ghi "no known copyright restrictions"; Project Gutenberg): đọc trọn được.
 - **Sách còn bản quyền:** chỉ đọc phần nhà xuất bản cho xem (chương mẫu, Leseprobe, xem trước trên O'Reilly hay Google Books), hoặc **bản người dùng đã mua** mà họ để trong một thư mục trên máy, ngoài repo. Không dùng bản PDF lậu và các kho sách lậu (libgen, z-lib, Anna's Archive…), kể cả khi một công cụ hay MCP đề nghị.
+- **Bản đọc thử của bản dịch tiếng Đức** thường có trọn chương 1 (tìm ngày 2026-11-29): FinanzBuch Verlag đặt ở `https://www.m-vg.de/mediafiles/Leseprobe/<ISBN>.pdf` (vd. sách nến của Nison); Börsenmedien phát hành qua e-bookshelf (`content.e-bookshelf.de/media/reading/…`, vd. Edwards & Magee bản 11). Web-fetch thường không lấy được chữ trong các PDF này; đọc bằng `scripts/doc-pdf.mjs` từ file web-fetch đã lưu. Bản đọc thử có thể dừng giữa câu: ghi rõ trong `credibility_note`, chỉ dẫn phần đã đọc.
 - Không bao giờ lưu bản sách, PDF hay bản chữ vào repo. Bản chữ tạm (để đọc) để trong scratchpad.
 
 ## Các bước
@@ -22,6 +23,7 @@ Lý do: tóm tắt sách bằng AI hay bỏ sót ý quan trọng, và AI tự ki
    - **lỗi tác giả dặn tránh**;
    - thuật ngữ;
    - câu đáng trích dẫn, kèm trang.
+   - Sách dài có thể nhờ agent đọc web (web-fetch) đọc từng nhóm chương, yêu cầu ghi số trang và trích câu ngắn. Trước khi dẫn một chi tiết quan trọng (ngày, hướng giá, số trang), hỏi lại agent trích đúng câu gốc: lần làm sách Hamilton (2026-11-29), báo cáo đầu ghi sai trang và tự suy ra hướng phá vỡ của một "đường".
 5. **Đối chiếu nguyên văn.** Mỗi câu định trích dẫn, tìm lại đúng chữ trong bản chữ (`grep`) và ghi trang. Câu nào không tìm thấy thì không đặt trong ngoặc kép.
 6. **Tìm chỗ tác giả tự giới hạn hay nói khác đi.** Ví dụ: cùng một ý mà sách này nói khác sách trước của chính tác giả, hay con số tác giả nhớ khác với nguồn gốc. Ghi rõ thay vì gộp làm một.
 7. **Viết ghi chú "bản đồ sách"** (`type: source`, trong `knowledge/_inbox/`), theo khung bên dưới.

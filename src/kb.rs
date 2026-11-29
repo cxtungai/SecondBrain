@@ -84,42 +84,52 @@ pub struct Note {
     pub learning_path: Vec<PathLevel>,
 }
 
-/// Sáu cấp của lộ trình học, theo thang nhận thức Bloom: từ biết tới tự sáng tạo.
-pub const LEVELS: [&str; 6] = ["Biết", "Hiểu", "Vận dụng", "Phân tích, tổng hợp", "Đánh giá", "Sáng tạo"];
+/// Năm cấp của lộ trình học (người dùng dặn 2026-11-29, gộp "Phân tích" và "Đánh giá" của khung
+/// sáu cấp cũ): Biết (tổng quan) → Hiểu (chi tiết) → Vận dụng (ví dụ cụ thể) → Phân tích, đánh giá
+/// (điểm mạnh, điểm yếu, các yếu tố) → Sáng tạo (khai thác điểm mạnh, bù điểm yếu bằng cách kết hợp).
+pub const LEVELS: [&str; 5] = ["Biết", "Hiểu", "Vận dụng", "Phân tích, đánh giá", "Sáng tạo"];
 
-/// Tên cấp 1–6 ("" nếu ngoài khoảng).
+/// Tên cấp 1–5 ("" nếu ngoài khoảng).
 pub fn level_name(level: usize) -> &'static str {
     level.checked_sub(1).and_then(|i| LEVELS.get(i)).copied().unwrap_or("")
 }
 
-/// Cấp (1–6) theo tên cấp: "Hiểu", "2 · Hiểu", "2. Hiểu — vì sao…" → 2.
+/// Cấp (1–5) theo tên cấp: "Hiểu", "2 · Hiểu", "2. Hiểu — vì sao…" → 2. Tên của khung sáu cấp cũ
+/// vẫn đọc được: "Phân tích, tổng hợp" và "Đánh giá" → 4, "Sáng tạo" → 5.
 pub fn level_of_heading(text: &str) -> Option<usize> {
     const KEYS: [(&str, usize); 7] =
-        [("biet", 1), ("hieu", 2), ("van-dung", 3), ("phan-tich", 4), ("tong-hop", 4), ("danh-gia", 5), ("sang-tao", 6)];
+        [("biet", 1), ("hieu", 2), ("van-dung", 3), ("phan-tich", 4), ("tong-hop", 4), ("danh-gia", 4), ("sang-tao", 5)];
     let s = slugify(text);
     let s = s.trim_start_matches(|c: char| c.is_ascii_digit() || c == '-');
     KEYS.iter().find(|(k, _)| s == *k || s.starts_with(&format!("{k}-"))).map(|&(_, l)| l)
 }
 
 /// Cấp ghi ẩn cho agent dưới tiêu đề một chặng: `<!-- cấp 2 · Hiểu -->` (hoặc `<!-- cấp: Hiểu -->`).
-/// Người dùng dặn (2026-11-29): sáu cấp chỉ để agent biết viết và cấu trúc tri thức thế nào,
+/// Người dùng dặn (2026-11-29): các cấp chỉ để agent biết viết và cấu trúc tri thức thế nào,
 /// không đưa tên cấp vào tiêu đề người đọc thấy.
 static LEVEL_MARK: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<!--\s*cấp\s*:?\s*(.*?)\s*-->").unwrap());
 static OLD_LEVEL_HEADING: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[1-6]\.\s").unwrap());
 static COMMENT: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
 
-fn level_mark(line: &str) -> Option<usize> {
+/// Đọc dấu cấp: (cấp, dấu còn theo khung sáu cấp cũ). Có tên cấp thì tên thắng số, để dấu cũ
+/// như `cấp 5 · Đánh giá` hay `cấp 6 · Sáng tạo` vẫn ra đúng cấp mới (4 và 5) và được nhắc sửa.
+fn level_mark(line: &str) -> Option<(usize, bool)> {
     let inner = LEVEL_MARK.captures(line)?.get(1)?.as_str().trim().to_string();
-    match inner.chars().next()?.to_digit(10) {
-        Some(d @ 1..=6) => Some(d as usize),
-        _ => level_of_heading(&inner),
+    let digit = inner.chars().next().and_then(|c| c.to_digit(10)).map(|d| d as usize);
+    match level_of_heading(&inner) {
+        Some(named) => {
+            let s = slugify(&inner);
+            let old = digit.is_some_and(|d| d != named) || s.contains("tong-hop") || s.trim_start_matches(|c: char| c.is_ascii_digit() || c == '-') == "danh-gia";
+            Some((named, old))
+        }
+        None => digit.filter(|d| (1..=LEVELS.len()).contains(d)).map(|d| (d, false)),
     }
 }
 
 /// Một chặng trong lộ trình học của chủ đề: một tiêu đề cấp 3 trong mục "## Lộ trình học".
 #[derive(Debug, Clone, Serialize)]
 pub struct PathLevel {
-    /// Cấp Bloom (1–6) ghi ẩn cho agent; `None` nếu chặng chưa ghi cấp.
+    /// Cấp Bloom (1–5) ghi ẩn cho agent; `None` nếu chặng chưa ghi cấp.
     pub level: Option<usize>,
     /// Chữ của tiêu đề chặng (người đọc thấy) và id của nó trên trang.
     pub heading: String,
@@ -136,6 +146,8 @@ struct RawLevel {
     targets: Vec<String>,
     /// Tiêu đề kiểu cũ ghi tên cấp ("2. Hiểu — …").
     old_style: bool,
+    /// Dấu cấp còn theo khung sáu cấp cũ ("cấp 5 · Đánh giá", "cấp 6 · Sáng tạo").
+    old_mark: bool,
 }
 
 /// Đọc mục "## Lộ trình học" của chủ đề: mỗi "### <chặng>" (theo thứ tự viết), cấp ghi ẩn
@@ -163,7 +175,10 @@ fn parse_learning_path(body: &str) -> Vec<RawLevel> {
                 comment = true;
             } else if let (true, Some(c)) = (inside, current) {
                 if stages[c].level.is_none() {
-                    stages[c].level = level_mark(t);
+                    if let Some((l, old)) = level_mark(t) {
+                        stages[c].level = Some(l);
+                        stages[c].old_mark = old;
+                    }
                 }
             }
             continue;
@@ -175,8 +190,10 @@ fn parse_learning_path(body: &str) -> Vec<RawLevel> {
             } else if inside && hashes == 3 {
                 let heading = markdown_to_plain(&COMMENT.replace_all(text, "")).trim().to_string();
                 let old_style = OLD_LEVEL_HEADING.is_match(&heading) && level_of_heading(&heading).is_some();
-                let level = level_mark(text).or_else(|| if old_style { level_of_heading(&heading) } else { None });
-                stages.push(RawLevel { level, heading, targets: vec![], old_style });
+                let mark = level_mark(text);
+                let level = mark.map(|m| m.0).or_else(|| if old_style { level_of_heading(&heading) } else { None });
+                let old_mark = mark.is_some_and(|m| m.1);
+                stages.push(RawLevel { level, heading, targets: vec![], old_style, old_mark });
                 current = Some(stages.len() - 1);
             }
             continue;
@@ -590,8 +607,15 @@ impl Kb {
                     ));
                 } else if r.level.is_none() {
                     stage_issues.push(format!(
-                        "Lộ trình học: chặng \"### {}\" chưa ghi cấp — thêm ngay dưới tiêu đề một dòng như <!-- cấp 2 · Hiểu --> (Biết, Hiểu, Vận dụng, Phân tích, Đánh giá, Sáng tạo)",
+                        "Lộ trình học: chặng \"### {}\" chưa ghi cấp — thêm ngay dưới tiêu đề một dòng như <!-- cấp 2 · Hiểu --> (năm cấp: Biết, Hiểu, Vận dụng, Phân tích đánh giá, Sáng tạo)",
                         r.heading
+                    ));
+                } else if r.old_mark {
+                    let l = r.level.unwrap_or(1);
+                    stage_issues.push(format!(
+                        "Lộ trình học: chặng \"### {}\" ghi cấp theo khung sáu cấp cũ — khung mới có năm cấp (Phân tích và Đánh giá gộp làm một); sửa thành <!-- cấp {l} · {} -->",
+                        r.heading,
+                        level_name(l)
                     ));
                 }
                 let (mut notes, mut gaps): (Vec<String>, Vec<String>) = (vec![], vec![]);

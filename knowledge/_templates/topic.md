@@ -17,13 +17,16 @@ updated: {{date}}
      Đây là cấp Biết. Lộ trình học bên dưới KHÔNG lặp lại phần này thành một chặng "X là gì". -->
 
 ## Lộ trình học
-<!-- CHỈ giữ các chặng chủ đề thật sự cần (người dùng dặn: không bắt đủ 6 cấp, tránh máy móc):
+<!-- Năm cấp (người dùng dặn 2026-11-29): Biết = tổng quan · Hiểu = đi chi tiết để hiểu rõ · Vận dụng = dùng cái biết, cái hiểu
+     vào trường hợp, ví dụ cụ thể · Phân tích, đánh giá = điểm mạnh, điểm yếu, các yếu tố của chủ đề · Sáng tạo = khai thác
+     điểm mạnh, bù điểm yếu (vd. price action mạnh ở đâu, nên kết hợp với phương pháp nào để hoàn thiện).
+     CHỈ giữ các chặng chủ đề thật sự cần (người dùng dặn: không bắt đủ mọi cấp, tránh máy móc):
        - khái niệm, kiến thức nền → thường một chặng: vì sao, gồm những gì (Hiểu); phần "là gì" (Biết) đã là Tổng quan ở trên;
        - kỹ năng, quy trình, công cụ → thêm chặng làm thế nào (Vận dụng);
-       - phương pháp nhiều trường phái, hiệu quả còn tranh cãi → có thể đủ 6 cấp (ví dụ: Price action).
+       - phương pháp nhiều trường phái, hiệu quả còn tranh cãi → có thể đủ 5 cấp (ví dụ: Price action).
      Tiêu đề chặng là câu tự nhiên cho người đọc, KHÔNG ghi tên cấp. Cấp Bloom chỉ để agent biết viết thế nào,
      ghi ẩn ngay dưới tiêu đề bằng một dòng chú thích như chặng mẫu bên dưới ("cấp 2 · Hiểu";
-     tên cấp: Biết, Hiểu, Vận dụng, Phân tích, Đánh giá, Sáng tạo).
+     tên cấp: Biết, Hiểu, Vận dụng, Phân tích đánh giá, Sáng tạo).
      Mở mỗi chặng bằng một câu nói chặng đó trả lời câu hỏi gì. Dưới chặng: mỗi bài một dòng "- " gồm liên kết wiki
      tới bài và một câu mô tả; bài định viết mà chưa có vẫn ghi liên kết (thành việc cần nghiên cứu).
      Nội dung ngắn thì viết thẳng dưới tiêu đề chặng, không cần tách bài con. -->
@@ -35,12 +38,11 @@ updated: {{date}}
 <!-- Thêm khi chủ đề cần (xoá khối chú thích này nếu không dùng). Đặt tiêu đề tự nhiên, dòng cấp ghi ngay dưới:
 ### Làm X thế nào                                    (cấp 3 · Vận dụng)
     framework / case-study: các bước, ví dụ có số, lỗi khi làm.
-### So sánh các cách làm X                           (cấp 4 · Phân tích, tổng hợp)
-    so sánh trường phái / biến thể, tách một ví dụ thật thành từng phần.
-### X hiệu quả tới đâu, giới hạn ở đâu               (cấp 5 · Đánh giá)
-    fact: bằng chứng nghiên cứu, số liệu, giới hạn, khi nào không nên dùng.
-### Kết hợp X với cách khác                          (cấp 6 · Sáng tạo)
-    cách kết hợp đã có người viết (tác giả gốc, nguồn uy tín), không bịa chiến lược.
+### X mạnh ở đâu, yếu ở đâu                         (cấp 4 · Phân tích, đánh giá)
+    các yếu tố của X, so sánh trường phái / biến thể, bằng chứng nghiên cứu, giới hạn, khi nào không nên dùng.
+### Kết hợp X với cách khác                          (cấp 5 · Sáng tạo)
+    khai thác điểm mạnh, bù điểm yếu đã nêu ở chặng trước bằng cách kết hợp đã có người viết
+    (tác giả gốc, nguồn uy tín), không bịa chiến lược.
 -->
 
 ## Tài liệu gốc

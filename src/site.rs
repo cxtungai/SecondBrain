@@ -589,7 +589,7 @@ impl Site {
         });
         // Thẻ "Lộ trình học" ở đầu trang chủ đề: các chặng theo thứ tự viết, gọi bằng tiêu đề chặng.
         // Người dùng dặn (2026-11-29): tên cấp Bloom chỉ để agent biết cách viết, không hiện cho người đọc;
-        // và (2026-11-26) chỉ các chặng chủ đề cần, không bắt đủ 6 cấp.
+        // và (2026-11-26) chỉ các chặng chủ đề cần, không bắt đủ mọi cấp.
         let ladder: Vec<Json> = note
             .learning_path
             .iter()
@@ -1431,7 +1431,8 @@ mod tests {
         // Tiêu đề chặng là câu tự nhiên, cấp ghi ẩn (dòng chú thích dưới tiêu đề, hoặc ngay trong dòng tiêu đề).
         let topic = "Giới thiệu, nhắc [[c]] trước.\n\n## Lộ trình học\n\n### PA là gì\n<!-- cấp 1 · Biết -->\n\nPhần trên.\n\n\
             ### Vì sao giá chạy\n<!-- cấp: Hiểu -->\n\n- [[b]]\n- [[a]]\n\n### Làm thế nào <!-- cấp 3 -->\n\n- [[c]]\n- [[chua-co]]\n\n\
-            ### Đọc thêm\n\n- [[a]]\n\n### 6. Sáng tạo\n\n```\n[[trong-code]]\n```\n\n## Tài liệu gốc\n\n- [[sach]]\n";
+            ### Đọc thêm\n\n- [[a]]\n\n### Mạnh yếu ra sao\n<!-- cấp 4 · Phân tích, đánh giá -->\n\n### Dấu cũ\n<!-- cấp 5 · Đánh giá -->\n\n\
+            ### Kết hợp gì\n<!-- cấp 6 · Sáng tạo -->\n\n### 6. Sáng tạo\n\n```\n[[trong-code]]\n```\n\n## Tài liệu gốc\n\n- [[sach]]\n";
         let files = vec![
             note("knowledge/_inbox/pa.md", "PA", "topic", topic),
             note("knowledge/_inbox/sach.md", "Sách", "source", "Sách gốc."),
@@ -1453,7 +1454,11 @@ mod tests {
                 ("Vì sao giá chạy", Some(2), vec!["b", "a"], vec![]),
                 ("Làm thế nào", Some(3), vec!["c"], vec!["chua-co"]),
                 ("Đọc thêm", None, vec!["a"], vec![]),
-                ("6. Sáng tạo", Some(6), vec![], vec![]),
+                // Khung năm cấp (người dùng dặn 2026-11-29); dấu của khung sáu cấp cũ đọc theo tên cấp.
+                ("Mạnh yếu ra sao", Some(4), vec![], vec![]),
+                ("Dấu cũ", Some(4), vec![], vec![]),
+                ("Kết hợp gì", Some(5), vec![], vec![]),
+                ("6. Sáng tạo", Some(5), vec![], vec![]),
             ]
         );
         assert_eq!(pa.learning_path[2].id, "lam-the-nao");
@@ -1466,7 +1471,9 @@ mod tests {
         let warns: Vec<&str> = kb.issues.iter().filter(|i| i.level == Level::Warning).map(|i| i.message.as_str()).collect();
         assert!(warns.iter().any(|m| m.contains("\"### Đọc thêm\" chưa ghi cấp")), "{warns:?}");
         assert!(warns.iter().any(|m| m.contains("\"### 6. Sáng tạo\" ghi tên cấp")), "{warns:?}");
-        assert!(!warns.iter().any(|m| m.contains("PA là gì") || m.contains("Vì sao giá chạy") || m.contains("Làm thế nào")));
+        assert!(warns.iter().any(|m| m.contains("\"### Dấu cũ\" ghi cấp theo khung sáu cấp cũ") && m.contains("<!-- cấp 4 · Phân tích, đánh giá -->")), "{warns:?}");
+        assert!(warns.iter().any(|m| m.contains("\"### Kết hợp gì\" ghi cấp theo khung sáu cấp cũ") && m.contains("<!-- cấp 5 · Sáng tạo -->")), "{warns:?}");
+        assert!(!warns.iter().any(|m| m.contains("PA là gì") || m.contains("Vì sao giá chạy") || m.contains("Làm thế nào") || m.contains("Mạnh yếu ra sao")));
 
         let articles = Articles::build(&[], &kb, true);
         let site = Site::new(Loaded { config: Config::default(), config_error: None, kb, articles, figures: Default::default() }, "/Repo", None, false)
@@ -1478,7 +1485,7 @@ mod tests {
         assert!(!topic_page.contains("Cấp 2") && !topic_page.contains(">Hiểu<") && !topic_page.contains("ladder-num\">Cấp"));
         assert!(topic_page.contains("1 bài còn thiếu"));
         assert!(topic_page.contains("Ngay trong bài này"));
-        assert!(topic_page.contains("lộ trình học</a> (5 chặng)."));
+        assert!(topic_page.contains("lộ trình học</a> (8 chặng)."));
         let b = String::from_utf8(site.render("duyet/notes/b/").unwrap().body).unwrap();
         assert!(b.contains("Bài <strong>1/4</strong> trong lộ trình") && b.contains("#vi-sao-gia-chay\">Vì sao giá chạy</a>"), "{b}");
         assert!(b.contains("← Bài giới thiệu") && b.contains("Bài tiếp →"));
@@ -1490,7 +1497,7 @@ mod tests {
     #[test]
     fn mau_chu_de_chi_co_cap_bat_dau() {
         // Mẫu chủ đề chỉ bật một chặng (Hiểu): cấp Biết là phần Tổng quan, không lặp thành chặng (người dùng dặn 2026-11-29);
-        // chặng 3–6 nằm trong chú thích nên không được đọc (không ép đủ 6 cấp).
+        // chặng 3–5 nằm trong chú thích nên không được đọc (không ép đủ mọi cấp).
         let tpl = include_str!("../knowledge/_templates/topic.md");
         let body = tpl.splitn(3, "---").nth(2).unwrap();
         let files = vec![FileEntry {

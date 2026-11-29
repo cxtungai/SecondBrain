@@ -73,7 +73,7 @@ research:                         # tuỳ chọn — do agent nghiên cứu đi�
 
 | Loại | Dùng cho |
 | --- | --- |
-| `topic` | Chủ đề trụ cột: phần mở đầu và Tổng quan (cấp Biết), rồi **Lộ trình học** gồm các chặng tiếp theo mà chủ đề cần (thường chỉ một chặng Hiểu; tới cấp 6 cho phương pháp), dẫn tới các ghi chú con (xem "Lộ trình học"). |
+| `topic` | Chủ đề trụ cột: phần mở đầu và Tổng quan (cấp Biết), rồi **Lộ trình học** gồm các chặng tiếp theo mà chủ đề cần (thường chỉ một chặng Hiểu; tới cấp 5 cho phương pháp), dẫn tới các ghi chú con (xem "Lộ trình học"). |
 | `concept` | Một khái niệm/thuật ngữ. Câu đầu trả lời thẳng "X là gì?". |
 | `fact` | Số liệu, dữ kiện có thể trích dẫn. **Bắt buộc có nguồn.** |
 | `framework` | Mô hình, phương pháp, quy trình, setup, checklist. |
@@ -144,11 +144,10 @@ Bài tóm tắt, trang giáo dục, bách khoa, blog thuật lại **không** ph
 | --- | --- |
 | **1. Biết**: định nghĩa, nguồn gốc, nguyên lý cốt lõi, quy tắc của chính phương pháp | **Bắt buộc tài liệu gốc.** Câu định nghĩa phải dẫn ít nhất một nguồn `primary: true`; nguồn thứ cấp chỉ được diễn giải thêm, đặt sau. Chưa đọc được tài liệu gốc thì ghi rõ "lấy qua nguồn thứ cấp, chưa đối chiếu sách gốc" và đưa vào "Câu hỏi còn mở". |
 | **2. Hiểu**, **3. Vận dụng**: giải thích cơ chế, ví dụ, bài tập vận dụng, cách làm từng bước | **Linh hoạt** giữa tài liệu gốc và nguồn uy tín ≥ 3: sách chuyên môn, sở giao dịch, tổ chức đào tạo có tên tuổi, nghiên cứu, chuyên gia kiểm chứng được. Không được trái với định nghĩa gốc; cách giải thích khác tác giả gốc thì ghi "theo …". Ví dụ tự dựng ghi rõ là giả định. |
-| **4. Phân tích, tổng hợp** | Mỗi trường phái được so sánh phải dẫn tài liệu gốc của chính nó; nhận định so sánh dẫn nguồn uy tín ≥ 3, hoặc ghi rõ là tổng hợp của kho. |
-| **5. Đánh giá** | Nghiên cứu có bình duyệt, dữ liệu sơ cấp, cơ quan quản lý (thường ≥ 4). Lời của chính tác giả về hiệu quả phương pháp của mình **không** phải bằng chứng hiệu quả. |
-| **6. Sáng tạo** | Cách kết hợp phải có người viết thật: tác giả gốc, hoặc người thực hành / tổ chức uy tín ≥ 3. Nói rõ đã có kiểm chứng hay chưa. Không tự nghĩ ra chiến lược. |
+| **4. Phân tích, đánh giá**: các yếu tố, so sánh trường phái, điểm mạnh, điểm yếu, bằng chứng hiệu quả | Mỗi trường phái được so sánh phải dẫn tài liệu gốc của chính nó; nhận định điểm mạnh, điểm yếu dẫn nguồn uy tín ≥ 3, hoặc ghi rõ là tổng hợp của kho. Bằng chứng hiệu quả lấy từ nghiên cứu có bình duyệt, dữ liệu sơ cấp, cơ quan quản lý (thường ≥ 4); lời của chính tác giả về hiệu quả phương pháp của mình **không** phải bằng chứng hiệu quả. |
+| **5. Sáng tạo**: khai thác điểm mạnh, bù điểm yếu bằng cách kết hợp | Cách kết hợp phải có người viết thật: tác giả gốc, hoặc người thực hành / tổ chức uy tín ≥ 3. Nói rõ đã có kiểm chứng hay chưa. Không tự nghĩ ra chiến lược. |
 
-Cấp 1 là quy tắc người dùng đặt ra; cấp 2–3 là quy tắc "linh hoạt nguồn uy tín" của người dùng; cấp 4–6 là đề xuất của agent theo cùng tinh thần, người dùng có thể sửa. `./sb check` cảnh báo bản nháp (`topic`, `concept`, `framework`) có câu định nghĩa (đoạn đầu bài, đoạn đầu mục "Định nghĩa" hoặc "Mục đích") không dẫn tài liệu gốc. Trên web, nguồn `primary: true` có nhãn "📜 Tài liệu gốc"; trong form sửa bài trên Bàn làm việc là ô đánh dấu "Tài liệu gốc".
+Cấp 1 là quy tắc người dùng đặt ra; cấp 2–3 là quy tắc "linh hoạt nguồn uy tín" của người dùng; cấp 4–5 là đề xuất của agent theo cùng tinh thần, người dùng có thể sửa. `./sb check` cảnh báo bản nháp (`topic`, `concept`, `framework`) có câu định nghĩa (đoạn đầu bài, đoạn đầu mục "Định nghĩa" hoặc "Mục đích") không dẫn tài liệu gốc. Trên web, nguồn `primary: true` có nhãn "📜 Tài liệu gốc"; trong form sửa bài trên Bàn làm việc là ô đánh dấu "Tài liệu gốc".
 
 ## Liên kết tri thức
 
@@ -158,18 +157,25 @@ Cấp 1 là quy tắc người dùng đặt ra; cấp 2–3 là quy tắc "linh 
 - Mỗi ghi chú mới phải được ít nhất một ghi chú `topic` liên kết tới, và nên có mục `## Liên quan`.
 - Backlinks, đồ thị, breadcrumb, bài trước / bài tiếp đều được sinh tự động từ liên kết.
 
-## Lộ trình học (tối đa 6 cấp, chọn theo chủ đề)
+## Lộ trình học (tối đa 5 cấp, chọn theo chủ đề)
 
-Người dùng dặn (2026-11-26): tri thức của một chủ đề dẫn người đọc theo các cấp nhận thức của thang Bloom, từ **biết** tới **tự sáng tạo**. Trang chủ đề giới thiệu; các bài con giúp hiểu, làm được, rồi đánh giá và kết hợp. Người dùng dặn thêm cùng ngày: **áp dụng linh hoạt, không bắt đủ 6 cấp**. Nhiều tri thức chỉ cần Biết và Hiểu là đủ; ép đủ 6 cấp sẽ thành máy móc.
+Người dùng dặn (2026-11-26): tri thức của một chủ đề dẫn người đọc theo các cấp nhận thức của thang Bloom, từ **biết** tới **tự sáng tạo**. Trang chủ đề giới thiệu; các bài con giúp hiểu, làm được, rồi đánh giá và kết hợp. Người dùng dặn thêm cùng ngày: **áp dụng linh hoạt, không bắt đủ mọi cấp**. Nhiều tri thức chỉ cần Biết và Hiểu là đủ; ép đủ mọi cấp sẽ thành máy móc.
+
+Ngày 2026-11-29 người dùng định nghĩa lại thành **năm cấp** (gộp "Phân tích" và "Đánh giá" của khung sáu cấp cũ):
+
+1. **Biết**: để người đọc hình dung được cái tổng quan.
+2. **Hiểu**: đi chi tiết hơn để người đọc hiểu rõ vấn đề, chủ đề nghiên cứu.
+3. **Vận dụng**: dùng cái biết, cái hiểu vào các trường hợp, ví dụ cụ thể.
+4. **Phân tích, đánh giá**: điểm mạnh, điểm yếu, các yếu tố của chủ đề.
+5. **Sáng tạo**: đã biết, hiểu, phân tích và đánh giá được chủ đề thì biết cách khai thác điểm mạnh, điểm yếu. Ví dụ: price action mạnh ở điểm nào, và nên kết hợp với phương pháp nào để hoàn thiện nó.
 
 | Cấp | Bài phải làm rõ | Thường là |
 | --- | --- | --- |
 | 1. Biết | X là gì, từ đâu ra, gồm những phần nào | phần Tổng quan của ghi chú `topic` |
 | 2. Hiểu | vì sao, cơ chế, thành phần, hiểu sai thường gặp | `concept` |
 | 3. Vận dụng | làm từng bước, ví dụ có số, lỗi khi làm | `framework`, `case-study` |
-| 4. Phân tích, tổng hợp | so sánh trường phái / biến thể, mổ xẻ ví dụ thật, ghép nhiều yếu tố | `concept`, `case-study` |
-| 5. Đánh giá | bằng chứng, số liệu, giới hạn, khi nào không dùng, cách tự kiểm chứng | `fact` |
-| 6. Sáng tạo | kết hợp với phương pháp khác, tự xây cách làm — vẫn dựa trên nguồn | `framework` |
+| 4. Phân tích, đánh giá | các yếu tố của chủ đề, so sánh trường phái / biến thể, điểm mạnh, điểm yếu, bằng chứng và giới hạn, khi nào không dùng, cách tự kiểm chứng | `concept`, `case-study`, `fact` |
+| 5. Sáng tạo | khai thác điểm mạnh, bù điểm yếu đã nêu ở cấp 4: kết hợp với phương pháp khác, tự xây cách làm — vẫn dựa trên nguồn | `framework` |
 
 **Chọn cấp theo loại tri thức** (gợi ý, không phải luật):
 
@@ -177,7 +183,7 @@ Người dùng dặn (2026-11-26): tri thức của một chủ đề dẫn ngư
 | --- | --- | --- |
 | Khái niệm, kiến thức nền | Biết, Hiểu | biểu đồ nến, robots.txt, lãi kép |
 | Kỹ năng, quy trình, công cụ | Biết, Hiểu, Vận dụng | viết bài SEO, đặt lệnh, đọc báo cáo tài chính |
-| Phương pháp có nhiều trường phái, hiệu quả còn tranh cãi, người đọc sẽ dùng tiền thật | đủ 6 cấp | price action, một phương pháp đầu tư |
+| Phương pháp có nhiều trường phái, hiệu quả còn tranh cãi, người đọc sẽ dùng tiền thật | đủ 5 cấp | price action, một phương pháp đầu tư |
 
 Quy tắc:
 
@@ -185,7 +191,8 @@ Quy tắc:
 - Một cấp không cần bài riêng. Nội dung ngắn thì viết thẳng dưới tiêu đề chặng trong bài chủ đề (thẻ lộ trình ghi "Ngay trong bài này"); đủ dài, đủ nguồn thì mới tách bài con.
 - Một khái niệm đơn lẻ (`concept`) không cần lộ trình; lộ trình chỉ dành cho ghi chú `topic`.
 - Bài tập (xem mục dưới) chỉ bắt buộc với bài con đặt ở cấp Hiểu và Vận dụng; số câu tuỳ độ dài bài.
-- **Sáu cấp là khung cho agent, không phải nhãn cho người đọc** (người dùng dặn 2026-11-29). Agent dùng cấp để biết mỗi phần cần viết gì và lấy nguồn ở đâu. Không đưa tên cấp ("Biết", "Hiểu", "cấp 2", "cấp Vận dụng"…) vào tiêu đề, câu mở chặng hay thân bài; người đọc chỉ thấy các **chặng** với tiêu đề tự nhiên.
+- **Các cấp là khung cho agent, không phải nhãn cho người đọc** (người dùng dặn 2026-11-29). Agent dùng cấp để biết mỗi phần cần viết gì và lấy nguồn ở đâu. Không đưa tên cấp ("Biết", "Hiểu", "cấp 2", "cấp Vận dụng"…) vào tiêu đề, câu mở chặng hay thân bài; người đọc chỉ thấy các **chặng** với tiêu đề tự nhiên.
+- **Dấu cấp của khung sáu cấp cũ** (`cấp 5 · Đánh giá`, `cấp 6 · Sáng tạo`) chương trình vẫn đọc theo tên cấp (thành cấp 4 và 5) nhưng `./sb check` nhắc sửa.
 - **Cấp Biết chính là đoạn mở đầu và phần Tổng quan của bài chủ đề.** Không viết lại thành một chặng "X là gì" trong Lộ trình học (người dùng dặn 2026-11-29: định nghĩa vừa đọc ở đầu bài lại gặp ở giữa bài là lặp). Lộ trình bắt đầu từ chặng kế tiếp, thường là cấp Hiểu.
 
 Ghi chú `topic` có mục `## Lộ trình học`. Mỗi chặng là một tiêu đề `###` viết thành câu tự nhiên, thường là câu người đọc hỏi ("Vì sao giá chuyển động như vậy", "Từ biểu đồ tới một lệnh cụ thể"). Cấp ghi ẩn ngay dưới tiêu đề bằng một dòng chú thích:
@@ -199,7 +206,7 @@ Các bài dưới đây giải thích …
 - [[xu-huong-gia]]: xu hướng tăng, giảm, đi ngang.
 ```
 
-Chỉ viết các chặng chủ đề dùng (mẫu: `knowledge/_templates/topic.md`; ví dụ đủ 6 cấp: ghi chú Price action). Dưới mỗi chặng: một câu nói chặng đó trả lời gì, rồi `- [[slug]]: mô tả một dòng`; bài đã định viết mà chưa có vẫn ghi liên kết để thành việc cần nghiên cứu. Chương trình tự đọc mục này:
+Chỉ viết các chặng chủ đề dùng (mẫu: `knowledge/_templates/topic.md`; ví dụ đủ 5 cấp: ghi chú Price action). Dưới mỗi chặng: một câu nói chặng đó trả lời gì, rồi `- [[slug]]: mô tả một dòng`; bài đã định viết mà chưa có vẫn ghi liên kết để thành việc cần nghiên cứu. Chương trình tự đọc mục này:
 
 - thứ tự đọc của chủ đề = thứ tự các chặng như đã viết; ghi chú `source` không nằm trong lộ trình xếp cuối;
 - trang bài con hiện "Bài 3/8 trong lộ trình Price action · <tên chặng>", thời gian đọc, nút **bài trước / bài tiếp**; Khu duyệt bài ghi "Chặng 2 · Bài 3/8";

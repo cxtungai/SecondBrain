@@ -11,7 +11,7 @@ Riêng cho từng trang. Khi chép quy trình sang trang khác thì xoá phần 
 | 1 | Nền kỹ thuật | ✅ Xong | `kiem-tra-web.mjs` đạt (2026-11-26) |
 | 2 | Được biết đến | ✅ Google, Bing · ⏳ Brave | Google: kiểu Tiền tố URL, đã gửi sitemap, đã yêu cầu lập chỉ mục trang chủ. Bing: đã Import. Brave: đã hướng dẫn, chờ người dùng xác nhận đã gửi |
 | 3 | Tự động | ✅ Xong | Job `sau-khi-dang` xanh; IndexNow nhận 22 trang (mã 202) |
-| 4 | Nội dung | ⏳ Đang làm | Web công khai mới có 5 ghi chú mẫu. Các bản nháp trading và SEO/GEO đang chờ duyệt. Chưa có bài SEO. Đã tra câu hỏi người đọc cho Price action (`tu-khoa/price-action.md`, 2026-11-29); nhóm vàng, crypto được trả lời ngay trong ghi chú `price-action`, câu hỏi pháp lý không làm; số lượt tìm mỗi tháng (Semrush) mới có cho 5 cụm chính |
+| 4 | Nội dung | ⏳ Đang làm | Web công khai mới có 5 ghi chú mẫu. Các bản nháp trading và SEO/GEO đang chờ duyệt. Chưa có bài SEO. Đã tra câu hỏi người đọc cho Price action (`tu-khoa/price-action.md`) và Phân tích kỹ thuật (`tu-khoa/phan-tich-ky-thuat.md`, chỉ gợi ý tìm kiếm), 2026-11-29; nhóm vàng, crypto được trả lời ngay trong ghi chú `price-action`, câu hỏi pháp lý không làm; số lượt tìm mỗi tháng (Semrush) mới có cho 5 cụm chính |
 | 5 | Uy tín bên ngoài | ⬜ Chưa | Chờ có bài đã duyệt |
 | 6 | Đo lường | ⬜ Chưa | Lần đầu nên đo khoảng 2026-12-10 đến 12-24 |
 | 7 | Tên miền riêng | ⬜ Chưa | Người dùng đang cân nhắc |
