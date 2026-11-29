@@ -218,7 +218,7 @@ Các bài dưới đây giải thích từng thành phần mà price action đ�
 Các bài dưới đây đưa những thành phần đó vào một lệnh: nhận ra tín hiệu, chọn loại lệnh, vào lệnh, đặt dừng lỗ, tính khối lượng và quản lý lệnh.
 
 - [[mau-hinh-nen]]: các mô hình nến và cách đánh giá thanh tín hiệu.
-- [[cac-loai-lenh-giao-dich]]: lệnh thị trường, lệnh giới hạn, lệnh dừng; các loại lệnh trên sàn HOSE.
+- [[cac-loai-lenh-giao-dich]]: lệnh thị trường, lệnh giới hạn, lệnh dừng; tên lệnh trên MetaTrader 5 và sàn crypto.
 - [[quy-trinh-giao-dich-price-action]]: các bước từ đọc bối cảnh tới quản lý lệnh.
 - [[quan-ly-rui-ro-giao-dich]]: quy tắc 2%, cách tính khối lượng lệnh, giới hạn một chuỗi lệnh thua.
 
@@ -248,7 +248,7 @@ Xu hướng và vùng đi ngang lồng vào nhau ở mọi khung (nguyên lý 3)
 
 | Kiểu giao dịch | Tài liệu gốc nói gì |
 | --- | --- |
-| **Scalping**: chốt lời nhỏ, thường trước nhịp điều chỉnh đầu tiên | Brooks tự scalp nhiều lệnh mỗi ngày (Nguồn [10]). Nhưng theo ông, lời của một lệnh scalp thường nhỏ hơn rủi ro, nên phải thắng ít nhất 70% số lệnh; ông cho đó là mục tiêu không thực tế với phần lớn người giao dịch (Nguồn [11]). Bob Volman, tác giả một cuốn riêng về scalping forex, nghĩ khác: ông thừa nhận chênh lệch giá và phí ăn sâu vào lời của người scalp, nhưng cho rằng scalp có lãi đều đặn không phải ảo tưởng và không nhất thiết mất nhiều năm học (Nguồn [14], tr. 5; xem [[sach-bob-volman]]). |
+| **Scalping**: chốt lời nhỏ, thường trước nhịp điều chỉnh đầu tiên | Brooks tự scalp nhiều lệnh mỗi ngày (Nguồn [10]). Nhưng theo ông, lời của một lệnh scalp thường nhỏ hơn rủi ro, nên phải thắng ít nhất 70% số lệnh; ông cho đó là mục tiêu không thực tế với phần lớn người giao dịch (Nguồn [11]). Bob Volman, tác giả một cuốn riêng về scalping forex, nghĩ khác: ông thừa nhận chênh lệch giá và phí ăn sâu vào lời của người scalp, nhưng cho rằng scalp có lãi đều đặn không phải ảo tưởng và không nhất thiết mất nhiều năm học (Nguồn [14], tr. 5), xem [[sach-bob-volman]]. |
 | **Giao dịch trong ngày** (day trading): đóng lệnh trong phiên | Các ví dụ của Brooks chủ yếu là biểu đồ 5 phút trong ngày (Nguồn [1][2]). Wyckoff năm 1910 tả người đọc băng giá "thuần tuý" là người không giữ cổ phiếu qua đêm (Nguồn [6], chương I). Tới năm 1922, ông lại thấy mua bán liên tục trong ngày chủ yếu làm lợi cho môi giới vì phí và thuế (Nguồn [7], tr. 120–121). |
 | **Swing**: giữ lệnh qua một hoặc vài nhịp điều chỉnh; ở khung lớn là vài giờ tới vài ngày | Brooks viết swing phải là nền tảng của mọi người giao dịch, và gọi lệnh swing là lệnh nhắm lời ít nhất gấp đôi rủi ro, dù là lệnh trong ngày (Nguồn [10][11]). Người theo biểu đồ ngày, nhắm một nhịp nhanh kéo dài một tới vài ngày, thì theo ông chốt một phần ở lần giá chững lại đầu tiên rồi dời dừng lỗ về hoà vốn (Nguồn [13], tr. 419). Wyckoff có kết quả tốt nhất khi chờ điểm ngoặt quan trọng và giao dịch theo sóng 10–20 điểm (Nguồn [7], tr. 120–121). |
 | **Dài hạn**: theo xu hướng chính, nhiều tháng tới vài năm | Theo lý thuyết Dow, xu hướng chính kéo dài một tới ba năm, sóng thứ cấp từ vài ngày tới nhiều tuần, còn dao động hằng ngày là chuyển động "ít quan trọng nhất" (Nguồn [5], tr. 153, 172). Brooks gọi người giữ từ sáu tháng tới nhiều năm là nhà đầu tư: họ mua theo yếu tố cơ bản của doanh nghiệp (Nguồn [13], tr. 419). Khi đầu tư, Wyckoff cũng chọn cổ phiếu theo doanh nghiệp và dùng vị trí kỹ thuật để chọn lúc mua (xem chặng cuối). |
@@ -265,7 +265,7 @@ Xu hướng và vùng đi ngang lồng vào nhau ở mọi khung (nguyên lý 3)
 
 **Tóm lại** (tổng hợp của kho): price action không gắn với một khung thời gian, nhưng cả Brooks lẫn Wyckoff đều nghiêng về những lệnh ăn trọn một nhịp giá rõ ràng hơn là lướt ăn ít.
 
-**Với cổ phiếu Việt Nam**, quy định thanh toán T+2 và việc chưa được bán khống khiến chưa thể scalp hay giao dịch trong ngày bằng cổ phiếu: [[price-action-co-phieu-viet-nam]].
+**Với vàng và crypto** (tổng hợp của kho): cả hai không vướng giờ phiên như cổ phiếu, nên kiểu nào cũng làm được về kỹ thuật. Điều cần tính thêm là khối lượng hiển thị có phải khối lượng thật không, cây nến ngày cắt theo giờ nào, và với crypto là đòn bẩy, funding: [[price-action-thi-truong-vang]], [[price-action-thi-truong-crypto]].
 
 #### Bằng chứng và cách tự kiểm chứng
 
@@ -292,7 +292,7 @@ Bản đồ từng cuốn sách gốc: ý cốt lõi, quy tắc giữ đúng tê
 ## Câu hỏi còn mở
 
 - **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*; phần còn lại của chương này và mục cùng tên trong sách năm 2009 chưa đọc được); nửa sau *Studies in Tape Reading* (1910) của Wyckoff và phần lớn các chương XI–XXII sách của Hamilton; sách gốc của Nison phần mô hình nến; sách của Schabacker (1932) và Edwards & Magee (1948) về mẫu hình cổ điển.
-- Chưa có tài liệu price action viết riêng cho cổ phiếu Việt Nam. Các quy định của HOSE và hệ quả của chúng (do kho suy ra) ở [[price-action-co-phieu-viet-nam]].
+- Chưa tìm thấy tài liệu gốc về price action viết riêng cho vàng hay crypto. Đặc điểm của hai thị trường và hệ quả khi đọc biểu đồ (do kho suy ra) ở [[price-action-thi-truong-vang]] và [[price-action-thi-truong-crypto]].
 - **Sách nhiều người Việt tìm mà kho mới đọc một phần hoặc chưa đọc:** hai cuốn của Bob Volman mới đọc bản đọc thử ([[sach-bob-volman]]); sách của Lance Beggs chưa đọc.
 - **SMC / ICT** (nhiều người tìm "price action và smc"): chưa viết. Người đặt ra các khái niệm ICT (Michael J. Huddleston) dạy qua video, trang của ông không có định nghĩa dạng văn bản. Các bài kiểm chứng order block, fair value gap tìm được (11/2026) đều là backtest của blog hoặc bên bán phần mềm, chưa có nghiên cứu bình duyệt.
 - **Phần ghép nhiều khung thời gian và phần kết hợp phương pháp còn mỏng:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (đọc nhiều khung thời gian), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
@@ -328,4 +328,5 @@ Tài liệu gốc kho dùng gồm bốn cuốn của Al Brooks (*Reading Price C
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]
 - [[ty-le-nha-giao-dich-ca-nhan-thua-lo]]
 - [[kiem-chung-phuong-phap-giao-dich]]
-- [[price-action-co-phieu-viet-nam]]
+- [[price-action-thi-truong-vang]]
+- [[price-action-thi-truong-crypto]]

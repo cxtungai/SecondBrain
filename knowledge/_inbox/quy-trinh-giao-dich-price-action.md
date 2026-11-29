@@ -149,16 +149,16 @@ Theo Brooks, setup = bối cảnh (các thanh bên trái) + thanh tín hiệu (N
 
 ## Ví dụ áp dụng
 
-Ví dụ giả định: cổ phiếu đang tăng (đỉnh sau vượt đỉnh trước) trên biểu đồ ngày. Sau đỉnh 60.000 đồng, giá điều chỉnh ba phiên về 56.000 đồng.
+Ví dụ giả định: vàng (XAU/USD) đang tăng (đỉnh sau vượt đỉnh trước) trên biểu đồ ngày. Sau đỉnh 4.200 USD/ounce, giá điều chỉnh ba ngày về 4.080 USD.
 
 1. **Bối cảnh:** xu hướng tăng, đây là nhịp điều chỉnh. Setup: vào lệnh thuận chiều ở nhịp điều chỉnh.
-2. **Vùng giá:** 55.500–56.500 đồng (đỉnh cũ trước đợt tăng gần nhất).
-3. **Thanh tín hiệu:** phiên hôm nay là nến tăng thân dài, đóng cửa ở 57.000 đồng, gần giá cao nhất 57.200 đồng; giá thấp nhất phiên là 55.800 đồng.
-4. **Lệnh:** mua dừng ở 57.300 đồng (trên đỉnh thanh tín hiệu). Dừng lỗ 55.700 đồng (dưới đáy thanh tín hiệu). Rủi ro 1.600 đồng/cổ phiếu.
-5. **Mục tiêu:** theo Brooks ít nhất gấp đôi rủi ro, khoảng 60.500 đồng; theo Wyckoff ít nhất gấp ba, khoảng 62.100 đồng. Nếu mục tiêu hợp lý (vd. đỉnh cũ 60.000 đồng) không đạt tỷ lệ này thì bỏ qua lệnh.
-6. **Quản lý:** giá lên 59.000 đồng thì dời dừng lỗ lên dưới đáy thanh vào lệnh; chốt một nửa quanh 60.000 đồng.
+2. **Vùng giá:** 4.060–4.100 USD (đỉnh cũ trước đợt tăng gần nhất).
+3. **Thanh tín hiệu:** nến ngày hôm nay là nến tăng thân dài, đóng cửa ở 4.115 USD, gần giá cao nhất 4.119 USD; giá thấp nhất là 4.071 USD.
+4. **Lệnh:** mua dừng ở 4.120 USD (trên đỉnh thanh tín hiệu). Dừng lỗ 4.070 USD (dưới đáy thanh tín hiệu). Rủi ro 50 USD mỗi ounce.
+5. **Mục tiêu:** theo Brooks ít nhất gấp đôi rủi ro, khoảng 4.220 USD; theo Wyckoff ít nhất gấp ba, khoảng 4.270 USD. Nếu mục tiêu hợp lý (vd. đỉnh cũ 4.200 USD) không đạt tỷ lệ này thì bỏ qua lệnh.
+6. **Quản lý:** giá lên 4.170 USD thì dời dừng lỗ lên dưới đáy thanh vào lệnh; chốt một nửa quanh 4.200 USD.
 
-Ví dụ chỉ để minh hoạ cách đặt các mức, **không phải khuyến nghị**. Thị trường cổ phiếu Việt Nam có biên độ trần/sàn và chu kỳ thanh toán, nên cách đặt lệnh dừng cần điều chỉnh theo quy định của sàn.
+Ví dụ chỉ để minh hoạ cách đặt các mức, **không phải khuyến nghị**. Với vàng, giờ cắt nến ngày tuỳ từng phần mềm, nên các mức trên biểu đồ của bạn có thể lệch vài đô la so với nơi khác: xem [[price-action-thi-truong-vang]]. Với crypto, xem [[price-action-thi-truong-crypto]].
 
 ## Lưu ý & giới hạn
 
@@ -176,7 +176,7 @@ Các lỗi thường gặp mà tác giả gốc cảnh báo:
 Giới hạn chung:
 
 - Các tỷ lệ (40–60%, 70%, "ba bốn lần") là **kinh nghiệm cá nhân** của các tác giả, không phải số liệu kiểm chứng. Bằng chứng nghiên cứu ở [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]].
-- Dừng lỗ "2–3 điểm" của Wyckoff là cho cổ phiếu Mỹ những năm 1920; ngày nay cần đổi theo biến động của từng mã.
+- Dừng lỗ "2–3 điểm" của Wyckoff là cho cổ phiếu Mỹ những năm 1920; ngày nay cần đổi theo biến động của từng thị trường.
 - Khối lượng lệnh và giới hạn thua lỗ trên toàn tài khoản thuộc về [[quan-ly-rui-ro-giao-dich]].
 
 ## Ý chính cần nhớ
@@ -193,11 +193,11 @@ Tự làm trước, rồi mới mở đáp án. Mọi con số giá là **giả 
 
 ### Câu 1: Tính rủi ro và mục tiêu
 
-Trong một xu hướng tăng, thanh tín hiệu có giá cao nhất 25.300 và thấp nhất 24.500 đồng. Bạn đặt mua dừng ở 25.400 (trên đỉnh thanh) và dừng lỗ ở 24.400 (dưới đáy thanh). (a) Rủi ro mỗi cổ phiếu là bao nhiêu? Mục tiêu tối thiểu theo Brooks và theo Wyckoff là bao nhiêu? (b) Đỉnh cũ gần nhất, nơi giá dễ bị chặn lại, là 26.500. Có nên vào lệnh không?
+Trong một xu hướng tăng của Bitcoin, thanh tín hiệu có giá cao nhất 95.300 và thấp nhất 94.500 USD. Bạn đặt mua dừng ở 95.400 (trên đỉnh thanh) và dừng lỗ ở 94.400 (dưới đáy thanh). (a) Rủi ro cho mỗi Bitcoin là bao nhiêu? Mục tiêu tối thiểu theo Brooks và theo Wyckoff là bao nhiêu? (b) Đỉnh cũ gần nhất, nơi giá dễ bị chặn lại, là 96.500. Có nên vào lệnh không?
 
 **Gợi ý:** Rủi ro = giá vào − giá dừng lỗ. Brooks: lời ít nhất gấp đôi rủi ro; Wyckoff: ít nhất gấp ba.
 
-**Đáp án:** (a) Rủi ro là 25.400 − 24.400 = **1.000 đồng/cổ phiếu**. Theo Brooks, mục tiêu ít nhất gấp đôi rủi ro, tức từ **27.400** trở lên. Theo Wyckoff, ít nhất gấp ba, tức từ **28.400** trở lên. (b) Tới đỉnh cũ 26.500 chỉ lời được 1.100 đồng, chưa tới gấp đôi rủi ro. Theo cách làm ở phần "Ví dụ áp dụng", mục tiêu hợp lý không đạt tỷ lệ thì **bỏ qua lệnh**.
+**Đáp án:** (a) Rủi ro là 95.400 − 94.400 = **1.000 USD cho mỗi Bitcoin**. Theo Brooks, mục tiêu ít nhất gấp đôi rủi ro, tức từ **97.400** trở lên. Theo Wyckoff, ít nhất gấp ba, tức từ **98.400** trở lên. (b) Tới đỉnh cũ 96.500 chỉ lời được 1.100 USD, chưa tới gấp đôi rủi ro. Theo cách làm ở phần "Ví dụ áp dụng", mục tiêu hợp lý không đạt tỷ lệ thì **bỏ qua lệnh**.
 
 ### Câu 2: Phương trình của người giao dịch
 
