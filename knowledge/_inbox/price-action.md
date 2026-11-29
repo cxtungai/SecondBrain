@@ -131,6 +131,16 @@ sources:
     primary: true
     credibility_note: Tài liệu gốc; chỉ đọc được đoạn mở đầu chương 24 (tr. 419) trong phần xem trước. Tác giả bán khoá học.
     accessed: 2026-11-29
+  - title: "Forex Price Action Scalping — bản đọc thử chính thức"
+    url: https://infofpas.wordpress.com/wp-content/uploads/2011/10/excerpts-fpas-hr-3-6-121.pdf
+    author: Bob Volman
+    publisher: Light Tower Publishing
+    date: 2011
+    kind: book
+    credibility: 2
+    primary: true
+    credibility_note: Bản đọc thử do chính tác giả đăng; dùng để nêu quan điểm của Volman về scalping, không làm căn cứ cho hiệu quả. Tóm tắt ở ghi chú sach-bob-volman.
+    accessed: 2026-11-29
 created: 2026-11-25
 updated: 2026-11-29
 research:
@@ -238,7 +248,7 @@ Xu hướng và vùng đi ngang lồng vào nhau ở mọi khung (nguyên lý 3)
 
 | Kiểu giao dịch | Tài liệu gốc nói gì |
 | --- | --- |
-| **Scalping**: chốt lời nhỏ, thường trước nhịp điều chỉnh đầu tiên | Brooks tự scalp nhiều lệnh mỗi ngày (Nguồn [10]). Nhưng theo ông, lời của một lệnh scalp thường nhỏ hơn rủi ro, nên phải thắng ít nhất 70% số lệnh; ông cho đó là mục tiêu không thực tế với phần lớn người giao dịch (Nguồn [11]). |
+| **Scalping**: chốt lời nhỏ, thường trước nhịp điều chỉnh đầu tiên | Brooks tự scalp nhiều lệnh mỗi ngày (Nguồn [10]). Nhưng theo ông, lời của một lệnh scalp thường nhỏ hơn rủi ro, nên phải thắng ít nhất 70% số lệnh; ông cho đó là mục tiêu không thực tế với phần lớn người giao dịch (Nguồn [11]). Bob Volman, tác giả một cuốn riêng về scalping forex, nghĩ khác: ông thừa nhận chênh lệch giá và phí ăn sâu vào lời của người scalp, nhưng cho rằng scalp có lãi đều đặn không phải ảo tưởng và không nhất thiết mất nhiều năm học (Nguồn [14], tr. 5; xem [[sach-bob-volman]]). |
 | **Giao dịch trong ngày** (day trading): đóng lệnh trong phiên | Các ví dụ của Brooks chủ yếu là biểu đồ 5 phút trong ngày (Nguồn [1][2]). Wyckoff năm 1910 tả người đọc băng giá "thuần tuý" là người không giữ cổ phiếu qua đêm (Nguồn [6], chương I). Tới năm 1922, ông lại thấy mua bán liên tục trong ngày chủ yếu làm lợi cho môi giới vì phí và thuế (Nguồn [7], tr. 120–121). |
 | **Swing**: giữ lệnh qua một hoặc vài nhịp điều chỉnh; ở khung lớn là vài giờ tới vài ngày | Brooks viết swing phải là nền tảng của mọi người giao dịch, và gọi lệnh swing là lệnh nhắm lời ít nhất gấp đôi rủi ro, dù là lệnh trong ngày (Nguồn [10][11]). Người theo biểu đồ ngày, nhắm một nhịp nhanh kéo dài một tới vài ngày, thì theo ông chốt một phần ở lần giá chững lại đầu tiên rồi dời dừng lỗ về hoà vốn (Nguồn [13], tr. 419). Wyckoff có kết quả tốt nhất khi chờ điểm ngoặt quan trọng và giao dịch theo sóng 10–20 điểm (Nguồn [7], tr. 120–121). |
 | **Dài hạn**: theo xu hướng chính, nhiều tháng tới vài năm | Theo lý thuyết Dow, xu hướng chính kéo dài một tới ba năm, sóng thứ cấp từ vài ngày tới nhiều tuần, còn dao động hằng ngày là chuyển động "ít quan trọng nhất" (Nguồn [5], tr. 153, 172). Brooks gọi người giữ từ sáu tháng tới nhiều năm là nhà đầu tư: họ mua theo yếu tố cơ bản của doanh nghiệp (Nguồn [13], tr. 419). Khi đầu tư, Wyckoff cũng chọn cổ phiếu theo doanh nghiệp và dùng vị trí kỹ thuật để chọn lúc mua (xem chặng cuối). |
@@ -274,15 +284,16 @@ Chặng cuối là ghép price action với cách làm khác và tự xây cách
 
 ## Tài liệu gốc
 
-Bản đồ từng cuốn sách gốc đã đọc trọn: ý cốt lõi, quy tắc giữ đúng tên tác giả gọi, ví dụ mẫu, kèm số trang.
+Bản đồ từng cuốn sách gốc: ý cốt lõi, quy tắc giữ đúng tên tác giả gọi, ví dụ mẫu, kèm số trang và phần đã đọc.
 
 - [[wyckoff-how-i-trade-and-invest]]: Wyckoff, *How I Trade and Invest in Stocks and Bonds* (1922).
+- [[sach-bob-volman]]: Bob Volman, *Forex Price Action Scalping* (2011) và *Understanding Price Action* (2014); mới đọc bản đọc thử.
 
 ## Câu hỏi còn mở
 
 - **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*; phần còn lại của chương này và mục cùng tên trong sách năm 2009 chưa đọc được); nửa sau *Studies in Tape Reading* (1910) của Wyckoff và phần lớn các chương XI–XXII sách của Hamilton; sách gốc của Nison phần mô hình nến; sách của Schabacker (1932) và Edwards & Magee (1948) về mẫu hình cổ điển.
 - Chưa có tài liệu price action viết riêng cho cổ phiếu Việt Nam. Các quy định của HOSE và hệ quả của chúng (do kho suy ra) ở [[price-action-co-phieu-viet-nam]].
-- **Sách nhiều người Việt tìm mà kho chưa đọc:** Bob Volman (*Understanding Price Action*, *Forex Price Action Scalping*) và Lance Beggs. Cần đọc tài liệu gốc trước khi nói cách làm của họ.
+- **Sách nhiều người Việt tìm mà kho mới đọc một phần hoặc chưa đọc:** hai cuốn của Bob Volman mới đọc bản đọc thử ([[sach-bob-volman]]); sách của Lance Beggs chưa đọc.
 - **Phần ghép nhiều khung thời gian và phần kết hợp phương pháp còn mỏng:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (đọc nhiều khung thời gian), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
 
 ## Câu hỏi thường gặp
@@ -301,7 +312,7 @@ Chưa có bằng chứng chắc chắn: nghiên cứu về phân tích kỹ thu�
 
 ### Sách gốc về price action là những cuốn nào?
 
-Tài liệu gốc kho dùng gồm bốn cuốn của Al Brooks (*Reading Price Charts Bar by Bar*, 2009; bộ ba *Trading Price Action Trends*, *Trading Ranges*, *Reversals*, 2011–2012), hai cuốn của Richard Wyckoff (*Studies in Tape Reading*, 1910; *How I Trade and Invest in Stocks and Bonds*, 1922), sách của William Hamilton về lý thuyết Dow (*The Stock Market Barometer*, 1922) và sách nến Nhật của Steve Nison (*Japanese Candlestick Charting Techniques*). Sách của Wyckoff và Hamilton đã thuộc phạm vi công cộng, đọc miễn phí qua liên kết ở mục "Nguồn tham khảo".
+Tài liệu gốc kho dùng gồm bốn cuốn của Al Brooks (*Reading Price Charts Bar by Bar*, 2009; bộ ba *Trading Price Action Trends*, *Trading Ranges*, *Reversals*, 2011–2012), hai cuốn của Richard Wyckoff (*Studies in Tape Reading*, 1910; *How I Trade and Invest in Stocks and Bonds*, 1922), sách của William Hamilton về lý thuyết Dow (*The Stock Market Barometer*, 1922) và sách nến Nhật của Steve Nison (*Japanese Candlestick Charting Techniques*). Sách của Wyckoff và Hamilton đã thuộc phạm vi công cộng, đọc miễn phí qua liên kết ở mục "Nguồn tham khảo". Hai cuốn của Bob Volman có bản đọc thử miễn phí do chính tác giả đăng ([[sach-bob-volman]]).
 
 ## Liên quan
 
