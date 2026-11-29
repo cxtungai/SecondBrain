@@ -93,6 +93,7 @@ Hướng dẫn từng cú bấm, kèm những chỗ dễ vướng: `references/d
 ## Giai đoạn 4 — Nội dung
 
 - **Ghi chú tri thức:** skill `research`, kèm danh sách tự kiểm trong `../research/references/geo.md`. Sau đó `./sb seo <slug> --drafts` và sửa cách trình bày theo gợi ý, không đổi ý.
+- **Tra câu hỏi người đọc trước** khi viết "Câu hỏi thường gặp" hay chọn bài SEO cho một chủ đề: gợi ý tìm kiếm của Google (`scripts/goi-y-tim-kiem.mjs`), Google Trends Việt Nam (cụm liên quan "Hàng đầu" và "Gia tăng"), trang kết quả Google (trang đầu, tổng quan AI, tìm kiếm liên quan). Ghi kết quả vào `tu-khoa/<chủ đề>.md` (mẫu: `tu-khoa/price-action.md`). Câu hỏi thường gặp chỉ gồm câu người đọc thật sự tìm, không hỏi lại điều câu mở bài hay tiêu đề mục đã trả lời. Số lượt tìm mỗi tháng cần người dùng đăng nhập Bing Webmaster hoặc Google Keyword Planner.
 - **Bài SEO** nhắm từ khoá người Việt hay tìm: skill `seo-article`. Kiểm trùng từ khoá trước; bài chỉ dùng dữ kiện từ ghi chú đã duyệt.
 - **Thứ tự ưu tiên:** người dùng duyệt các ghi chú trụ cột trước, rồi mới viết bài SEO cho từng chủ đề. Chưa có bài đã duyệt thì Google và AI không có gì để xếp hạng.
 - **Chủ đề tiền bạc, sức khoẻ, pháp lý** bị Google xét khắt khe hơn: phải rõ ai biên soạn, quy trình duyệt, nguồn và giới hạn. Trang "Giới thiệu & quy trình biên tập" phải luôn đúng với thực tế.

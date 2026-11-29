@@ -2,6 +2,25 @@
 
 Mỗi lần tối ưu được điều gì mới thì thêm một mục ở **đầu** danh sách: ngày, đổi gì, vì sao, bằng chứng. Quy trình (`SKILL.md`, `references/`) luôn là bản mới nhất; nhật ký cho biết vì sao nó thành ra như vậy.
 
+## 2026-11-29 — Bản 1.2: tra câu hỏi người đọc trước khi viết câu hỏi thường gặp
+
+**Người dùng nhờ:** tìm thống kê các câu hỏi, thắc mắc của người đọc về Price action để làm từ khoá SEO/GEO. Người dùng cũng thấy bài lặp ý ("là gì" ở đầu bài, giữa bài và trong câu hỏi thường gặp).
+
+- **Thêm bước** ở Giai đoạn 4: tra gợi ý tìm kiếm của Google, Google Trends Việt Nam và trang kết quả Google trước khi viết câu hỏi thường gặp hay chọn bài SEO. Kết quả lưu ở `tu-khoa/<chủ đề>.md`.
+- **Thêm script** `scripts/goi-y-tim-kiem.mjs`: lấy gợi ý tìm kiếm tiếng Việt cho một từ khoá.
+- **Quy tắc mới:** câu hỏi thường gặp chỉ gồm câu người đọc thật sự tìm; không hỏi lại điều mà câu mở bài hay tiêu đề mục đã trả lời.
+
+**Bằng chứng** (`tu-khoa/price-action.md`):
+
+- Trends Việt Nam 5 năm: "price action pdf" 100, "what is price action" 69, "price action là gì" 39, "price action forex" 27, "bob volman" 17, "price action scalping" 8.
+- 370 gợi ý của Google, 66 cụm tiếng Việt.
+
+**Bài học:**
+
+- Công cụ miễn phí của Ahrefs bị chặn khi tra. Bing Keyword Research cần đăng nhập. Muốn có số lượt tìm thật thì phải nhờ người dùng đăng nhập.
+- Chạy script gợi ý xong mà mở Google Trends ngay thì bị lỗi 429 (hỏi quá nhiều). Chờ vài phút là mở lại được.
+- Ở Việt Nam, ba truy vấn đã thử không có hộp "Mọi người cũng hỏi". Cụm "Tìm kiếm liên quan" và tổng quan AI có ích hơn.
+
 ## 2026-11-26 — Bản 1.1: kiểm chứng bằng tài liệu gốc khi viết ghi chú tri thức SEO/GEO
 
 **Đọc hướng dẫn chính thức của Google** "Optimizing your website for generative AI features on Google Search" (2026), rút ra 4 điều:

@@ -3,7 +3,7 @@
 Riêng cho từng trang. Khi chép quy trình sang trang khác thì xoá phần dưới và chạy `/quy-trinh-seo-geo kiem-tra`.
 
 - **Trang:** Second Brain: https://cxtungai.github.io/SecondBrain/
-- **Cập nhật:** 2026-11-26
+- **Cập nhật:** 2026-11-29
 
 | # | Giai đoạn | Trạng thái | Ghi chú |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ Riêng cho từng trang. Khi chép quy trình sang trang khác thì xoá phần 
 | 1 | Nền kỹ thuật | ✅ Xong | `kiem-tra-web.mjs` đạt (2026-11-26) |
 | 2 | Được biết đến | ✅ Google, Bing · ⏳ Brave | Google: kiểu Tiền tố URL, đã gửi sitemap, đã yêu cầu lập chỉ mục trang chủ. Bing: đã Import. Brave: đã hướng dẫn, chờ người dùng xác nhận đã gửi |
 | 3 | Tự động | ✅ Xong | Job `sau-khi-dang` xanh; IndexNow nhận 22 trang (mã 202) |
-| 4 | Nội dung | ⏳ Đang làm | Web công khai mới có 5 ghi chú mẫu. 9 bản nháp trading và các ghi chú SEO/GEO đang chờ duyệt. Chưa có bài SEO |
+| 4 | Nội dung | ⏳ Đang làm | Web công khai mới có 5 ghi chú mẫu. Các bản nháp trading và SEO/GEO đang chờ duyệt. Chưa có bài SEO. Đã tra câu hỏi người đọc cho Price action (`tu-khoa/price-action.md`, 2026-11-29); chưa có số lượt tìm mỗi tháng |
 | 5 | Uy tín bên ngoài | ⬜ Chưa | Chờ có bài đã duyệt |
 | 6 | Đo lường | ⬜ Chưa | Lần đầu nên đo khoảng 2026-12-10 đến 12-24 |
 | 7 | Tên miền riêng | ⬜ Chưa | Người dùng đang cân nhắc |
