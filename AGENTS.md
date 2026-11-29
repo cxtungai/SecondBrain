@@ -73,7 +73,7 @@ research:                         # tuỳ chọn — do agent nghiên cứu đi�
 
 | Loại | Dùng cho |
 | --- | --- |
-| `topic` | Chủ đề trụ cột: bài giới thiệu + **Lộ trình học** gồm các chặng chủ đề cần (thường hai chặng ứng với cấp Biết, Hiểu; đủ 6 cấp cho phương pháp), dẫn tới các ghi chú con (xem "Lộ trình học"). |
+| `topic` | Chủ đề trụ cột: phần mở đầu và Tổng quan (cấp Biết), rồi **Lộ trình học** gồm các chặng tiếp theo mà chủ đề cần (thường chỉ một chặng Hiểu; tới cấp 6 cho phương pháp), dẫn tới các ghi chú con (xem "Lộ trình học"). |
 | `concept` | Một khái niệm/thuật ngữ. Câu đầu trả lời thẳng "X là gì?". |
 | `fact` | Số liệu, dữ kiện có thể trích dẫn. **Bắt buộc có nguồn.** |
 | `framework` | Mô hình, phương pháp, quy trình, setup, checklist. |
@@ -96,6 +96,8 @@ Nội dung bài: trích nguồn bằng số thứ tự trong `sources`, ví dụ
 - Trên web, chỗ dẫn hiện thành số nhỏ `[2]` trên dòng (kiểu Wikipedia); bấm vào thì hiện tên nguồn, trang, độ uy tín ngay tại chỗ. File `.md`, `llms.txt` giữ nguyên chữ `(Nguồn [2])` cho AI agent.
 - Mỗi nguồn trong mục "Nguồn tham khảo" tự hiện **"Dùng ở mục: …"** kèm các trang được dẫn (chương trình đếm từ chỗ dẫn trong bài, như phần "hướng dẫn nguồn" của NotebookLM). Nguồn không được dẫn ở đâu, hoặc chỗ dẫn `[n]` vượt quá danh sách nguồn, thì `./sb check` cảnh báo. Muốn nói rõ hơn nguồn hỗ trợ ý gì thì ghi trường `note` của nguồn ("Dùng cho: định nghĩa xu hướng theo Dow").
 
+**Mỗi ý viết một lần** (người dùng dặn 2026-11-29: bài lặp ý thì khó đọc). Một ý, một câu trích hay một đoạn sách chỉ trình bày ở một chỗ trong bài; chỗ khác cần nhắc thì trỏ về ("xem nguyên lý 3", "xem chặng cuối") thay vì viết lại. "Câu hỏi thường gặp" chỉ gồm câu người đọc thật sự tìm (tra theo skill `quy-trinh-seo-geo`, mục Nội dung), không hỏi lại điều mà câu mở bài hay một tiêu đề mục đã trả lời (vd. "X là gì?" khi câu đầu bài đã định nghĩa). Mỗi câu trả lời 1–2 câu, rồi trỏ về mục chi tiết.
+
 **Tự kiểm sau khi viết** (người dùng đồng ý 2026-11-29, học từ NotebookLM). Nghiên cứu của Hagar, Agustianto và Diakopoulos (2025) so ba công cụ AI tóm tắt tài liệu: lỗi hay gặp nhất không phải bịa số mà là "tự tin quá mức khi diễn giải": ý kiến của một người thành sự thật chung, và AI tự thêm nhận xét về tài liệu. Công cụ buộc ghi nguồn cho từng ý (NotebookLM) mắc ít lỗi nhất. Viết xong một bài (ghi chú, bài viết, content), đọc lại từng câu và hỏi:
 
 1. **Nguồn có nói đúng như vậy không?** Không tìm thấy trong nguồn thì bỏ, hoặc ghi rõ "(tổng hợp của kho)" nếu là suy ra từ nhiều nguồn.
@@ -104,6 +106,7 @@ Nội dung bài: trích nguồn bằng số thứ tự trong `sources`, ví dụ
 4. **Có tự mô tả nguồn không?** Không viết về tài liệu điều nó không tự nói ("sách dành cho người mới", "được giới chuyên môn đánh giá cao"). Đánh giá nguồn chỉ nằm ở điểm uy tín và `credibility_note`.
 5. **Ghép nhiều nguồn có đúng không?** Chỉ viết chung một câu khi các nguồn nói cùng một ý; nói khác nhau thì nêu riêng từng bên.
 6. **Tóm tắt có thêm hay bớt gì không?** `summary`, mở đầu, "Ý chính cần nhớ", câu trả lời FAQ không được có dữ kiện mà thân bài không có, và không được bỏ giới hạn hay chỗ còn tranh cãi.
+7. **Ý này đã viết ở chỗ khác trong bài chưa?** Có rồi thì giữ một chỗ, chỗ kia trỏ về.
 
 ## Thang điểm uy tín nguồn
 
@@ -179,48 +182,13 @@ Người dùng dặn (2026-11-26): tri thức của một chủ đề dẫn ngư
 Quy tắc:
 
 - Chỉ thêm một cấp khi người đọc thật sự có câu hỏi ở cấp đó **và** có nguồn tốt để trả lời. Không tạo bài chỉ để lấp cho đủ cấp.
-- Một cấp không cần bài riêng. Nội dung ngắn thì viết thẳng dưới tiêu đề cấp trong bài chủ đề (thẻ lộ trình ghi "Ngay trong bài này"); đủ dài, đủ nguồn thì mới tách bài con.
-- Một khái niệm đơn lẻ (`concept`) không cần lộ trình; lộ trình chỉ dành cho ghi chú `topic`.
-- Bài tập (xem mục dưới) chỉ bắt buộc với bài con đặt ở cấp Hiểu và Vận dụng; số câu tuỳ độ dài bài.
-
-Ghi chú `topic` có mục `## Lộ trình học` với các tiêu đề `### 1. Biết — …`, `### 2. Hiểu — …`, … chỉ cho những cấp chủ đề dùng (mẫu: `knowledge/_templates/topic.md`; ví dụ đủ 6 cấp: ghi chú Price action). Dưới mỗi cấp: một câu nói cấp đó trả lời gì, rồi `- [[slug]]: mô tả một dòng`; bài đã định viết mà chưa có vẫn ghi liên kết để thành việc cần nghiên cứu. Chương trình tự đọc mục này:
-
-- thứ tự đọc của chủ đề = thứ tự trong lộ trình (cấp thấp → cao); ghi chú `source` không nằm trong lộ trình xếp cuối;
-- trang bài con hiện "Cấp 2 · Hiểu — bài 3/8", thời gian đọc, nút **bài trước / bài tiếp**; Khu duyệt bài ghi "Hiểu · Bài 3/8";
-- trang chủ đề có thẻ **Lộ trình học · N cấp**, chỉ gồm các cấp chủ đề dùng (số bài, số bài còn thiếu, hoặc "Ngay trong bài này");
-- `knowledge.json` có `learning_path` cho chủ đề; `./sb seo <slug>` ghi các cấp chủ đề đang dùng; tiêu đề cấp 3 không khớp cấp nào thì `./sb check` cảnh báo.
-
-Thêm bài mới cho chủ đề đã có lộ trình → đặt vào đúng cấp (`/connect`). Sắp xếp lại lộ trình chỉ là đổi cách trình bày: không thêm, bớt hay đổi dữ kiện của ghi chú.
-
-### Mục tiêu bài học và bài tập tự kiểm tra
-
-Người dùng dặn (2026-11-26): bài cấp **Hiểu** và **Vận dụng** phải có bài tập để người đọc tự làm, không chỉ đọc. Theo cách sách giáo khoa mở OpenStax làm (mục tiêu đầu bài, câu hỏi ôn tập cuối bài), và theo tổng hợp nghiên cứu của Dunlosky và cộng sự (2013): tự kiểm tra là một trong hai cách học hiệu quả nhất, còn đọc lại hay tô đậm thì kém.
-
-- `## Mục tiêu bài học`: đặt ngay sau đoạn mở đầu (câu định nghĩa vẫn đứng đầu bài). 2–4 gạch đầu dòng "Sau bài này bạn sẽ…", mở bằng động từ của cấp (Hiểu: giải thích được, phân biệt được; Vận dụng: nhận ra được, tính được, làm được). Trên web hiện thành khung 🎯.
-- `## Bài tập`: đặt trước "Câu hỏi thường gặp". Số câu tuỳ độ dài bài (bài ngắn 1–2 câu, bài dài tới 5 câu), mỗi câu là `### Câu 1: …`, đề bài ngay dưới, rồi một đoạn mở bằng `**Đáp án:**`; có thể thêm `**Gợi ý:**` trước đáp án. Trên web, gợi ý và đáp án ẩn, bấm mới hiện (phần ẩn kéo tới câu kế tiếp). File `.md`, `llms.txt` và bản cho AI vẫn có đủ đáp án.
-- Mỗi mục tiêu có ít nhất một câu kiểm tra. Ưu tiên câu bắt người đọc tự nhớ lại, tự giải thích, tự làm, hơn là chọn đáp án có sẵn.
-- **Nguồn:** đề và đáp án chỉ dùng điều đã có trong chính bài, đúng định nghĩa gốc, dẫn `(Nguồn [n])` như phần thân bài. Số liệu tự đặt ra để luyện (giá, khối lượng lệnh) ghi rõ "giả định". Không thêm dữ kiện mới chỉ để có câu hỏi.
-- `## Ý chính cần nhớ` (người dùng đồng ý 2026-11-29, như phần tóm tắt cuối chương của OpenStax và bản tóm lược của NotebookLM): bài học dài (từ khoảng 1.500 từ) có mục này ngay trước "Bài tập". 3–5 gạch đầu dòng, mỗi dòng một ý cốt lõi viết thành câu tự đứng được; chỉ gói lại điều thân bài đã nói (không thêm dữ kiện, không dẫn nguồn), giữ người nói và chữ rào như thân bài. Trên web hiện thành khung 📌. `./sb check` nhắc bài cấp Hiểu / Vận dụng dài mà chưa có.
-- Bài tập không phải FAQ: "Câu hỏi thường gặp" trả lời điều người đọc hay hỏi (Google/AI dùng), còn "Bài tập" để người học tự luyện.
-- Hình cho một câu: `minh-hoa/<slug>.md`, mục `## Câu 1: …` (cùng tên tiêu đề câu). Hình nằm sau đề, trước đáp án ẩn.
-- `./sb check` cảnh báo bản nháp cấp Hiểu / Vận dụng thiếu một trong hai mục, và câu bài tập thiếu đáp án. Trang bài hiện "📝 N bài tập tự kiểm tra"; `knowledge.json` có `exercises` (số câu).
-
-## Bài viết SEO/GEO
-
-Mục đích chính của site là tri thức. Bài viết là **bài con** kéo traffic từ Google / AI search về tri thức — không thay thế, không làm sai lệch tri thức.
-
-| | Ghi chú tri thức (`knowledge/`) | Bài viết (`articles/`) |
-| --- | --- | --- |
-| Vai trò | Nguồn sự thật, nguyên tử, có nguồn + điểm uy tín | Trình bày lại theo câu hỏi người đọc hay tìm |
-| Viết cho | Chính xác, dễ trích dẫn (người, AI agent, AI search) | Ý định tìm kiếm: hướng dẫn, so sánh, cẩm nang, tổng hợp |
-| Dữ kiện | Từ nguồn bên ngoài, có `sources` | **Chỉ từ ghi chú gốc** (`based_on`), dẫn `[[liên kết]]` về ghi chú |
-- Chỉ thêm một cấp khi người đọc thật sự có câu hỏi ở cấp đó **và** có nguồn tốt để trả lời. Không tạo bài chỉ để lấp cho đủ cấp.
 - Một cấp không cần bài riêng. Nội dung ngắn thì viết thẳng dưới tiêu đề chặng trong bài chủ đề (thẻ lộ trình ghi "Ngay trong bài này"); đủ dài, đủ nguồn thì mới tách bài con.
 - Một khái niệm đơn lẻ (`concept`) không cần lộ trình; lộ trình chỉ dành cho ghi chú `topic`.
 - Bài tập (xem mục dưới) chỉ bắt buộc với bài con đặt ở cấp Hiểu và Vận dụng; số câu tuỳ độ dài bài.
 - **Sáu cấp là khung cho agent, không phải nhãn cho người đọc** (người dùng dặn 2026-11-29). Agent dùng cấp để biết mỗi phần cần viết gì và lấy nguồn ở đâu. Không đưa tên cấp ("Biết", "Hiểu", "cấp 2", "cấp Vận dụng"…) vào tiêu đề, câu mở chặng hay thân bài; người đọc chỉ thấy các **chặng** với tiêu đề tự nhiên.
+- **Cấp Biết chính là đoạn mở đầu và phần Tổng quan của bài chủ đề.** Không viết lại thành một chặng "X là gì" trong Lộ trình học (người dùng dặn 2026-11-29: định nghĩa vừa đọc ở đầu bài lại gặp ở giữa bài là lặp). Lộ trình bắt đầu từ chặng kế tiếp, thường là cấp Hiểu.
 
-Ghi chú `topic` có mục `## Lộ trình học`. Mỗi chặng là một tiêu đề `###` viết thành câu tự nhiên, thường là câu người đọc hỏi ("Price action là gì", "Vì sao giá chuyển động như vậy", "Từ biểu đồ tới một lệnh cụ thể"). Cấp ghi ẩn ngay dưới tiêu đề bằng một dòng chú thích:
+Ghi chú `topic` có mục `## Lộ trình học`. Mỗi chặng là một tiêu đề `###` viết thành câu tự nhiên, thường là câu người đọc hỏi ("Vì sao giá chuyển động như vậy", "Từ biểu đồ tới một lệnh cụ thể"). Cấp ghi ẩn ngay dưới tiêu đề bằng một dòng chú thích:
 
 ```markdown
 ### Vì sao giá chuyển động như vậy
@@ -248,6 +216,42 @@ Người dùng dặn (2026-11-26): bài cấp **Hiểu** và **Vận dụng** ph
 - `## Bài tập`: đặt trước "Câu hỏi thường gặp". Số câu tuỳ độ dài bài (bài ngắn 1–2 câu, bài dài tới 5 câu), mỗi câu là `### Câu 1: …`, đề bài ngay dưới, rồi một đoạn mở bằng `**Đáp án:**`; có thể thêm `**Gợi ý:**` trước đáp án. Trên web, gợi ý và đáp án ẩn, bấm mới hiện (phần ẩn kéo tới câu kế tiếp). File `.md`, `llms.txt` và bản cho AI vẫn có đủ đáp án.
 - Mỗi mục tiêu có ít nhất một câu kiểm tra. Ưu tiên câu bắt người đọc tự nhớ lại, tự giải thích, tự làm, hơn là chọn đáp án có sẵn.
 - **Nguồn:** đề và đáp án chỉ dùng điều đã có trong chính bài, đúng định nghĩa gốc. Không dẫn `(Nguồn [n])` trong mục tiêu, đề và đáp án: thân bài đã dẫn rồi. Số liệu tự đặt ra để luyện (giá, khối lượng lệnh) ghi rõ "giả định". Không thêm dữ kiện mới chỉ để có câu hỏi.
+- `## Ý chính cần nhớ` (người dùng đồng ý 2026-11-29, như phần tóm tắt cuối chương của OpenStax và bản tóm lược của NotebookLM): bài học dài (từ khoảng 1.500 từ) có mục này ngay trước "Bài tập". 3–5 gạch đầu dòng, mỗi dòng một ý cốt lõi viết thành câu tự đứng được; chỉ gói lại điều thân bài đã nói (không thêm dữ kiện, không dẫn nguồn), giữ người nói và chữ rào như thân bài. Trên web hiện thành khung 📌. `./sb check` nhắc bài cấp Hiểu / Vận dụng dài mà chưa có.
+- Bài tập không phải FAQ: "Câu hỏi thường gặp" trả lời điều người đọc hay hỏi (Google/AI dùng), còn "Bài tập" để người học tự luyện.
+- Hình cho một câu: `minh-hoa/<slug>.md`, mục `## Câu 1: …` (cùng tên tiêu đề câu). Hình nằm sau đề, trước đáp án ẩn.
+- `./sb check` cảnh báo bản nháp cấp Hiểu / Vận dụng thiếu một trong hai mục, và câu bài tập thiếu đáp án. Trang bài hiện "📝 N bài tập tự kiểm tra"; `knowledge.json` có `exercises` (số câu).
+
+## Bài viết SEO/GEO
+
+Mục đích chính của site là tri thức. Bài viết là **bài con** kéo traffic từ Google / AI search về tri thức — không thay thế, không làm sai lệch tri thức.
+
+| | Ghi chú tri thức (`knowledge/`) | Bài viết (`articles/`) |
+| --- | --- | --- |
+| Vai trò | Nguồn sự thật, nguyên tử, có nguồn + điểm uy tín | Trình bày lại theo câu hỏi người đọc hay tìm |
+| Viết cho | Chính xác, dễ trích dẫn (người, AI agent, AI search) | Ý định tìm kiếm: hướng dẫn, so sánh, cẩm nang, tổng hợp |
+| Dữ kiện | Từ nguồn bên ngoài, có `sources` | **Chỉ từ ghi chú gốc** (`based_on`), dẫn `[[liên kết]]` về ghi chú |
+| Từ khoá | Truy vấn định nghĩa ("X là gì") — câu đầu trả lời thẳng | Truy vấn khác; mỗi từ khoá chính chỉ **một** trang |
+| Đăng khi | Người dùng duyệt (`verified`) | Người dùng duyệt **và** mọi ghi chú gốc đã `verified` |
+
+```yaml
+---
+title: Cách vẽ vùng hỗ trợ và kháng cự cho người mới   # ≤ 60 ký tự, có từ khoá
+description: Hướng dẫn từng bước …                    # 70–160 ký tự — mô tả trên Google
+keyword: cách vẽ hỗ trợ kháng cự                     # từ khoá chính
+keywords: [vẽ vùng hỗ trợ, support resistance]        # từ khoá phụ
+intent: how-to                                        # guide | how-to | compare | list | explain
+based_on: [ho-tro-va-khang-cu, price-action]          # ghi chú tri thức gốc (slug), bắt buộc
+status: draft                                         # draft | published
+created: 2026-11-25
+updated: 2026-11-25
+published_on: 2026-11-26                              # `./sb publish` tự điền
+---
+```
+
+Quy tắc:
+
+- Mọi dữ kiện, số liệu, định nghĩa trong bài phải có trong ghi chú gốc. Thiếu → nghiên cứu ghi chú trước (`/research`), ghi `[[đề-xuất]]` trong bài.
+- Đặt `[[slug]]` tới ghi chú gốc ngay chỗ dùng dữ kiện. Trang bài viết tự hiện mục "Tri thức gốc" (nguồn, điểm uy tín); trang ghi chú tự hiện "Bài viết về chủ đề này". **Ghi chú không liên kết sang bài viết.**
 - Không nhồi từ khoá, không giật tít, không hứa hẹn; giữ nguyên sắc thái "còn tranh cãi / giới hạn" của tri thức.
 - Kiểm tra trùng từ khoá trước khi viết: `./sb seo --keyword "<từ khoá>"`.
 

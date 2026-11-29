@@ -54,7 +54,7 @@ Viết ra (trong đầu hoặc trong `brief.md` của harness), **chưa** viết
    | 5. Đánh giá | nhận định đúng sai, giới hạn | bằng chứng, số liệu, giới hạn, khi nào không dùng, cách tự kiểm chứng | `fact` |
    | 6. Sáng tạo | tự xây cách làm | kết hợp với phương pháp khác, tự lập kế hoạch | `framework` |
 
-   Ghi loại và slug dự kiến cho từng ghi chú. Một lượt nghiên cứu không cần làm hết các cấp đã chọn; bài đã định viết mà chưa làm thì ghi liên kết `[[slug]]` vào lộ trình để thành việc cần nghiên cứu. Cấp Sáng tạo **vẫn phải có nguồn** (cách chính tác giả gốc kết hợp, tài liệu chính thức), không tự bịa chiến lược mới.
+   Cấp Biết là đoạn mở đầu và phần Tổng quan của ghi chú `topic`; `## Lộ trình học` bắt đầu từ chặng kế tiếp, không lặp lại thành chặng "X là gì" (người dùng dặn 2026-11-29). Ghi loại và slug dự kiến cho từng ghi chú. Một lượt nghiên cứu không cần làm hết các cấp đã chọn; bài đã định viết mà chưa làm thì ghi liên kết `[[slug]]` vào lộ trình để thành việc cần nghiên cứu. Cấp Sáng tạo **vẫn phải có nguồn** (cách chính tác giả gốc kết hợp, tài liệu chính thức), không tự bịa chiến lược mới.
 
 Mức **Sâu**: nói ngắn kế hoạch cho người dùng trước khi làm tiếp.
 
@@ -98,7 +98,7 @@ Mức **Sâu**: nói ngắn kế hoạch cho người dùng trước khi làm ti
 - Số liệu luôn đi kèm **thị trường, giai đoạn, cách đo**: "97% người lướt sóng hợp đồng tương lai ở Brazil kiên trì ≥ 300 ngày (2013–2015)", không viết "97% trader thua lỗ".
 - Phân biệt rõ: đồng thuận / còn tranh cãi / ý kiến của một tác giả / cách làm của người thực hành (chưa kiểm chứng). Nêu giới hạn và cách hiểu sai thường gặp.
 - **Liên kết:** thuật ngữ đã có ghi chú → `[[slug]]` hoặc `[[slug|nhãn]]`; thuật ngữ quan trọng chưa có → `[[ten-de-xuat]]` (sẽ hiện trong trang "Tri thức còn thiếu"). Chỉ link lần xuất hiện đầu tiên của mỗi thuật ngữ.
-- Cuối bài: `## Câu hỏi còn mở` (những gì chưa đọc được hoặc chưa có bằng chứng), `## Câu hỏi thường gặp` (3–5 câu, mỗi câu là `### Câu hỏi?`) và `## Liên quan`.
+- Cuối bài: `## Câu hỏi còn mở` (những gì chưa đọc được hoặc chưa có bằng chứng), `## Câu hỏi thường gặp` (3–5 câu, mỗi câu là `### Câu hỏi?`) và `## Liên quan`. Câu hỏi thường gặp lấy từ câu người đọc thật sự tìm (tra gợi ý tìm kiếm, Google Trends theo skill `quy-trinh-seo-geo`, mục Nội dung), không hỏi lại điều mà câu mở bài hay tiêu đề mục đã trả lời; mỗi câu trả lời 1–2 câu, trỏ về mục chi tiết. Mỗi ý chỉ viết một lần trong bài (AGENTS.md, "Mỗi ý viết một lần").
 - Chủ đề tài chính / đầu tư / trading / sức khoẻ: không đưa khuyến nghị, không hứa hẹn lợi nhuận, nêu rủi ro; mọi số liệu hiệu suất phải có nguồn và bối cảnh.
 - Frontmatter: `status: draft`, `summary` 1–2 câu (70–160 ký tự), `tags` (dùng lại tag sẵn có, xem `./sb kb stats`), `aliases` (tên tiếng Anh, viết tắt), và:
 

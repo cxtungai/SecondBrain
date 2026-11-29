@@ -1489,7 +1489,8 @@ mod tests {
 
     #[test]
     fn mau_chu_de_chi_co_cap_bat_dau() {
-        // Mẫu chủ đề chỉ bật hai chặng (Biết + Hiểu); chặng 3–6 nằm trong chú thích nên không được đọc (không ép đủ 6 cấp).
+        // Mẫu chủ đề chỉ bật một chặng (Hiểu): cấp Biết là phần Tổng quan, không lặp thành chặng (người dùng dặn 2026-11-29);
+        // chặng 3–6 nằm trong chú thích nên không được đọc (không ép đủ 6 cấp).
         let tpl = include_str!("../knowledge/_templates/topic.md");
         let body = tpl.splitn(3, "---").nth(2).unwrap();
         let files = vec![FileEntry {
@@ -1498,7 +1499,7 @@ mod tests {
         }];
         let kb = Kb::build(&files, true);
         let levels: Vec<Option<usize>> = kb.get("mau").unwrap().learning_path.iter().map(|l| l.level).collect();
-        assert_eq!(levels, [Some(1), Some(2)]);
+        assert_eq!(levels, [Some(2)]);
         assert!(!kb.issues.iter().any(|i| i.message.contains("Lộ trình học:")), "không có cảnh báo về chặng");
         // Chú thích hướng dẫn trong mẫu không lọt ra trang.
         let articles = Articles::build(&[], &kb, true);
