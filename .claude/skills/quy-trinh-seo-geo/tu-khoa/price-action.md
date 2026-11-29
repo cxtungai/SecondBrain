@@ -8,9 +8,11 @@ Tra ngày 2026-11-29, cho thị trường Việt Nam. Dùng để chọn câu h�
 2. Gợi ý tìm kiếm của Google (tiếng Việt, Việt Nam): 370 cụm, trong đó 66 cụm có dấu tiếng Việt. Google chỉ gợi ý cụm có người tìm thật. Script: `scripts/goi-y-tim-kiem.mjs`.
 3. Trang kết quả Google cho "price action là gì", "học price action", "price action có hiệu quả không": trang đứng đầu, tổng quan AI, mục "Tìm kiếm liên quan".
 
+4. Số lượt tìm mỗi tháng: công cụ miễn phí "Keyword Search Volume Checker" của Semrush, chọn Việt Nam, bấm "xem báo cáo giới hạn" (không tạo tài khoản). Tối đa 5 lần tra mỗi ngày.
+
 **Giới hạn:**
 
-- Chưa có **số lượt tìm mỗi tháng**. Công cụ miễn phí của Ahrefs bị chặn khi tra. Bing Webmaster (Keyword Research) và Google Keyword Planner cần người dùng đăng nhập.
+- Số của Semrush là **ước tính**, trung bình 12 tháng gần nhất. Mỗi ngày chỉ tra được 5 cụm, mỗi cụm kèm 3 cụm liên quan. Công cụ miễn phí của Ahrefs bị chặn khi tra; Bing Webmaster và Google Keyword Planner cần người dùng đăng nhập.
 - Số của Google Trends là số tương đối (0–100) giữa các cụm trong cùng một lần tra, không phải lượt tìm.
 - Không thấy hộp "Mọi người cũng hỏi" cho ba truy vấn trên ở Việt Nam.
 - Chưa đọc được diễn đàn tiếng Việt (Facebook, Voz, Tinhte); tìm trên web không ra luồng hỏi đáp nào.
@@ -30,6 +32,32 @@ Tra ngày 2026-11-29, cho thị trường Việt Nam. Dùng để chọn câu h�
   | mô hình nến | 8 | 3 |
   | sóng elliott | 3 | 0 |
   | smart money concept | 0 | 0 |
+
+- **Số lượt tìm mỗi tháng ở Việt Nam** (Semrush, tra 2026-11-29; "độ khó" 0–100 là độ khó lên trang 1 Google, càng thấp càng dễ):
+
+  | Cụm | Lượt tìm / tháng | Độ khó |
+  | --- | --- | --- |
+  | price action | 880 | 23 |
+  | price action là gì | 210 | 13 |
+  | phương pháp price action | 140 | 11 |
+  | price action trading | 140 | 22 |
+  | price action pdf | 30 | 16 |
+  | price action trading pdf | 30 | 15 |
+  | trading price action trends pdf (sách Brooks) | 30 | 19 |
+  | forex price action scalping pdf (sách Volman) | 30 | 18 |
+  | forex price action scalping by bob volman | 30 | 24 |
+  | tự học price action | 20 | 0 |
+  | hành động giá | 20 | — |
+  | hành động giá là gì | 20 | 0 |
+  | học price action | 10 | — |
+  | khóa học price action | 10 | 0 |
+  | bob volman forex price action scalping pdf | 10 | 0 |
+  | price action scalping | chưa đủ dữ liệu | — |
+
+  - Cả nhóm khoảng 1.500 lượt mỗi tháng. "price action" trên toàn cầu khoảng 16.700 lượt (Ấn Độ 3.600, Thái Lan 1.900, Mỹ 1.300).
+  - Google có tổng quan AI cho "price action", nên số người bấm vào trang kết quả sẽ ít hơn.
+  - Mười trang đầu cho "price action" ở Việt Nam: VCBS, DNSE, Studocu, priceaction.com, ba video YouTube, Zalopay, Academia.edu, Pinetree. Phần lớn có "điểm uy tín" thấp theo Semrush (7–49/100), độ khó thấp, nên một trang dẫn tài liệu gốc có cơ hội lên trang 1.
+  - Hai nguồn đo khác nhau: Trends xếp "price action pdf" cao nhất trong các cụm liên quan (5 năm), còn Semrush chỉ ước 30 lượt mỗi tháng (12 tháng gần nhất). Khi chọn bài, ưu tiên số của Semrush; Trends dùng để thấy cụm nào đang lên.
 
 ## 2. Cụm tìm kiếm liên quan nhiều nhất (Trends, 5 năm)
 
@@ -88,7 +116,7 @@ Gộp từ Trends và gợi ý tìm kiếm. Cột "Kho đã có" nói câu hỏi
 
 **Nên làm tiếp:**
 
-1. **Số lượt tìm mỗi tháng:** người dùng đăng nhập Bing Webmaster (Keyword Research) hoặc Google Keyword Planner, agent đọc số và ghi vào đây.
+1. **Số lượt tìm cho các cụm chưa tra** (price action forex, price action chứng khoán, price action swing, smc): tra tiếp bằng công cụ Semrush vào ngày khác (5 lượt mỗi ngày), hoặc người dùng đăng nhập Bing Webmaster / Google Keyword Planner để có số đầy đủ.
 2. **Nghiên cứu:** price action với cổ phiếu Việt Nam; Bob Volman; SMC / ICT (cân nhắc độ tin).
 3. **Bài SEO,** sau khi ghi chú gốc được duyệt: "Tự học price action theo lộ trình"; "Sách price action: tài liệu gốc nên đọc"; "Price action: swing hay scalping".
 

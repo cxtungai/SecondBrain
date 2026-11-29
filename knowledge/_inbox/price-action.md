@@ -121,6 +121,16 @@ sources:
     credibility: 5
     credibility_note: Tạp chí có bình duyệt, dữ liệu toàn bộ giao dịch của Sở giao dịch Đài Loan 1992–2006; đọc toàn văn.
     accessed: 2026-11-25
+  - title: "Trading Price Action Trading Ranges — Chapter 24: Scalping, Swinging, Trading, and Investing (phần xem trước)"
+    url: https://www.oreilly.com/library/view/trading-price-action/9781118172339/OEBPS/9781118172339_epub_c_24.htm
+    author: Al Brooks
+    publisher: Wiley (qua O'Reilly)
+    date: 2012
+    kind: book
+    credibility: 3
+    primary: true
+    credibility_note: Tài liệu gốc; chỉ đọc được đoạn mở đầu chương 24 (tr. 419) trong phần xem trước. Tác giả bán khoá học.
+    accessed: 2026-11-29
 created: 2026-11-25
 updated: 2026-11-29
 research:
@@ -230,8 +240,8 @@ Xu hướng và vùng đi ngang lồng vào nhau ở mọi khung (nguyên lý 3)
 | --- | --- |
 | **Scalping**: chốt lời nhỏ, thường trước nhịp điều chỉnh đầu tiên | Brooks tự scalp nhiều lệnh mỗi ngày (Nguồn [10]). Nhưng theo ông, lời của một lệnh scalp thường nhỏ hơn rủi ro, nên phải thắng ít nhất 70% số lệnh; ông cho đó là mục tiêu không thực tế với phần lớn người giao dịch (Nguồn [11]). |
 | **Giao dịch trong ngày** (day trading): đóng lệnh trong phiên | Các ví dụ của Brooks chủ yếu là biểu đồ 5 phút trong ngày (Nguồn [1][2]). Wyckoff năm 1910 tả người đọc băng giá "thuần tuý" là người không giữ cổ phiếu qua đêm (Nguồn [6], chương I). Tới năm 1922, ông lại thấy mua bán liên tục trong ngày chủ yếu làm lợi cho môi giới vì phí và thuế (Nguồn [7], tr. 120–121). |
-| **Swing**: giữ lệnh qua một hoặc vài nhịp điều chỉnh; ở khung lớn là vài giờ tới vài ngày | Brooks viết swing phải là nền tảng của mọi người giao dịch, và gọi lệnh swing là lệnh nhắm lời ít nhất gấp đôi rủi ro, dù là lệnh trong ngày (Nguồn [10][11]). Wyckoff có kết quả tốt nhất khi chờ điểm ngoặt quan trọng và giao dịch theo sóng 10–20 điểm (Nguồn [7], tr. 120–121). |
-| **Dài hạn**: theo xu hướng chính, nhiều tháng tới vài năm | Theo lý thuyết Dow, xu hướng chính kéo dài một tới ba năm, sóng thứ cấp từ vài ngày tới nhiều tuần, còn dao động hằng ngày là chuyển động "ít quan trọng nhất" (Nguồn [5], tr. 153, 172). Khi đầu tư, Wyckoff chọn cổ phiếu theo doanh nghiệp và dùng vị trí kỹ thuật để chọn lúc mua (xem chặng cuối). |
+| **Swing**: giữ lệnh qua một hoặc vài nhịp điều chỉnh; ở khung lớn là vài giờ tới vài ngày | Brooks viết swing phải là nền tảng của mọi người giao dịch, và gọi lệnh swing là lệnh nhắm lời ít nhất gấp đôi rủi ro, dù là lệnh trong ngày (Nguồn [10][11]). Người theo biểu đồ ngày, nhắm một nhịp nhanh kéo dài một tới vài ngày, thì theo ông chốt một phần ở lần giá chững lại đầu tiên rồi dời dừng lỗ về hoà vốn (Nguồn [13], tr. 419). Wyckoff có kết quả tốt nhất khi chờ điểm ngoặt quan trọng và giao dịch theo sóng 10–20 điểm (Nguồn [7], tr. 120–121). |
+| **Dài hạn**: theo xu hướng chính, nhiều tháng tới vài năm | Theo lý thuyết Dow, xu hướng chính kéo dài một tới ba năm, sóng thứ cấp từ vài ngày tới nhiều tuần, còn dao động hằng ngày là chuyển động "ít quan trọng nhất" (Nguồn [5], tr. 153, 172). Brooks gọi người giữ từ sáu tháng tới nhiều năm là nhà đầu tư: họ mua theo yếu tố cơ bản của doanh nghiệp (Nguồn [13], tr. 419). Khi đầu tư, Wyckoff cũng chọn cổ phiếu theo doanh nghiệp và dùng vị trí kỹ thuật để chọn lúc mua (xem chặng cuối). |
 
 **Vì sao lệnh càng ngắn càng khó.** Tài liệu gốc nêu ba lý do:
 
@@ -239,9 +249,13 @@ Xu hướng và vùng đi ngang lồng vào nhau ở mọi khung (nguyên lý 3)
 - **Chi phí.** Hamilton giải thích: người giao dịch ngay trên sàn không trả hoa hồng và thường giữ được phần chênh lệch giá mua – bán, nên ăn được những nhịp rất ngắn. Người ngoài làm vậy thì phí môi giới hai chiều đã ăn vào phần lời (Nguồn [5], tr. 76–77).
 - **Áp lực.** Brooks thấy giao dịch ít lệnh, theo swing thì đỡ căng thẳng hơn (Nguồn [10]).
 
+**Giữ đúng kiểu đã chọn.** Theo Brooks, một nguyên nhân thua lỗ hay gặp là lệnh giao dịch đang lỗ, không thoát ở mức dừng lỗ đã định, mà tự thuyết phục rằng cứ giữ như một khoản đầu tư. Lời khuyên của ông: vào lệnh để giao dịch thì thoát như một lệnh giao dịch và chịu lỗ; nếu không, lệnh sẽ bị giữ quá lâu và khoản lỗ thành lớn gấp nhiều lần mức lỗ tệ nhất đã tính lúc đầu (Nguồn [13], tr. 419).
+
 **Số liệu thực tế.** Ở Đài Loan (dữ liệu 1992–2006), chưa tới 1% người lướt sóng trong ngày thắng ổn định qua các năm (Nguồn [12]). Số liệu này đo người lướt sóng nói chung, không đo riêng người dùng price action; số liệu ở Brazil và châu Âu có ở [[ty-le-nha-giao-dich-ca-nhan-thua-lo]].
 
 **Tóm lại** (tổng hợp của kho): price action không gắn với một khung thời gian, nhưng cả Brooks lẫn Wyckoff đều nghiêng về những lệnh ăn trọn một nhịp giá rõ ràng hơn là lướt ăn ít.
+
+**Với cổ phiếu Việt Nam**, quy định thanh toán T+2 và việc chưa được bán khống khiến chưa thể scalp hay giao dịch trong ngày bằng cổ phiếu: [[price-action-co-phieu-viet-nam]].
 
 #### Bằng chứng và cách tự kiểm chứng
 
@@ -266,8 +280,8 @@ Bản đồ từng cuốn sách gốc đã đọc trọn: ý cốt lõi, quy t�
 
 ## Câu hỏi còn mở
 
-- **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học và bảng thuật ngữ trên trang của ông, chưa đối chiếu với phần sách viết riêng về hai kiểu này); nửa sau *Studies in Tape Reading* (1910) của Wyckoff và phần lớn các chương XI–XXII sách của Hamilton; sách gốc của Nison phần mô hình nến; sách của Schabacker (1932) và Edwards & Magee (1948) về mẫu hình cổ điển.
-- Chưa có tài liệu price action viết riêng cho cổ phiếu Việt Nam (biên độ trần/sàn, chu kỳ thanh toán), nên chưa biết các quy định này giới hạn việc lướt sóng trong ngày tới đâu.
+- **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*; phần còn lại của chương này và mục cùng tên trong sách năm 2009 chưa đọc được); nửa sau *Studies in Tape Reading* (1910) của Wyckoff và phần lớn các chương XI–XXII sách của Hamilton; sách gốc của Nison phần mô hình nến; sách của Schabacker (1932) và Edwards & Magee (1948) về mẫu hình cổ điển.
+- Chưa có tài liệu price action viết riêng cho cổ phiếu Việt Nam. Các quy định của HOSE và hệ quả của chúng (do kho suy ra) ở [[price-action-co-phieu-viet-nam]].
 - **Sách nhiều người Việt tìm mà kho chưa đọc:** Bob Volman (*Understanding Price Action*, *Forex Price Action Scalping*) và Lance Beggs. Cần đọc tài liệu gốc trước khi nói cách làm của họ.
 - **Phần ghép nhiều khung thời gian và phần kết hợp phương pháp còn mỏng:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (đọc nhiều khung thời gian), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
 
@@ -287,7 +301,7 @@ Chưa có bằng chứng chắc chắn: nghiên cứu về phân tích kỹ thu�
 
 ### Sách gốc về price action là những cuốn nào?
 
-Tài liệu gốc kho dùng gồm ba cuốn của Al Brooks (*Reading Price Charts Bar by Bar*, 2009; *Trading Price Action Trends*, 2011; *Trading Price Action Reversals*, 2012), hai cuốn của Richard Wyckoff (*Studies in Tape Reading*, 1910; *How I Trade and Invest in Stocks and Bonds*, 1922), sách của William Hamilton về lý thuyết Dow (*The Stock Market Barometer*, 1922) và sách nến Nhật của Steve Nison (*Japanese Candlestick Charting Techniques*). Sách của Wyckoff và Hamilton đã thuộc phạm vi công cộng, đọc miễn phí qua liên kết ở mục "Nguồn tham khảo".
+Tài liệu gốc kho dùng gồm bốn cuốn của Al Brooks (*Reading Price Charts Bar by Bar*, 2009; bộ ba *Trading Price Action Trends*, *Trading Ranges*, *Reversals*, 2011–2012), hai cuốn của Richard Wyckoff (*Studies in Tape Reading*, 1910; *How I Trade and Invest in Stocks and Bonds*, 1922), sách của William Hamilton về lý thuyết Dow (*The Stock Market Barometer*, 1922) và sách nến Nhật của Steve Nison (*Japanese Candlestick Charting Techniques*). Sách của Wyckoff và Hamilton đã thuộc phạm vi công cộng, đọc miễn phí qua liên kết ở mục "Nguồn tham khảo".
 
 ## Liên quan
 
@@ -302,3 +316,4 @@ Tài liệu gốc kho dùng gồm ba cuốn của Al Brooks (*Reading Price Char
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]
 - [[ty-le-nha-giao-dich-ca-nhan-thua-lo]]
 - [[kiem-chung-phuong-phap-giao-dich]]
+- [[price-action-co-phieu-viet-nam]]

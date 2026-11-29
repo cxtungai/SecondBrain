@@ -17,7 +17,7 @@ Mỗi lần tối ưu được điều gì mới thì thêm một mục ở **đ
 
 **Bài học:**
 
-- Công cụ miễn phí của Ahrefs bị chặn khi tra. Bing Keyword Research cần đăng nhập. Muốn có số lượt tìm thật thì phải nhờ người dùng đăng nhập.
+- Công cụ miễn phí của Ahrefs bị chặn khi tra; Bing Keyword Research cần đăng nhập. Công cụ miễn phí của Semrush cho số lượt tìm ở Việt Nam mà không cần tài khoản (5 lần mỗi ngày): "price action" 880/tháng, "price action là gì" 210. Công cụ của Traffic Think Tank không chọn được quốc gia.
 - Chạy script gợi ý xong mà mở Google Trends ngay thì bị lỗi 429 (hỏi quá nhiều). Chờ vài phút là mở lại được.
 - Ở Việt Nam, ba truy vấn đã thử không có hộp "Mọi người cũng hỏi". Cụm "Tìm kiếm liên quan" và tổng quan AI có ích hơn.
 

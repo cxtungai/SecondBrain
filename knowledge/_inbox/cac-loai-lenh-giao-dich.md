@@ -58,8 +58,18 @@ sources:
     primary: true
     credibility_note: Tài liệu gốc của tác giả price action hiện đại, đọc toàn văn chương 1; tác giả bán khoá học.
     accessed: 2026-11-25
+  - title: "Các quy định cần biết khi giao dịch chứng khoán tại Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh (bản tháng 2/2026)"
+    url: https://staticfile.hsx.vn/Uploads/UploadDocuments/2453338/HTGD_Quy%20dinh%20can%20biet%20khi%20GDCK%20tren%20HOSE_T2.2026.pdf
+    author: Sở Giao dịch Chứng khoán TP.HCM (HOSE)
+    publisher: HOSE
+    date: 2026-02
+    kind: official
+    credibility: 5
+    primary: true
+    credibility_note: Tài liệu hướng dẫn chính thức của Sở, dựa trên Quy chế niêm yết và giao dịch kèm Quyết định 22/QĐ-HĐTV (18/4/2025); đọc trọn 8 trang.
+    accessed: 2026-11-29
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-29
 research:
   keyword: Price action
   date: 2026-11-26
@@ -96,12 +106,12 @@ Sau bài này bạn sẽ:
 
 ### Loại lệnh trên sàn HOSE
 
-Theo bản tóm tắt quy định giao dịch HOSE và HNX của HSC (hệ thống KRX, từ 5/2025), các loại lệnh của Sở gồm (Nguồn [3]):
+Theo tài liệu chính thức của HOSE (tháng 2/2026), Sở nhận bốn loại lệnh: LO, ATO, ATC và MTL (Nguồn [7], tr. 5). Cách từng loại hoạt động, theo bản tóm tắt quy định giao dịch của HSC (hệ thống KRX, từ 5/2025) (Nguồn [3]):
 
 - **LO** (lệnh giới hạn): mua ở giá đặt hoặc thấp hơn, bán ở giá đặt hoặc cao hơn. Nhập được trong cả phiên khớp lệnh liên tục và định kỳ, có hiệu lực tới hết phiên đóng cửa hoặc tới khi huỷ.
-- **Lệnh thị trường**: chỉ nhập được trong phiên khớp lệnh liên tục; không có lệnh đối ứng thì bị huỷ ngay. Gồm **MTL** (phần chưa khớp chuyển thành lệnh LO ở giá khớp gần nhất cộng hoặc trừ một bước giá), **MOK** (không khớp hết ngay thì huỷ cả lệnh) và **MAK** (khớp được bao nhiêu thì khớp, phần còn lại huỷ).
+- **MTL** (lệnh thị trường): chỉ nhập được trong phiên khớp lệnh liên tục; không có lệnh đối ứng thì bị huỷ ngay; phần chưa khớp chuyển thành lệnh LO ở giá khớp gần nhất cộng hoặc trừ một bước giá.
 - **ATO / ATC**: lệnh tại phiên xác định giá mở cửa / đóng cửa; phần chưa khớp sau phiên tự huỷ.
-- **PLO**: lệnh sau giờ đóng cửa, khớp ở giá khớp cuối cùng của phiên liên tục.
+- Bản tóm tắt chung cho HOSE và HNX của HSC còn nêu lệnh **MOK**, **MAK** và **PLO**; tài liệu của HOSE không liệt kê ba lệnh này.
 - **Sửa, huỷ lệnh:** trong phiên mở cửa không được sửa, huỷ lệnh LO và ATO; trong phiên đóng cửa không được sửa, huỷ lệnh LO và ATC (Nguồn [3]).
 
 Danh sách lệnh của Sở **không có lệnh dừng**. Một số công ty chứng khoán có tính năng **lệnh điều kiện** hay "stop order" trên ứng dụng của họ, ví dụ TCBS (Nguồn [4]). Vì Sở không nhận lệnh dừng, lệnh điều kiện nằm ở hệ thống của công ty: khi điều kiện xảy ra, công ty mới gửi một lệnh thường lên Sở. Đây là suy ra từ danh sách lệnh của Sở; điều kiện kích hoạt, loại lệnh được gửi đi và việc lệnh có khớp không là do từng công ty quy định, cần đọc hướng dẫn của công ty mình dùng.
@@ -131,7 +141,7 @@ Bạn mua 1.000 cổ phiếu ở 30.000 đồng và muốn cắt lỗ nếu giá
 - Theo SEC, mỗi loại lệnh đổi một thứ lấy một thứ: lệnh thị trường chắc được khớp nhưng không chắc giá; lệnh giới hạn chắc giá nhưng chỉ khớp khi giá chạm mức đặt.
 - Giá dừng chỉ là điểm kích hoạt. Lệnh dừng thành lệnh thị trường nên giá khớp có thể lệch xa giá dừng; lệnh dừng giới hạn tránh được giá quá tệ nhưng có thể không khớp, đúng lúc cần thoát nhất.
 - Lệnh dừng mua đặt trên giá hiện tại, lệnh dừng bán đặt dưới. Brooks khuyên người mới vào lệnh bằng lệnh dừng, để lệnh chỉ khớp khi giá đã đi theo hướng mình dự định.
-- Danh sách lệnh của sàn HOSE (LO, MTL, MOK, MAK, ATO, ATC, PLO) không có lệnh dừng. Lệnh điều kiện là tính năng riêng trên hệ thống của từng công ty chứng khoán, cần đọc hướng dẫn của công ty mình dùng.
+- Danh sách lệnh của sàn HOSE (LO, ATO, ATC, MTL) không có lệnh dừng. Lệnh điều kiện là tính năng riêng trên hệ thống của từng công ty chứng khoán, cần đọc hướng dẫn của công ty mình dùng.
 
 ## Bài tập
 
@@ -157,7 +167,7 @@ Thanh tín hiệu tăng có đỉnh 50.300. Bạn muốn chỉ mua khi giá vư�
 
 ## Câu hỏi còn mở
 
-- Văn bản gốc quy định giao dịch của HOSE (bản PDF trên trang của Sở) chưa trích được chữ; phần HOSE ở trên theo bản tóm tắt của HSC. Biên độ giá, bước giá và lô giao dịch nằm trong bảng chưa đọc được.
+- Phần HOSE ở trên theo bản tóm tắt của HSC. Tài liệu chính thức của HOSE (tháng 2/2026) đã đọc được, gồm biên độ giá, bước giá, lô giao dịch và thời gian thanh toán: xem [[price-action-co-phieu-viet-nam]]. Tài liệu này liệt kê lệnh LO, ATO, ATC, MTL; chưa đối chiếu các lệnh MOK, MAK, PLO mà bản tóm tắt của HSC nêu.
 - Cách hoạt động cụ thể của lệnh điều kiện ở từng công ty chứng khoán Việt Nam.
 
 ## Câu hỏi thường gặp
@@ -172,7 +182,7 @@ Lệnh dừng là lệnh chờ giá chạm một mức định trước (giá d�
 
 ### Sàn HOSE có lệnh dừng không?
 
-Danh sách lệnh của Sở (LO, MTL, MOK, MAK, ATO, ATC, PLO) không có lệnh dừng (Nguồn [3]). Một số công ty chứng khoán có lệnh điều kiện riêng trên ứng dụng (Nguồn [4]).
+Danh sách lệnh của Sở (LO, ATO, ATC, MTL) không có lệnh dừng (Nguồn [7], tr. 5). Một số công ty chứng khoán có lệnh điều kiện riêng trên ứng dụng (Nguồn [4]).
 
 ## Liên quan
 
