@@ -4,6 +4,18 @@
 
 - Trả lời người dùng bằng tiếng Việt, ngắn gọn, bằng lời thường — người dùng **không rành kỹ thuật**. Đừng bắt họ gõ lệnh hay sửa YAML; bạn chạy `./sb …` thay họ. Khi cần họ đọc/duyệt: đưa link **Khu duyệt bài** trên web (https://cxtungai.github.io/SecondBrain/duyet/, cập nhật 2–3 phút sau khi bản nháp lên nhánh mặc định). Họ thường dùng web trên trình duyệt (cloud), không chạy chương trình trên máy; Bàn làm việc (bấm đúp `Mo-Second-Brain`) chỉ là lựa chọn phụ.
 - Skill của dự án nằm trong `.claude/skills/`: `/research <từ khoá>`, `/publish <file>`, `/connect`, `/seo-article <từ khoá>`, `/write-content <đề bài>`, `/quy-trinh-seo-geo [kiem-tra|trang-moi|ten-mien|do-luong]`. Người dùng thường nói bằng lời ("nghiên cứu Price action", "viết bài SEO về …", "đăng bài X") — hãy dùng skill tương ứng.
+- **Có cập nhật mới thì cập nhật workflow ngay, trong cùng lần làm** (người dùng dặn 2026-11-29, để không bị sót). Cập nhật mới là: quy tắc người dùng vừa dặn, cách làm mới vừa tìm ra, script mới, hướng nghiên cứu mới. Ghi vào đúng chỗ để phiên sau (trên máy, trên cloud, agent khác) cũng làm theo:
+
+  | Loại cập nhật | Ghi vào |
+  | --- | --- |
+  | Quy tắc viết bài, nguồn, cấu trúc ghi chú, hướng nghiên cứu | `AGENTS.md` (mục liên quan, và mục "Quy trình" nếu đổi các bước); `knowledge/_templates/` nếu đổi khung bài |
+  | Cách tìm, đọc, chấm nguồn; script đọc nguồn | `.claude/skills/research/` (`SKILL.md`, `references/`, `scripts/`) |
+  | SEO/GEO, từ khoá, câu hỏi người đọc | `.claude/skills/quy-trinh-seo-geo/` (`SKILL.md`, `NHAT-KY.md`, `trang-thai.md`, `tu-khoa/`) |
+  | Đăng bài, kết nối, viết bài SEO, viết content | skill `publish`, `connect`, `seo-article`, `write-content` |
+  | Lỗi đã gặp và cách tránh | `.harness/LESSONS.md` |
+  | Riêng cho Claude Code | file này (`CLAUDE.md`) |
+
+  Trước khi báo xong việc, tự hỏi: "điều mới lần này đã nằm trong workflow chưa?", rồi nói với người dùng đã ghi vào file nào. Bộ nhớ riêng của Claude trên máy không thay được workflow trong repo, vì phiên cloud và agent khác không đọc được.
 - Bản nháp nghiên cứu luôn vào `knowledge/_inbox/`; chỉ đăng khi người dùng nói đã duyệt, hoặc họ tự bấm Duyệt & đăng (trên web hay Bàn làm việc). Người dùng dán câu "Sửa bản nháp "…" (knowledge/_inbox/x.md): …" là họ bấm nút "Nhờ Claude sửa" ở Khu duyệt bài: sửa file đó, `./sb check`, rồi đẩy lên luôn (bản nháp không cần hỏi).
 - Bài viết SEO/GEO (`articles/`) chỉ dùng dữ kiện từ ghi chú tri thức; không sửa tri thức để hợp từ khoá.
 - "Đưa lên web" = commit & push lên nhánh mặc định (Bàn làm việc có nút làm việc này). Hỏi trước khi push nếu người dùng chưa nhờ.

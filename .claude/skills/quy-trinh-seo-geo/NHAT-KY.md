@@ -2,6 +2,23 @@
 
 Mỗi lần tối ưu được điều gì mới thì thêm một mục ở **đầu** danh sách: ngày, đổi gì, vì sao, bằng chứng. Quy trình (`SKILL.md`, `references/`) luôn là bản mới nhất; nhật ký cho biết vì sao nó thành ra như vậy.
 
+## 2026-11-29 — Bản 1.4: chỉ phân tích kỹ thuật, bỏ câu hỏi về thị trường và pháp lý
+
+**Người dùng dặn:** phân tích vàng, cổ phiếu hay crypto đều là đọc biểu đồ nến; không quan tâm đặc điểm từng thị trường (ngày nghỉ, giờ mở, đóng cửa); bỏ hẳn pháp lý Việt Nam; tập trung phân tích kỹ thuật và ưu tiên tài liệu quốc tế.
+
+- **Bỏ** hai bản nháp `price-action-thi-truong-vang`, `price-action-thi-truong-crypto`, kèm câu hỏi thường gặp "Sàn crypto nào được cấp phép ở Việt Nam?".
+- **Nhóm "Theo thị trường"** trong `tu-khoa/price-action.md`: các câu "price action xauusd / crypto / bitcoin" được trả lời bằng một đoạn trong ghi chú `price-action` (theo Volman, nguyên lý dùng chung cho mọi thị trường) và bằng ví dụ giá vàng, Bitcoin. Câu hỏi pháp lý ("sàn crypto được cấp phép", "có hợp pháp không") đánh dấu **không làm**.
+- **Quy tắc chung:** gợi ý tìm kiếm về pháp lý, giờ giao dịch, sàn của một thị trường không thành câu hỏi thường gặp hay việc cần nghiên cứu, dù nhiều người tìm.
+
+## 2026-11-29 — Bản 1.3: câu hỏi người đọc theo thị trường vàng và crypto
+
+**Người dùng nhờ:** áp dụng Price action cho vàng và crypto, không chọn cổ phiếu làm hướng nghiên cứu; đưa các bổ sung vào workflow của dự án.
+
+- **Tra gợi ý tìm kiếm theo thị trường** bằng `scripts/goi-y-tim-kiem.mjs` với các cụm "price action vàng / xauusd / gold", "price action crypto / bitcoin / coin / forex", "sàn crypto", "giao dịch crypto", "buy stop". Kết quả ghi ở `tu-khoa/price-action.md`, nhóm "Theo thị trường".
+- **Bằng chứng:** gợi ý cho vàng gần như chỉ có tiếng Anh ("price action xauusd", "price action gold trading pdf"); crypto có câu tiếng Việt ("price action trong crypto") và rất nhiều câu về sàn ở Việt Nam ("sàn crypto nào được cấp phép ở việt nam", "giao dịch crypto có hợp pháp không", "sàn crypto việt nam khi nào hoạt động"); lệnh: "buy stop khác gì buy limit".
+- **Dùng vào nội dung:** câu hỏi thường gặp của `price-action-thi-truong-crypto` ("Sàn crypto nào được cấp phép ở Việt Nam?") và `cac-loai-lenh-giao-dich` ("Buy Stop và Buy Limit khác nhau thế nào?") lấy từ các gợi ý này.
+- **Chưa làm:** số lượt tìm (Semrush) cho các cụm vàng, crypto; hạn 5 lượt mỗi ngày đã dùng hết trong ngày.
+
 ## 2026-11-29 — Bản 1.2: tra câu hỏi người đọc trước khi viết câu hỏi thường gặp
 
 **Người dùng nhờ:** tìm thống kê các câu hỏi, thắc mắc của người đọc về Price action để làm từ khoá SEO/GEO. Người dùng cũng thấy bài lặp ý ("là gì" ở đầu bài, giữa bài và trong câu hỏi thường gặp).

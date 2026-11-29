@@ -267,9 +267,19 @@ Quy tắc:
 
 **Quy trình SEO/GEO dùng lại được:** `.claude/skills/quy-trinh-seo-geo/` (skill `/quy-trinh-seo-geo`) gom mọi bước theo 8 giai đoạn: dựng trang mới, nền kỹ thuật, đăng ký Google/Bing/Brave, tự động, nội dung, uy tín bên ngoài, đo lường, đổi tên miền. `trang-thai.md` ghi trang này đã làm tới đâu. **Mỗi lần tối ưu SEO/GEO được điều gì mới** (sửa chương trình, thêm bước, bài học) thì cập nhật luôn `SKILL.md`, `references/` liên quan, `NHAT-KY.md` và `trang-thai.md`; kiến thức chung thì cập nhật cả các ghi chú tri thức SEO/GEO. Dựng trang tri thức khác thì chép thư mục skill này (hoặc cả repo) rồi chạy `/quy-trinh-seo-geo trang-moi`.
 
+## Hướng nghiên cứu: phân tích kỹ thuật
+
+Người dùng dặn (2026-11-29): trọng tâm của kho trading là **phân tích kỹ thuật**, tức đọc biểu đồ nến. Phân tích vàng, crypto hay cổ phiếu đều là đọc biểu đồ nến, nên cách đọc dùng chung cho mọi thị trường.
+
+- **Không nghiên cứu đặc điểm riêng của từng thị trường:** giờ mở, đóng cửa, ngày nghỉ, nơi giao dịch, cấu trúc sàn, phí, đòn bẩy. Không viết ghi chú riêng theo thị trường. Hai bản nháp về thị trường vàng, crypto và bản về cổ phiếu Việt Nam đã bỏ vì lý do này (còn trong lịch sử git).
+- **Không nghiên cứu, không viết về pháp lý** của việc giao dịch ở Việt Nam: nghị định, giấy phép sàn, hợp pháp hay không. Câu hỏi pháp lý của người đọc không đưa vào "Câu hỏi thường gặp", "Câu hỏi còn mở" hay danh sách việc cần nghiên cứu.
+- **Ưu tiên tài liệu quốc tế:** tài liệu gốc của tác giả phương pháp, sách chuyên môn, nghiên cứu có bình duyệt, tổ chức quốc tế; tìm bằng tiếng Anh trước. Nguồn tiếng Việt chỉ dùng khi không có nguồn quốc tế tương đương. Việc tra câu hỏi người đọc Việt Nam (gợi ý tìm kiếm, Google Trends) để làm SEO vẫn giữ.
+- **Ví dụ giả định và bài tập** dùng giá vàng (USD/ounce, XAU/USD) hoặc Bitcoin (USD), không dùng giá cổ phiếu. Đây chỉ là con số cho ví dụ, không kéo theo việc nghiên cứu thị trường đó.
+- Tài liệu gốc viết cho cổ phiếu (Dow, Wyckoff, Hamilton) vẫn trích đúng như tác giả viết, kể cả ví dụ của họ.
+
 ## Quy trình
 
-1. **Nghiên cứu** (`/research <từ khoá>`): agent lập kế hoạch câu hỏi theo nhiều góc nhìn, tìm và đọc nguồn gốc, chấm điểm uy tín, kiểm chứng từng khẳng định, viết bài tổng hợp tiếng Việt có liên kết, lưu vào `knowledge/_inbox/<slug>.md` với `status: draft`, rồi báo cáo cho người dùng (gồm cả những gì chưa đọc được).
+1. **Nghiên cứu** (`/research <từ khoá>`): agent lập kế hoạch câu hỏi theo nhiều góc nhìn, tra câu hỏi người đọc thật sự tìm (gợi ý tìm kiếm Google, Google Trends, Semrush miễn phí; skill `quy-trinh-seo-geo`, Giai đoạn 4), tìm và đọc nguồn gốc (PDF khó đọc: `.claude/skills/research/scripts/doc-pdf.mjs`), chấm điểm uy tín, kiểm chứng từng khẳng định, viết bài tổng hợp tiếng Việt có liên kết, lưu vào `knowledge/_inbox/<slug>.md` với `status: draft`, rồi báo cáo cho người dùng (gồm cả những gì chưa đọc được).
 2. **Duyệt** (người dùng): ở Khu duyệt bài trên web (`/duyet/`) hoặc Bàn làm việc — đọc bản nháp, nhờ bạn sửa bằng lời (nút "Nhờ Claude sửa" chép sẵn câu nhờ có tên file), hoặc tự sửa.
 3. **Đăng**: người dùng bấm **Duyệt & đăng** (hoặc bảo bạn `/publish <file>` → `./sb publish <file>`): chuyển vào thư mục đúng loại, `status: verified`, điền `reviewed`. Sau đó **kết nối**: thêm liên kết hai chiều với ghi chú liên quan và chủ đề trụ cột (`/connect`).
 4. **Đưa lên web**: bấm duyệt ở Khu duyệt bài thì GitHub tự đăng và đưa lên. Trên Bàn làm việc thì bấm nút **Đưa lên web** (git add/commit/push), hoặc bạn commit & push khi người dùng nhờ. Sau khi bài được duyệt trên web, người dùng có thể nhờ bạn "kết nối các bài vừa đăng" (`git pull` trước, rồi `/connect`).
