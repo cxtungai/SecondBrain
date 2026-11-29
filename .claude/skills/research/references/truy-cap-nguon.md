@@ -15,6 +15,7 @@ Rút từ đợt nghiên cứu Price action (2026-11-25): phiên cloud chỉ đ�
    - Trang HTML: `navigate` rồi `get_page_text`.
    - PDF: trình xem PDF không cho lấy chữ. Mở một trang **cùng tên miền** với file PDF, rồi dùng `javascript_tool` để `fetch` file PDF trong trang, giải nén các luồng `FlateDecode` bằng `DecompressionStream`, và lấy chữ từ các lệnh `Tj`/`TJ`. Chỉ đưa ra **đoạn cần thiết** (tìm theo từ khoá), không đưa cả file.
    - File tải xuống (`Content-Disposition: attachment`) sẽ bật hộp lưu file trên máy người dùng: **đừng mở lại**, báo người dùng bấm Huỷ.
+   - **PDF mà agent web-fetch đã lưu xuống máy** (nó báo đường dẫn trong `tool-results/` khi gặp PDF nén): `node .claude/skills/research/scripts/doc-pdf.mjs <file.pdf> > <nháp>/ra.txt`. Script đọc được cả phông tiếng Việt (ToUnicode), object stream và Form XObject; đã dùng cho văn bản của HOSE và bản đọc thử sách Volman (2026-11-29). PDF bản quét chỉ có ảnh thì không đọc được.
 4. **Không đọc được:** dùng phần tóm tắt, ghi "chỉ đọc tóm tắt" trong `credibility_note` và đưa vào "Câu hỏi còn mở". Không trích chi tiết không có trong tóm tắt.
 
 ## Không được làm

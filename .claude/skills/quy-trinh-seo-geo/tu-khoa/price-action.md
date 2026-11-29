@@ -84,9 +84,9 @@ Gộp từ Trends và gợi ý tìm kiếm. Cột "Kho đã có" nói câu hỏi
 | Nhóm | Cụm tiêu biểu | Mức | Kho đã có | Việc nên làm |
 | --- | --- | --- | --- | --- |
 | **Định nghĩa** | price action là gì; hành động giá là gì; price action trading là gì; price action trong chứng khoán / forex là gì; price action gồm những gì | 39 (+69 bản tiếng Anh) | Câu đầu và phần Tổng quan của ghi chú `price-action` | Giữ câu đầu trả lời thẳng. Không thêm câu hỏi thường gặp "là gì" vì câu đầu bài đã trả lời (người dùng dặn không lặp ý) |
-| **Sách, tài liệu, PDF** | price action pdf; sách price action tiếng việt pdf; sách price action của al brooks (tiếng việt); phương pháp price action tinh gọn pdf; bob volman; lance beggs; how to trade price action manual pdf | 100 (pdf), 18 (book), 17 (Volman), 11 | Câu hỏi thường gặp "Sách gốc về price action là những cuốn nào?" và mục Nguồn tham khảo. Sách của Wyckoff, Hamilton đọc miễn phí hợp pháp | **Không** dẫn link sách lậu. Bài SEO được: "Sách price action: tài liệu gốc nào, đọc ở đâu". Nghiên cứu Bob Volman, Lance Beggs từ sách gốc |
+| **Sách, tài liệu, PDF** | price action pdf; sách price action tiếng việt pdf; sách price action của al brooks (tiếng việt); phương pháp price action tinh gọn pdf; bob volman; lance beggs; how to trade price action manual pdf | 100 (pdf), 18 (book), 17 (Volman), 11 | Câu hỏi thường gặp "Sách gốc về price action là những cuốn nào?" và mục Nguồn tham khảo. Sách của Wyckoff, Hamilton đọc miễn phí hợp pháp; bản nháp `sach-bob-volman` (bản đọc thử chính thức) | **Không** dẫn link sách lậu. Bài SEO được: "Sách price action: tài liệu gốc nào, đọc ở đâu". Còn thiếu Lance Beggs |
 | **Học, khoá học** | học price action; tự học price action; price action cho người mới bắt đầu; từ cơ bản đến nâng cao; chuyên sâu; nâng cao; khoá học price action (kèm tên người bán khoá học) | 13 (course), 9 (chuyên sâu) | Lộ trình học, mục tiêu và bài tập ở từng bài | Bài SEO "Tự học price action theo lộ trình" dựa trên lộ trình. Không quảng cáo khoá học |
-| **Theo thị trường** | price action forex; price action trong chứng khoán; crypto; vàng | 27 (forex) | Chưa có phần riêng. Bài các loại lệnh có lệnh trên HOSE | Nghiên cứu: price action với cổ phiếu Việt Nam (chu kỳ thanh toán, biên độ trần/sàn), đang ở "Câu hỏi còn mở" |
+| **Theo thị trường** | price action forex; price action trong chứng khoán; crypto; vàng | 27 (forex) | Bản nháp `price-action-co-phieu-viet-nam` (2026-11-29); bài các loại lệnh có lệnh trên HOSE | Chưa có phần riêng cho forex, crypto, vàng |
 | **Kiểu giao dịch, khung thời gian** | price action scalping; swing trade price action; price action swing trading; day trading with price action | 8 (scalping) | Mục "Hợp với kiểu giao dịch nào" (thêm 2026-11-29) và câu hỏi thường gặp | Xong cho ghi chú. Khi ghi chú được duyệt có thể viết bài so sánh |
 | **So sánh trường phái** | price action và smc; price action vs smc vs ict; price action vs indicators; hành động giá và khối lượng; supply and demand | nhiều biến thể trong gợi ý; Trends: wyckoff | `so-sanh-cac-truong-phai-price-action` (Dow, Wyckoff, nến Nhật, Brooks); mục "Vì sao bỏ chỉ báo" | Thiếu SMC / ICT. Chỉ nghiên cứu nếu có tài liệu gốc đáng tin (chủ yếu từ người bán khoá học) |
 | **Mô hình, công cụ** | price action mô hình nến; mô hình price action; patterns; pin bar; engulfing; inside bar; market structure; BOS, CHoCH; double top; head and shoulders | 7 (patterns) | `mau-hinh-nen`, `ho-tro-va-khang-cu`, `xu-huong-gia` | Thiếu mô hình giá cổ điển (hai đỉnh, vai–đầu–vai): cần sách Schabacker, Edwards & Magee |
@@ -117,7 +117,11 @@ Gộp từ Trends và gợi ý tìm kiếm. Cột "Kho đã có" nói câu hỏi
 **Nên làm tiếp:**
 
 1. **Số lượt tìm cho các cụm chưa tra** (price action forex, price action chứng khoán, price action swing, smc): tra tiếp bằng công cụ Semrush vào ngày khác (5 lượt mỗi ngày), hoặc người dùng đăng nhập Bing Webmaster / Google Keyword Planner để có số đầy đủ.
-2. **Nghiên cứu:** price action với cổ phiếu Việt Nam; Bob Volman; SMC / ICT (cân nhắc độ tin).
+2. **Nghiên cứu** (làm ngày 2026-11-29):
+   - price action với cổ phiếu Việt Nam: bản nháp `price-action-co-phieu-viet-nam` (theo tài liệu HOSE 2/2026);
+   - Bob Volman: bản nháp `sach-bob-volman` (bản đọc thử chính thức của hai cuốn);
+   - SMC / ICT: **chưa viết**. Người đặt ra ICT dạy qua video, không có định nghĩa dạng văn bản; kiểm chứng chỉ có backtest của blog và bên bán phần mềm. Ghi ở "Câu hỏi còn mở" của `price-action`.
+   - Còn lại: sách của Lance Beggs.
 3. **Bài SEO,** sau khi ghi chú gốc được duyệt: "Tự học price action theo lộ trình"; "Sách price action: tài liệu gốc nên đọc"; "Price action: swing hay scalping".
 
 ## Cách tra lại (cho chủ đề khác)
