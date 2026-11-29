@@ -195,5 +195,3 @@ Buy Limit đặt dưới giá hiện tại, mua khi giá xuống tới mức đ�
 - [[price-action]] — chủ đề trụ cột
 - [[quy-trinh-giao-dich-price-action]]
 - [[quan-ly-rui-ro-giao-dich]]
-- [[price-action-thi-truong-vang]]
-- [[price-action-thi-truong-crypto]]

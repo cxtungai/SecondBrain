@@ -149,7 +149,6 @@ SEC cho rằng lướt sóng là việc nghiêm túc, phức tạp và có tính
 ### Giới hạn
 
 - Các số liệu này **không đo riêng** người dùng [[price-action]]. Chúng đo người giao dịch cá nhân ngắn hạn nói chung, trên các sản phẩm cụ thể: hợp đồng tương lai (Brazil), cổ phiếu (Đài Loan), CFD (EU), forex có đòn bẩy (Ba Lan).
-- Chưa có số liệu tương tự cho thị trường Việt Nam.
 
 ## Cách dùng trong content
 

@@ -265,7 +265,7 @@ Xu hướng và vùng đi ngang lồng vào nhau ở mọi khung (nguyên lý 3)
 
 **Tóm lại** (tổng hợp của kho): price action không gắn với một khung thời gian, nhưng cả Brooks lẫn Wyckoff đều nghiêng về những lệnh ăn trọn một nhịp giá rõ ràng hơn là lướt ăn ít.
 
-**Với vàng và crypto** (tổng hợp của kho): cả hai không vướng giờ phiên như cổ phiếu, nên kiểu nào cũng làm được về kỹ thuật. Điều cần tính thêm là khối lượng hiển thị có phải khối lượng thật không, cây nến ngày cắt theo giờ nào, và với crypto là đòn bẩy, funding: [[price-action-thi-truong-vang]], [[price-action-thi-truong-crypto]].
+**Vàng, crypto hay cổ phiếu:** cách đọc biểu đồ là một. Theo Volman, nguyên lý price action dùng được cho hợp đồng tương lai, chỉ số, cổ phiếu, hàng hoá, trái phiếu như với forex; đổi thị trường hay khung thời gian thì có thể cần chỉnh nhỏ theo biên độ dao động trung bình (xem [[sach-bob-volman]]).
 
 #### Bằng chứng và cách tự kiểm chứng
 
@@ -292,7 +292,6 @@ Bản đồ từng cuốn sách gốc: ý cốt lõi, quy tắc giữ đúng tê
 ## Câu hỏi còn mở
 
 - **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*; phần còn lại của chương này và mục cùng tên trong sách năm 2009 chưa đọc được); nửa sau *Studies in Tape Reading* (1910) của Wyckoff và phần lớn các chương XI–XXII sách của Hamilton; sách gốc của Nison phần mô hình nến; sách của Schabacker (1932) và Edwards & Magee (1948) về mẫu hình cổ điển.
-- Chưa tìm thấy tài liệu gốc về price action viết riêng cho vàng hay crypto. Đặc điểm của hai thị trường và hệ quả khi đọc biểu đồ (do kho suy ra) ở [[price-action-thi-truong-vang]] và [[price-action-thi-truong-crypto]].
 - **Sách nhiều người Việt tìm mà kho mới đọc một phần hoặc chưa đọc:** hai cuốn của Bob Volman mới đọc bản đọc thử ([[sach-bob-volman]]); sách của Lance Beggs chưa đọc.
 - **SMC / ICT** (nhiều người tìm "price action và smc"): chưa viết. Người đặt ra các khái niệm ICT (Michael J. Huddleston) dạy qua video, trang của ông không có định nghĩa dạng văn bản. Các bài kiểm chứng order block, fair value gap tìm được (11/2026) đều là backtest của blog hoặc bên bán phần mềm, chưa có nghiên cứu bình duyệt.
 - **Phần ghép nhiều khung thời gian và phần kết hợp phương pháp còn mỏng:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (đọc nhiều khung thời gian), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
@@ -328,5 +327,3 @@ Tài liệu gốc kho dùng gồm bốn cuốn của Al Brooks (*Reading Price C
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]
 - [[ty-le-nha-giao-dich-ca-nhan-thua-lo]]
 - [[kiem-chung-phuong-phap-giao-dich]]
-- [[price-action-thi-truong-vang]]
-- [[price-action-thi-truong-crypto]]

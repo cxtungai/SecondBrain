@@ -98,7 +98,7 @@ Cách "giữ lại" (hold-out) là để riêng một phần dữ liệu, không
 
 ### Bước 5 — Tính chi phí và điều kiện thực tế
 
-Phí giao dịch và việc có bán khống được hay không có thể làm một quy tắc "thắng trên giấy" thành không có lãi. Sullivan và cộng sự kiểm thêm trên hợp đồng tương lai chỉ số S&P 500, nơi chi phí dễ kiểm soát và bán khống không bị hạn chế (Nguồn [2]). Với cổ phiếu Việt Nam, cần tính cả phí, thuế, biên độ giá và lệnh có khớp được hay không (xem [[cac-loai-lenh-giao-dich]]).
+Phí giao dịch và việc có bán khống được hay không có thể làm một quy tắc "thắng trên giấy" thành không có lãi. Sullivan và cộng sự kiểm thêm trên hợp đồng tương lai chỉ số S&P 500, nơi chi phí dễ kiểm soát và bán khống không bị hạn chế (Nguồn [2]). Khi tự kiểm, tính cả phí và việc lệnh có khớp đúng mức đặt hay không (xem [[cac-loai-lenh-giao-dich]]).
 
 ### Bước 6 — Giao dịch thử và ghi nhật ký trước khi dùng tiền thật
 

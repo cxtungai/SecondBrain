@@ -192,7 +192,6 @@ Bạn vừa thua ba lệnh liên tiếp, mỗi lệnh khoảng 2% tài khoản, 
 ## Câu hỏi còn mở
 
 - Cách tính chi tiết của quy tắc 6% (tính trong khoảng thời gian nào, gồm những khoản lỗ nào) nằm trong phần sách của Elder chưa đọc được.
-- Chưa có nguồn chính thức của Việt Nam về quản lý rủi ro cho nhà đầu tư cá nhân (ví dụ tài liệu giáo dục của Ủy ban Chứng khoán Nhà nước).
 
 ## Câu hỏi thường gặp
 

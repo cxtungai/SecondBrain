@@ -158,7 +158,7 @@ Ví dụ giả định: vàng (XAU/USD) đang tăng (đỉnh sau vượt đỉnh
 5. **Mục tiêu:** theo Brooks ít nhất gấp đôi rủi ro, khoảng 4.220 USD; theo Wyckoff ít nhất gấp ba, khoảng 4.270 USD. Nếu mục tiêu hợp lý (vd. đỉnh cũ 4.200 USD) không đạt tỷ lệ này thì bỏ qua lệnh.
 6. **Quản lý:** giá lên 4.170 USD thì dời dừng lỗ lên dưới đáy thanh vào lệnh; chốt một nửa quanh 4.200 USD.
 
-Ví dụ chỉ để minh hoạ cách đặt các mức, **không phải khuyến nghị**. Với vàng, giờ cắt nến ngày tuỳ từng phần mềm, nên các mức trên biểu đồ của bạn có thể lệch vài đô la so với nơi khác: xem [[price-action-thi-truong-vang]]. Với crypto, xem [[price-action-thi-truong-crypto]].
+Ví dụ chỉ để minh hoạ cách đặt các mức, **không phải khuyến nghị**.
 
 ## Lưu ý & giới hạn
 

@@ -115,7 +115,7 @@ Lo, Mamaysky và Wang cho rằng rào cản lớn nhất khi kiểm tra phân t�
 
 - **Nên viết:** "Kết quả nghiên cứu trái chiều. Một tổng quan 95 nghiên cứu thấy đa số có kết quả tích cực, nhưng phần lớn mắc lỗi phương pháp, và lợi nhuận giảm dần từ đầu thập niên 1990."
 - **Không viết:** "Khoa học đã chứng minh phân tích kỹ thuật (hay price action) hiệu quả". Cũng không viết điều ngược lại, "đã chứng minh là vô dụng".
-- Luôn ghi rõ **thị trường và giai đoạn** của từng nghiên cứu. Kết quả trên ngoại hối hay cổ phiếu Mỹ những năm 1990 không tự động đúng với thị trường Việt Nam bây giờ.
+- Luôn ghi rõ **thị trường và giai đoạn** của từng nghiên cứu. Kết quả trên ngoại hối hay cổ phiếu Mỹ những năm 1990 không tự động đúng với thị trường khác, như vàng hay crypto, ở giai đoạn bây giờ.
 - Phân biệt **"có thông tin dự báo"** với **"có lãi sau chi phí"**. Hai điều này khác nhau (Nguồn [3][4]).
 - Với mô hình nến, các nghiên cứu cho kết quả **trái ngược nhau** (Nguồn [5][6][7]); không trích riêng nghiên cứu có kết quả tích cực.
 
