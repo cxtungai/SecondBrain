@@ -75,7 +75,7 @@ sources:
     credibility_note: Tài liệu gốc, đọc toàn văn chương 1; tác giả bán khoá học.
     accessed: 2026-11-25
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-30
 research:
   keyword: Price action
   date: 2026-11-26
@@ -84,7 +84,7 @@ research:
 
 ## Mục đích
 
-**Quản lý rủi ro** trong giao dịch là quyết định trước mỗi lệnh được phép mất bao nhiêu tiền, rồi tính khối lượng lệnh từ con số đó, để không một lệnh hay một chuỗi lệnh xấu nào làm hỏng tài khoản. Alexander Elder gọi quy tắc 2% và quy tắc 6% là "hai trụ cột" của quản lý vốn: quy tắc 2% chống một khoản lỗ thảm hoạ (ông ví là "cá mập cắn"), quy tắc 6% chống một chuỗi lệnh xấu (ông ví là "cá piranha cắn"). Ông ví quản lý rủi ro như dây an toàn của người đi trên dây: nó cứu mạng bạn khi trượt chân (Nguồn [1]).
+**Quản lý rủi ro** trong giao dịch là quyết định trước mỗi lệnh được phép mất bao nhiêu tiền, rồi tính khối lượng lệnh từ con số đó, để không một lệnh hay một chuỗi lệnh xấu nào làm hỏng tài khoản. Hai trụ cột của quản lý vốn là quy tắc 2% và quy tắc 6%, do Alexander Elder đặt ra: quy tắc 2% chống một khoản lỗ thảm hoạ (như "cá mập cắn"), quy tắc 6% chống một chuỗi lệnh xấu (như "cá piranha cắn"). Quản lý rủi ro giống dây an toàn của người đi trên dây: nó cứu mạng bạn khi trượt chân (Nguồn [1]).
 
 ## Mục tiêu bài học
 
@@ -92,35 +92,35 @@ Sau bài này bạn sẽ:
 
 - tính được số tiền tối đa được mất cho một lệnh, và khối lượng lệnh tương ứng;
 - giải thích được vì sao một khoản lỗ lớn rất khó gỡ lại;
-- nêu được cách giới hạn một chuỗi lệnh xấu, và phần vốn Wyckoff dành cho giao dịch.
+- nêu được cách giới hạn một chuỗi lệnh xấu, và nên dành bao nhiêu vốn cho giao dịch.
 
 ## Các bước / thành phần
 
 ### Bước 1 — Tách phần vốn dành cho giao dịch
 
-Wyckoff chỉ dùng 5–10% vốn nhàn rỗi để giao dịch; phần lớn vốn để ở chỗ an toàn, có thu nhập (Nguồn [3], tr. 42, 146–147). Ông cho rằng 85–90% thất bại là do giao dịch quá sức hoặc thiếu vốn, và hai thứ đó thực chất là một (Nguồn [3], tr. 137, 163). Theo ông, ai không thắng được với vốn nhỏ thì chắc chắn sẽ mất nhiều hơn khi dùng vốn lớn (Nguồn [3], tr. 147).
+Chỉ nên dùng 5–10% vốn nhàn rỗi để giao dịch; phần lớn vốn để ở chỗ an toàn, có thu nhập (Nguồn [3], tr. 42, 146–147). Theo một ước tính từ kinh nghiệm, 85–90% thất bại là do giao dịch quá sức hoặc thiếu vốn, và hai thứ đó thực chất là một (Nguồn [3], tr. 137, 163). Ai không thắng được với vốn nhỏ thì sẽ mất nhiều hơn khi dùng vốn lớn (Nguồn [3], tr. 147).
 
 ### Bước 2 — Giới hạn rủi ro mỗi lệnh: quy tắc 2%
 
-Quy tắc 2% của Elder: **không mạo hiểm quá 2% vốn trong tài khoản cho bất kỳ lệnh nào**. Tài khoản 100.000 USD thì mỗi lệnh được mất tối đa 2.000 USD (Nguồn [1]). "Mạo hiểm" ở đây là số tiền mất nếu giá chạm mức dừng lỗ: khoảng cách từ giá vào tới giá dừng lỗ nhân với khối lượng.
+Quy tắc 2%: **không mạo hiểm quá 2% vốn trong tài khoản cho bất kỳ lệnh nào**. Tài khoản 100.000 USD thì mỗi lệnh được mất tối đa 2.000 USD (Nguồn [1]). "Mạo hiểm" ở đây là số tiền mất nếu giá chạm mức dừng lỗ: khoảng cách từ giá vào tới giá dừng lỗ nhân với khối lượng.
 
-Elder giải thích vì sao: **giao dịch quá sức** là đặt lệnh có khối lượng quá lớn so với tài khoản. Khi tiền cược quá lớn, người giao dịch căng cứng, mất sự linh hoạt và làm kém đi (Nguồn [1]). Brooks cũng khuyên dùng khối lượng nhỏ để không bị nỗi lo thua lỗ chi phối (Nguồn [4]).
+Vì sao: **giao dịch quá sức** là đặt lệnh có khối lượng quá lớn so với tài khoản. Khi tiền cược quá lớn, người giao dịch căng cứng, mất sự linh hoạt và làm kém đi (Nguồn [1]). Dùng khối lượng nhỏ thì nỗi lo thua lỗ không chi phối được quyết định (Nguồn [4]).
 
 ### Bước 3 — Tính khối lượng lệnh
 
-Theo thứ tự trong ví dụ của Elder: **chọn mức dừng lỗ trước, rồi mới tính khối lượng** (Nguồn [1]).
+Thứ tự đúng: **chọn mức dừng lỗ trước, rồi mới tính khối lượng** (Nguồn [1]).
 
 > Khối lượng tối đa = Rủi ro tối đa cho lệnh ÷ Rủi ro mỗi cổ phiếu (giá vào − giá dừng lỗ)
 
-Ví dụ của Elder: tài khoản 100.000 USD, mua cổ phiếu giá 40 USD, dừng lỗ 38 USD, tức rủi ro 2 USD mỗi cổ phiếu. Lấy 2.000 chia cho 2 (Nguồn [1]) thì được tối đa 1.000 cổ phiếu. Mức dừng lỗ đặt ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai (xem [[quy-trinh-giao-dich-price-action]]), không phải ở chỗ để mua được nhiều hơn (tổng hợp của kho).
+Ví dụ: tài khoản 100.000 USD, mua cổ phiếu giá 40 USD, dừng lỗ 38 USD, tức rủi ro 2 USD mỗi cổ phiếu. Lấy 2.000 chia cho 2 (Nguồn [1]) thì được tối đa 1.000 cổ phiếu. Mức dừng lỗ đặt ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai (xem [[quy-trinh-giao-dich-price-action]]), không phải ở chỗ để mua được nhiều hơn (tổng hợp của kho).
 
 ### Bước 4 — Giới hạn một chuỗi lệnh xấu: quy tắc 6%
 
-Quy tắc 2% chỉ giới hạn từng lệnh. Theo Elder, quy tắc 6% bảo vệ tài khoản khỏi thiệt hại của **một chuỗi lệnh xấu**: nó buộc bạn lùi lại khi thua lỗ bắt đầu dồn lên, ngược với điều phần lớn người giao dịch làm là giao dịch cuống cuồng hơn để gỡ. Ông dặn áp dụng quy tắc này **trước khi** vào lệnh, để biết mình còn chịu thêm rủi ro của một lệnh mới hay không (Nguồn [2]). Theo tên quy tắc, mức giới hạn là 6% tài khoản; cách tính cụ thể nằm ở phần sách chưa đọc được (xem "Câu hỏi còn mở").
+Quy tắc 2% chỉ giới hạn từng lệnh. Quy tắc 6% bảo vệ tài khoản khỏi thiệt hại của **một chuỗi lệnh xấu**: nó buộc bạn lùi lại khi thua lỗ bắt đầu dồn lên, ngược với điều phần lớn người giao dịch làm là giao dịch cuống cuồng hơn để gỡ. Áp dụng quy tắc này **trước khi** vào lệnh, để biết mình còn chịu thêm rủi ro của một lệnh mới hay không (Nguồn [2]). Như tên gọi, mức giới hạn là 6% tài khoản.
 
 ### Bước 5 — Hiểu toán học của thua lỗ
 
-Elder nêu ví dụ: người mới mất một phần ba vốn thì phải lãi 50% trên phần còn lại mới hoà vốn. Người bị một cú lỗ lớn không chỉ mất tiền mà còn mất tự tin, trở nên sợ hãi và không dám vào lệnh (Nguồn [1]). Phép tính chung: lỗ x% thì cần lãi x ÷ (100 − x) để hoà vốn.
+Ví dụ: người mới mất một phần ba vốn thì phải lãi 50% trên phần còn lại mới hoà vốn. Người bị một cú lỗ lớn không chỉ mất tiền mà còn mất tự tin, trở nên sợ hãi và không dám vào lệnh (Nguồn [1]). Phép tính chung: lỗ x% thì cần lãi x ÷ (100 − x) để hoà vốn.
 
 | Lỗ | Cần lãi để hoà vốn |
 | --- | --- |
@@ -131,7 +131,7 @@ Elder nêu ví dụ: người mới mất một phần ba vốn thì phải lãi
 
 ### Bước 6 — Ghép với tỷ lệ lời/lỗ của từng lệnh
 
-Quản lý rủi ro đi cùng việc chọn lệnh có lợi nhuận dự kiến đủ lớn so với rủi ro: Wyckoff đòi ít nhất gấp ba, bốn lần (Nguồn [3], tr. 49); Brooks nhắm ít nhất gấp đôi với lệnh theo sóng, và cho rằng phần lớn lệnh chỉ có xác suất thắng khoảng 40–60% (Nguồn [4]). Nếu lời bằng lỗ thì phải thắng trên 60% số lệnh mới đáng giao dịch (Nguồn [5]). Chi tiết ở [[quy-trinh-giao-dich-price-action]].
+Quản lý rủi ro đi cùng việc chọn lệnh có lợi nhuận dự kiến đủ lớn so với rủi ro: trường phái Wyckoff đòi ít nhất gấp ba, bốn lần (Nguồn [3], tr. 49), Brooks nhắm ít nhất gấp đôi với lệnh theo sóng; phần lớn lệnh chỉ có xác suất thắng khoảng 40–60%, theo ước tính kinh nghiệm (Nguồn [4]). Nếu lời bằng lỗ thì phải thắng trên 60% số lệnh mới đáng giao dịch (Nguồn [5]). Chi tiết ở [[quy-trinh-giao-dich-price-action]].
 
 ## Ví dụ áp dụng
 
@@ -147,17 +147,17 @@ Ví dụ chỉ minh hoạ cách tính, **không phải khuyến nghị**.
 ## Lưu ý & giới hạn
 
 - **Dừng lỗ không đảm bảo giá.** Lệnh dừng thành lệnh thị trường khi được kích hoạt, và giá khớp có thể lệch xa giá dừng (Nguồn [6]). Giá mở cửa nhảy qua mức dừng lỗ thì thua lỗ thật có thể lớn hơn 2%. Xem [[cac-loai-lenh-giao-dich]].
-- **Đừng kéo dừng lỗ sát lại vì sợ.** Brooks kể ví dụ người giao dịch hoảng, kéo dừng lỗ sát lại và bị quét ra ngay trước khi giá chạy đúng hướng (Nguồn [7]).
+- **Đừng kéo dừng lỗ sát lại vì sợ.** Hoảng lên rồi kéo dừng lỗ sát lại thường bị quét ra ngay trước khi giá chạy đúng hướng (Nguồn [7]).
 - Quy tắc 2% và 6% là **kinh nghiệm của Elder**, không phải kết quả nghiên cứu. Các con số của Wyckoff (5–10% vốn, dừng lỗ 2–3 điểm) là bối cảnh cổ phiếu Mỹ những năm 1920.
 - Quản lý rủi ro chỉ giới hạn thiệt hại của từng lệnh và chuỗi lệnh. Một phương pháp có hiệu quả hay không phải kiểm chứng riêng: xem [[kiem-chung-phuong-phap-giao-dich]] và [[ty-le-nha-giao-dich-ca-nhan-thua-lo]].
 
 ## Ý chính cần nhớ
 
-- Quản lý rủi ro là quyết định trước mỗi lệnh được phép mất bao nhiêu tiền, rồi tính khối lượng lệnh từ con số đó. Elder gọi quy tắc 2% và quy tắc 6% là hai trụ cột của quản lý vốn.
-- Quy tắc 2% của Elder: không mạo hiểm quá 2% vốn cho một lệnh. Chọn mức dừng lỗ trước, rồi khối lượng tối đa = rủi ro tối đa ÷ (giá vào − giá dừng lỗ).
-- Quy tắc 6% của Elder giới hạn một chuỗi lệnh xấu: nó buộc người giao dịch lùi lại khi thua lỗ dồn lên, và phải xét trước khi vào lệnh mới.
+- Quản lý rủi ro là quyết định trước mỗi lệnh được phép mất bao nhiêu tiền, rồi tính khối lượng lệnh từ con số đó. Quy tắc 2% và quy tắc 6% là hai trụ cột của quản lý vốn.
+- Quy tắc 2%: không mạo hiểm quá 2% vốn cho một lệnh. Chọn mức dừng lỗ trước, rồi khối lượng tối đa = rủi ro tối đa ÷ (giá vào − giá dừng lỗ).
+- Quy tắc 6% giới hạn một chuỗi lệnh xấu: nó buộc người giao dịch lùi lại khi thua lỗ dồn lên, và phải xét trước khi vào lệnh mới.
 - Lỗ càng lớn càng khó gỡ: lỗ x% thì cần lãi x ÷ (100 − x) để hoà vốn; mất một phần ba vốn thì phải lãi 50%.
-- Wyckoff chỉ dùng 5–10% vốn nhàn rỗi để giao dịch. Các con số trong bài là kinh nghiệm của các tác giả, không phải kết quả nghiên cứu; và vì lệnh dừng không đảm bảo giá khớp, thua lỗ thật có thể lớn hơn 2%.
+- Chỉ nên dùng 5–10% vốn nhàn rỗi để giao dịch. Các con số trong bài là kinh nghiệm của người thực hành, không phải kết quả nghiên cứu; và vì lệnh dừng không đảm bảo giá khớp, thua lỗ thật có thể lớn hơn 2%.
 
 ## Bài tập
 
@@ -173,21 +173,21 @@ Tài khoản giao dịch 150 triệu đồng, bạn theo quy tắc 2%. Bạn đ�
 
 ### Câu 2: Gỡ lại một khoản lỗ
 
-Tài khoản mất 25%. Phải lãi bao nhiêu phần trăm trên phần còn lại mới hoà vốn? Theo Elder, mất một phần ba vốn thì sao?
+Tài khoản mất 25%. Phải lãi bao nhiêu phần trăm trên phần còn lại mới hoà vốn? Mất một phần ba vốn thì sao?
 
-**Đáp án:** Mất 25% thì cần lãi 25 ÷ 75 ≈ **33,3%**. Mất một phần ba thì cần lãi **50%** trên phần còn lại, đúng ví dụ của Elder. Lỗ càng lớn, mức lãi cần để gỡ càng tăng nhanh.
+**Đáp án:** Mất 25% thì cần lãi 25 ÷ 75 ≈ **33,3%**. Mất một phần ba thì cần lãi **50%** trên phần còn lại. Lỗ càng lớn, mức lãi cần để gỡ càng tăng nhanh.
 
 ### Câu 3: Sau một chuỗi lệnh thua
 
-Bạn vừa thua ba lệnh liên tiếp, mỗi lệnh khoảng 2% tài khoản, và đang muốn vào ngay lệnh thứ tư để gỡ. Theo quy tắc 6% của Elder, nên làm gì? Vì sao?
+Bạn vừa thua ba lệnh liên tiếp, mỗi lệnh khoảng 2% tài khoản, và đang muốn vào ngay lệnh thứ tư để gỡ. Theo quy tắc 6%, nên làm gì? Vì sao?
 
-**Đáp án:** **Lùi lại, không vào thêm lệnh.** Quy tắc 6% được đặt ra để chặn thiệt hại của một chuỗi lệnh xấu, buộc người giao dịch lùi lại khi thua lỗ dồn lên. Elder chỉ ra rằng phần lớn người giao dịch làm ngược lại: giao dịch cuống cuồng và tự đào hố sâu hơn.
+**Đáp án:** **Lùi lại, không vào thêm lệnh.** Quy tắc 6% được đặt ra để chặn thiệt hại của một chuỗi lệnh xấu, buộc người giao dịch lùi lại khi thua lỗ dồn lên. Phần lớn người giao dịch làm ngược lại: giao dịch cuống cuồng và tự đào hố sâu hơn.
 
 ### Câu 4: Kéo dừng lỗ để mua được nhiều hơn
 
 Ở câu 1, bạn muốn mua 6.000 cổ phiếu nên dời dừng lỗ từ 38.500 lên 39.500 (rủi ro chỉ còn 500 đồng mỗi cổ phiếu). Cách làm này có ổn không?
 
-**Đáp án:** **Không.** Mức dừng lỗ phải đặt ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai, rồi mới tính khối lượng từ đó; ví dụ của Elder cũng chọn mức dừng lỗ trước rồi mới chia ra khối lượng. Dời dừng lỗ sát lại chỉ để mua nhiều hơn dễ bị quét ra trước khi giá chạy đúng hướng, như ví dụ Brooks kể.
+**Đáp án:** **Không.** Mức dừng lỗ phải đặt ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai, rồi mới tính khối lượng từ đó. Dời dừng lỗ sát lại chỉ để mua nhiều hơn dễ bị quét ra trước khi giá chạy đúng hướng.
 
 ## Câu hỏi còn mở
 
@@ -197,15 +197,15 @@ Bạn vừa thua ba lệnh liên tiếp, mỗi lệnh khoảng 2% tài khoản, 
 
 ### Quy tắc 2% là gì?
 
-Quy tắc 2% của Alexander Elder: không mạo hiểm quá 2% vốn trong tài khoản cho bất kỳ lệnh nào. Tài khoản 100.000 USD thì mỗi lệnh được mất tối đa 2.000 USD nếu giá chạm dừng lỗ (Nguồn [1]).
+Quy tắc 2% (do Alexander Elder đặt ra): không mạo hiểm quá 2% vốn trong tài khoản cho bất kỳ lệnh nào. Tài khoản 100.000 USD thì mỗi lệnh được mất tối đa 2.000 USD nếu giá chạm dừng lỗ (Nguồn [1]).
 
 ### Tính khối lượng lệnh thế nào?
 
-Chọn mức dừng lỗ trước. Lấy số tiền tối đa được mất cho lệnh chia cho khoảng cách từ giá vào tới giá dừng lỗ. Ví dụ của Elder: 2.000 USD chia cho rủi ro 2 USD mỗi cổ phiếu (Nguồn [1]).
+Chọn mức dừng lỗ trước. Lấy số tiền tối đa được mất cho lệnh chia cho khoảng cách từ giá vào tới giá dừng lỗ. Ví dụ: 2.000 USD chia cho rủi ro 2 USD mỗi cổ phiếu (Nguồn [1]).
 
 ### Nên dùng bao nhiêu vốn để giao dịch?
 
-Wyckoff chỉ dùng 5–10% vốn nhàn rỗi để giao dịch, phần còn lại để ở chỗ an toàn có thu nhập (Nguồn [3], tr. 42, 146–147). Đây là kinh nghiệm của ông, không phải quy định.
+Chỉ nên dùng 5–10% vốn nhàn rỗi để giao dịch, phần còn lại để ở chỗ an toàn có thu nhập (Nguồn [3], tr. 42, 146–147). Đây là kinh nghiệm của Wyckoff, không phải quy định.
 
 ## Liên quan
 

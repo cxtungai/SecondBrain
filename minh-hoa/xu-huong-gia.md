@@ -17,7 +17,7 @@ ten: Giá đi ngang trong biên độ hẹp rồi vượt lên trên "đường"
 vung 98.5 102 Đường đi ngang @1-6
 ```
 
-## Thuật ngữ của Brooks
+## Thuật ngữ hay gặp khi đọc xu hướng
 
 ```nen
 ten: High 1 và High 2 trong một nhịp điều chỉnh của xu hướng tăng
@@ -36,15 +36,15 @@ ten: High 1 và High 2 trong một nhịp điều chỉnh của xu hướng tăn
 ## Ví dụ
 
 ```nen
-ten: Đáy 100 → đỉnh 110 → điều chỉnh về 106 (lấy lại 4/10) → vượt lên 115
-101 103 100 102.5
-102.5 105.5 102 105
-105 108 104.5 107.5
-107.5 110 107 108.2
-108.2 108.5 106.5 107
-107 107.5 106 106.8 | Đáy điều chỉnh
-106.8 109.5 106.5 109.2
-109.2 112.5 109 112
-112 115 111.5 114.5 | Đỉnh mới
-ngang 110 Đỉnh trước
+ten: Đáy 3.800 → đỉnh 3.900 → điều chỉnh về 3.860 (lấy lại 40/100) → vượt lên 3.950
+3810 3830 3800 3825
+3825 3855 3820 3850
+3850 3880 3845 3875
+3875 3900 3870 3882
+3882 3885 3865 3870
+3870 3875 3860 3868 | Đáy điều chỉnh
+3868 3895 3865 3892
+3892 3925 3890 3920
+3920 3950 3915 3945 | Đỉnh mới
+ngang 3900 Đỉnh trước
 ```

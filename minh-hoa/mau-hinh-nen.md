@@ -120,7 +120,7 @@ ten: Doji bia mộ
 100 108 100 100
 ```
 
-## Cách Al Brooks đánh giá một thanh tín hiệu
+## Đánh giá một thanh tín hiệu mạnh hay yếu
 
 ```nen
 ten: Thanh đảo chiều tăng tốt — thân tăng rõ, đóng cửa gần đỉnh

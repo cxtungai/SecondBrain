@@ -17,7 +17,7 @@ sources:
     credibility_note: Tài liệu gốc, đọc trọn 14 chương (tr. 15–189) trên bản quét của thư viện Cornell — bản in lần thứ 5 (1925), không còn hạn chế bản quyền ở Mỹ. Chỉ là kinh nghiệm cá nhân, không có số liệu kiểm chứng; tác giả quảng bá tạp chí của mình và có cổ phần ở vài mã nêu trong sách.
     accessed: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-30
 research:
   keyword: Wyckoff
   date: 2026-11-26
@@ -30,7 +30,7 @@ research:
 
 - **Tác giả:** biên tập viên của tạp chí *The Magazine of Wall Street*, từng điều hành một công ty môi giới thành viên Sở Giao dịch New York (Nguồn [1], tr. 33–35).
 - **Bản đã đọc:** bản quét của thư viện Đại học Cornell trên archive.org, là **bản in lần thứ 5** (trang tên sách ghi năm 1925). Số trang trong ghi chú này theo bản đó. Nội dung viết khoảng 1919–1920: tác giả nhắc "tháng 12/1919" và nói mình 46 tuổi (Nguồn [1], tr. 55–57).
-- **Phạm vi đã đọc:** trọn 14 chương, tr. 15–189. Chữ trong bản quét được nhận dạng tự động nên có lỗi chính tả nhỏ; các câu trích bên dưới đã được đối chiếu từng chữ.
+- **Phạm vi đã đọc:** trọn 14 chương, tr. 15–189. Chữ trong bản quét được nhận dạng tự động nên có lỗi chính tả nhỏ; tên các quy tắc giữ nguyên văn đã được đối chiếu từng chữ.
 - **Loại sách:** nửa hồi ký, nửa cẩm nang.
   - Khoảng một nửa nói về **giao dịch**: chương I, II, VI, VIII, X, XI, XII, XIV.
   - Nửa còn lại nói về **đầu tư**: trái phiếu, cổ phiếu ngân hàng, mỏ, dầu (chương III, IV, V, VII, IX, XIII).
@@ -141,17 +141,13 @@ Lý do ông đặt xu hướng lên đầu: thị trường phản ánh trước
 - **Scale orders:** lệnh rải theo nhiều bậc giá. Bên lớn dùng nó để mua khi giá giảm và bán khi giá hồi (tr. 100).
 - **Averaging down:** bình quân giá xuống (tr. 133).
 
-## Trích dẫn đáng chú ý
+## Ý đáng chú ý
 
-> "the most important factor was the trend of the market" (Nguồn [1], tr. 19)
-
-> "a study of the minds of men" (Nguồn [1], tr. 92)
-
-> "well bought is half sold" — câu ngạn ngữ ông dẫn (Nguồn [1], tr. 102)
-
-> "when insiders sell it is time for outsiders to sell" (Nguồn [1], tr. 112)
-
-> "Whenever I find myself hoping that a trade will come out all right, I get out of it." — Livermore, theo Wyckoff (Nguồn [1], tr. 119)
+- Trong các điều kiện kỹ thuật, yếu tố quan trọng nhất là xu hướng của thị trường (Nguồn [1], tr. 19).
+- Nghiên cứu giá là nghiên cứu tâm trí con người (Nguồn [1], tr. 92).
+- Mua đúng giá là đã bán được một nửa: câu ngạn ngữ sách dẫn (Nguồn [1], tr. 102).
+- Khi người trong cuộc bán là lúc người ngoài nên bán (Nguồn [1], tr. 112).
+- Hễ thấy mình đang hy vọng lệnh sẽ ổn thì thoát ra: quy tắc của Livermore (Nguồn [1], tr. 119).
 
 ## Bối cảnh và giới hạn
 
@@ -159,7 +155,7 @@ Lý do ông đặt xu hướng lên đầu: thị trường phản ánh trước
 - **Đơn vị khác.** "2–3 điểm" hay "10–20 điểm" là đô la trên giá cổ phiếu Mỹ thời đó, không phải phần trăm.
 - **Không có thống kê** về tỷ lệ thắng. Mọi ví dụ đều là trường hợp tác giả chọn kể.
 - **Số liệu đầu tư đã cũ:** trái phiếu đường sắt năm 1919, dầu mỏ, cổ phiếu ngân hàng.
-- **Chưa phải toàn bộ phương pháp Wyckoff.** Sách chỉ mô tả ba giai đoạn gom – đẩy – xả bằng lời. Các sơ đồ tích luỹ/phân phối nhiều pha thường thấy ngày nay không có trong cuốn này, và kho chưa đọc nguồn gốc của các sơ đồ đó.
+- **Chưa phải toàn bộ phương pháp Wyckoff.** Sách chỉ mô tả ba giai đoạn gom – đẩy – xả bằng lời. Các sơ đồ tích luỹ, phân phối nhiều pha thường thấy ngày nay không có trong cuốn này; đó là cách hệ thống hoá về sau ([[ket-hop-price-action-voi-phuong-phap-khac#Đọc giai đoạn bằng khối lượng|các pha A–E]]).
 
 ## Ghi chú dùng nguồn này
 

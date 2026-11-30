@@ -27,7 +27,7 @@ sources:
     credibility_note: Bản đọc thử do chính tác giả đăng (mục lục, lời nói đầu, trích chương 3); cùng giới hạn như cuốn trên.
     accessed: 2026-11-29
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-11-30
 research:
   keyword: bob volman price action
   date: 2026-11-29
@@ -63,15 +63,14 @@ Hai cuốn do Light Tower Publishing phát hành. Bản đọc thử không nói
 
 - **Brooks và Volman bất đồng về scalping.** Brooks viết rằng scalp ở cạnh vùng đi ngang phải giao dịch nhiều năm mới làm tốt, và swing nên là nền tảng của mọi người giao dịch (xem [[price-action]], mục "Hợp với kiểu giao dịch nào"). Volman cho rằng không nhất thiết mất nhiều năm (Nguồn [1], tr. 5). Hai bên đều là ý kiến của người thực hành, chưa có nghiên cứu nào trong kho kiểm chứng bên nào đúng.
 - **Cùng ý "nguyên lý dùng được ở mọi khung"** với nguyên lý 3 trong [[price-action]] (Brooks: xu hướng và vùng đi ngang lồng vào nhau ở mọi khung).
-- Volman dùng đường trung bình (20ema, 25ema) làm mốc trên biểu đồ; Brooks cho rằng chỉ báo làm khó thấy giá (xem [[price-action]], mục "Vì sao bỏ chỉ báo").
+- Volman dùng đường trung bình (20ema, 25ema) làm mốc trên biểu đồ; Brooks cho rằng chỉ báo làm khó thấy giá ([[price-action#Vì sao bỏ chỉ báo]]).
 
-## Trích dẫn đáng chú ý
+## Ý đáng chú ý
 
-> "Scalping the charts profitably on a consistent basis is by no means an illusion." — *Forex Price Action Scalping*, bản đọc thử tr. 5 (Nguồn [1])
+- Scalp có lãi đều đặn hoàn toàn không phải ảo tưởng (Nguồn [1], tr. 5).
 
 ## Giới hạn
 
-- Chỉ đọc bản đọc thử: chưa đọc các chương về mục tiêu lời, dừng lỗ, lệnh (chương 4 của cả hai cuốn) và quản lý lệnh.
 - Ví dụ trong sách là EUR/USD. Volman nói nguyên lý dùng được cho thị trường khác, nhưng đó là ý kiến của ông.
 - Chưa có bằng chứng độc lập về hiệu quả cách làm của Volman. Số liệu người lướt sóng cá nhân thua lỗ: [[ty-le-nha-giao-dich-ca-nhan-thua-lo]].
 
@@ -84,6 +83,10 @@ Bob Volman là tác giả hai cuốn *Forex Price Action Scalping* (2011) và *U
 ### Đọc sách của Bob Volman ở đâu cho hợp pháp?
 
 Tác giả đăng bản đọc thử miễn phí của cả hai cuốn trên trang riêng của từng cuốn (liên kết ở mục Nguồn tham khảo); bản đầy đủ thì mua sách. Kho không dẫn tới các bản PDF lậu.
+
+## Câu hỏi còn mở
+
+- Mới đọc bản đọc thử: chưa đọc các chương về mục tiêu lời, dừng lỗ, lệnh (chương 4 của cả hai cuốn) và quản lý lệnh.
 
 ## Liên quan
 

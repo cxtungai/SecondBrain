@@ -95,7 +95,7 @@ sources:
     credibility_note: Tài liệu gốc; chỉ đọc được phần mở đầu và 3 nguyên tắc đầu trong 78 nguyên tắc.
     accessed: 2026-11-25
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-30
 research:
   keyword: Price action
   date: 2026-11-26
@@ -124,7 +124,7 @@ Sau bài này bạn sẽ:
 | **Thành lệnh thế nào** | Hamilton viết lý thuyết Dow không phải hệ thống để thắng nhà cái (Nguồn [4]) | Sáu nguyên tắc: thuận xu hướng, luôn dừng lỗ 2–3 điểm, lời dự kiến gấp 3–4 lần rủi ro (Nguồn [6], tr. 48–50) | Phần đã đọc không có quy tắc vào lệnh | Thanh tín hiệu và setup (đếm H1, H2…); ví dụ vào lệnh một bước giá bên kia thanh tín hiệu (Nguồn [1][8]) |
 | **Thái độ với chỉ báo** | Hamilton không cần ghép thêm chỉ số khác, vì giá đã phản ánh chúng (Nguồn [4]) | Kết hợp với yếu tố nền tảng của doanh nghiệp (Nguồn [6], tr. 90–92) | Kết hợp với công cụ phương Tây (Nguồn [7]) | Bỏ chỉ báo: chỉ báo làm khó thấy giá hơn (Nguồn [3]) |
 
-Bảng ghép từ tài liệu gốc của từng trường phái; ô "không phải trọng tâm trong phần đã đọc" nghĩa là kho chưa đọc được đoạn nào nói về điều đó, không có nghĩa là tác giả bỏ qua nó.
+Bảng ghép từ tài liệu gốc của từng trường phái; ô "không phải trọng tâm trong phần đã đọc" chỉ nói về phần tài liệu gốc được dẫn ở đây, không có nghĩa là tác giả bỏ qua điều đó.
 
 ## Một hiện tượng, bốn cách gọi
 

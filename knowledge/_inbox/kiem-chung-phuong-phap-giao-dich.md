@@ -56,7 +56,7 @@ sources:
     credibility_note: Tài liệu gốc của Wyckoff, đọc trọn 14 chương (bản in lần thứ 5, 1925).
     accessed: 2026-11-25
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-11-30
 research:
   keyword: Price action
   date: 2026-11-26
@@ -102,8 +102,8 @@ Phí giao dịch và việc có bán khống được hay không có thể làm 
 
 ### Bước 6 — Giao dịch thử và ghi nhật ký trước khi dùng tiền thật
 
-- Wyckoff khuyên tập giao dịch trên giấy hai, ba năm. Bản thân ông học 8 năm mới bắt đầu đầu tư, rồi 6 năm sau nữa mới giao dịch (Nguồn [5], tr. 17–18, 159).
-- Elder: ghi chép tốt biến trải nghiệm thoáng qua thành bài học có thể xem lại. Một lệnh hay vài lệnh thắng không làm bạn thành người thắng; cần một chuỗi lệnh có kết quả tốt trong thời gian dài (Nguồn [4]).
+- Tập giao dịch trên giấy hai, ba năm trước khi dùng tiền thật. Wyckoff, người đặt ra phương pháp mang tên ông, học 8 năm mới bắt đầu đầu tư, rồi 6 năm sau nữa mới giao dịch (Nguồn [5], tr. 17–18, 159).
+- Ghi chép tốt biến trải nghiệm thoáng qua thành bài học có thể xem lại. Một lệnh hay vài lệnh thắng không làm bạn thành người thắng; cần một chuỗi lệnh có kết quả tốt trong thời gian dài (Nguồn [4]).
 - Kết quả giao dịch thử và nhật ký lệnh thật cũng là dữ liệu: đếm số lệnh, tỷ lệ thắng, lời và lỗ trung bình, rồi so với phương trình lời/lỗ ở [[quy-trinh-giao-dich-price-action]].
 
 ## Ví dụ áp dụng
@@ -136,7 +136,7 @@ Bạn thử 200 bộ tham số khác nhau cho một cách giao dịch trên 3 n�
 
 Bạn vừa thắng 5 lệnh liên tiếp với một cách giao dịch mới. Đã đủ để kết luận cách này có hiệu quả chưa?
 
-**Đáp án:** **Chưa.** Theo Elder, một lệnh hay vài lệnh thắng không làm bạn thành người thắng; cần một chuỗi lệnh có kết quả tốt trong thời gian dài, và chỉ ghi chép đầy đủ mới cho thấy điều đó. Wyckoff thì khuyên tập trên giấy hai, ba năm trước khi giao dịch thật.
+**Đáp án:** **Chưa.** Một lệnh hay vài lệnh thắng không làm bạn thành người thắng; cần một chuỗi lệnh có kết quả tốt trong thời gian dài, và chỉ ghi chép đầy đủ mới cho thấy điều đó. Nên tập trên giấy hai, ba năm trước khi giao dịch thật.
 
 ## Câu hỏi còn mở
 

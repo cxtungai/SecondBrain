@@ -88,7 +88,7 @@ sources:
     credibility_note: Tài liệu gốc của Wyckoff, đọc trọn 14 chương trên bản quét thư viện Cornell (bản in lần thứ 5, 1925; không còn hạn chế bản quyền).
     accessed: 2026-11-26
 created: 2026-11-25
-updated: 2026-11-26
+updated: 2026-11-30
 research:
   keyword: Price action
   date: 2026-11-25
@@ -97,7 +97,7 @@ research:
 
 ## Định nghĩa
 
-**Hỗ trợ** (support) và **kháng cự** (resistance) là những mức hoặc vùng giá nơi đà giảm, đà tăng thường dừng lại. Trong tài liệu gốc, Wyckoff (1910) gọi "điểm kháng cự" là mức giá mà thị trường quay đầu sau một nhịp hồi (Nguồn [6]); lý thuyết Dow coi cạnh trên và cạnh dưới của một vùng đi ngang hẹp là ranh giới của giai đoạn tích luỹ hoặc phân phối (Nguồn [7]). Cách nói phổ biến hiện nay: **hỗ trợ** là vùng giá mà lực mua thường đủ mạnh để chặn đà giảm, ít nhất là tạm thời; **kháng cự** là vùng giá nơi lực bán thường đủ mạnh để chặn đà tăng (Nguồn [1][3]).
+**Hỗ trợ** (support) và **kháng cự** (resistance) là những mức hoặc vùng giá nơi đà giảm, đà tăng thường dừng lại. Ở dạng gốc, "điểm kháng cự" là mức giá mà thị trường quay đầu sau một nhịp hồi (Nguồn [6]); cạnh trên và cạnh dưới của một vùng đi ngang hẹp là ranh giới của giai đoạn tích luỹ hoặc phân phối (Nguồn [7]). Nói theo tâm lý người mua bán: **hỗ trợ** là vùng giá mà lực mua thường đủ mạnh để chặn đà giảm, ít nhất là tạm thời; **kháng cự** là vùng giá nơi lực bán thường đủ mạnh để chặn đà tăng (Nguồn [1][3]).
 
 Britannica gọi chúng là "sàn và trần có điều kiện", vì sớm muộn giá cũng xuyên qua khi hoàn cảnh thay đổi (Nguồn [4]).
 
@@ -105,7 +105,7 @@ Britannica gọi chúng là "sàn và trần có điều kiện", vì sớm mu�
 
 Sau bài này bạn sẽ:
 
-- nêu được hỗ trợ và kháng cự là gì, theo tài liệu gốc (Wyckoff, lý thuyết Dow) và theo cách nói phổ biến hiện nay;
+- nêu được hỗ trợ và kháng cự là gì, và các phương pháp gốc (Wyckoff, lý thuyết Dow) nhìn chúng ra sao;
 - giải thích được vì sao các vùng giá này hình thành;
 - phân biệt được phá vỡ thật, phá vỡ giả và phá vỡ thất bại, và biết dùng bộ lọc xác nhận;
 - đọc đúng bằng chứng: giá hay dừng ở một mức không có nghĩa là giao dịch theo mức đó sẽ có lãi.
@@ -136,7 +136,7 @@ Sau bài này bạn sẽ:
 
 ### Đổi vai khi bị phá
 
-Khi giá phá qua, **kháng cự cũ thường trở thành hỗ trợ mới, và hỗ trợ cũ thành kháng cự**. Một lần phá vỡ nghĩa là tương quan cung – cầu đã thay đổi (Nguồn [3]). Quy tắc này lấy từ nguồn thứ cấp; tài liệu gốc về nó (Schabacker 1932, Edwards & Magee 1948) chưa đọc được, và nghiên cứu đã đọc chưa kiểm chứng riêng.
+Khi giá phá qua, **kháng cự cũ thường trở thành hỗ trợ mới, và hỗ trợ cũ thành kháng cự**. Một lần phá vỡ nghĩa là tương quan cung – cầu đã thay đổi (Nguồn [3]). Quy tắc này chưa được nghiên cứu kiểm chứng riêng.
 
 ### Cách dùng trong giao dịch price action
 
@@ -168,21 +168,21 @@ Ví dụ giả định: cổ phiếu dao động giữa 40.000 và 46.000 đồn
 
 ## Ý chính cần nhớ
 
-- Hỗ trợ là vùng giá nơi đà giảm thường dừng lại, kháng cự là vùng giá nơi đà tăng thường dừng lại. Trong tài liệu gốc, Wyckoff gọi điểm kháng cự là mức giá thị trường quay đầu sau một nhịp hồi; lý thuyết Dow coi hai cạnh của vùng đi ngang hẹp là ranh giới của giai đoạn tích luỹ hoặc phân phối.
+- Hỗ trợ là vùng giá nơi đà giảm thường dừng lại, kháng cự là vùng giá nơi đà tăng thường dừng lại. Ở dạng gốc, điểm kháng cự là mức giá thị trường quay đầu sau một nhịp hồi, còn hai cạnh của vùng đi ngang hẹp là ranh giới của giai đoạn tích luỹ hoặc phân phối.
 - Các cách giải thích vì sao chúng hình thành: cung và cầu gặp nhau, người kẹt hàng muốn bán hoà vốn, kỳ vọng chung tự ứng nghiệm, và lệnh dồn quanh số tròn trên thị trường ngoại hối.
-- Nên coi hỗ trợ, kháng cự là một vùng hơn là một đường chính xác. Khi bị phá, kháng cự cũ thường thành hỗ trợ mới; quy tắc này lấy từ nguồn thứ cấp, chưa đối chiếu tài liệu gốc.
+- Nên coi hỗ trợ, kháng cự là một vùng hơn là một đường chính xác. Khi bị phá, kháng cự cũ thường thành hỗ trợ mới.
 - Phá vỡ cần bộ lọc xác nhận. Giá phá ra rồi quay lại ngay là phá vỡ giả; sau đó giá phá theo hướng ngược lại là phá vỡ thất bại, một cái bẫy với người vào theo phá vỡ ban đầu.
 - Nghiên cứu của Osler trên ba tỷ giá (1996–1998): xu hướng trong ngày dừng tại các mức được công bố thường xuyên hơn tại mức ngẫu nhiên, nhưng nghiên cứu không kiểm tra giao dịch theo các mức đó có lãi hay không.
 
 ## Bài tập
 
-Tự làm trước, rồi mới mở đáp án. Trừ câu 1 (ví dụ của chính Wyckoff), mọi con số giá là **giả định** để luyện tập.
+Tự làm trước, rồi mới mở đáp án. Trừ câu 1 (ví dụ kinh điển trong sách của Wyckoff), mọi con số giá là **giả định** để luyện tập.
 
-### Câu 1: Điểm kháng cự theo Wyckoff
+### Câu 1: Tìm điểm kháng cự
 
-Bạn bán khống một cổ phiếu ở 130. Giá giảm về 128, hồi lên 129, rồi quay xuống lại. Theo Wyckoff (1910), đâu là điểm kháng cự, và ông dùng điểm đó để làm gì?
+Bạn bán khống một cổ phiếu ở 130. Giá giảm về 128, hồi lên 129, rồi quay xuống lại. Đâu là điểm kháng cự, và dùng điểm đó để làm gì?
 
-**Đáp án:** Điểm kháng cự là **129**, mức giá mà thị trường quay đầu sau nhịp hồi. Wyckoff dùng các điểm này để **đặt dừng lỗ sát hơn**.
+**Đáp án:** Điểm kháng cự là **129**, mức giá mà thị trường quay đầu sau nhịp hồi. Điểm này dùng để **đặt dừng lỗ sát hơn**: ngay trên 129.
 
 ### Câu 2: Vì sao đỉnh cũ thành kháng cự?
 
@@ -229,6 +229,10 @@ Dùng bộ lọc xác nhận: giá vượt hẳn trong phiên, nhiều phiên đ
 ### Hỗ trợ và kháng cự có thật sự hiệu quả không?
 
 Với tỷ giá trong ngày, nghiên cứu của Fed New York cho thấy các mức do 6 công ty công bố báo trước điểm dừng của xu hướng tốt hơn mức ngẫu nhiên (Nguồn [1]). Nghiên cứu không chứng minh rằng giao dịch theo các mức này sẽ có lãi.
+
+## Câu hỏi còn mở
+
+- Quy tắc "kháng cự cũ thành hỗ trợ mới" lấy qua nguồn thứ cấp; tài liệu gốc về nó (Schabacker 1932, Edwards & Magee 1948) chưa đọc được.
 
 ## Liên quan
 

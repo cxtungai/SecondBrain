@@ -62,7 +62,7 @@ sources:
     credibility_note: Trang hướng dẫn của chính sàn về lệnh trên sàn hợp đồng của sàn; sàn có lợi ích kinh doanh. Trang về lệnh của sàn giao ngay (có lệnh OCO) kho chưa đọc.
     accessed: 2026-11-29
 created: 2026-11-26
-updated: 2026-11-29
+updated: 2026-11-30
 research:
   keyword: Price action
   date: 2026-11-26
@@ -125,7 +125,7 @@ Tên gọi và cách xét kích hoạt khác nhau giữa các nền tảng; đ�
 
 ### Lệnh dừng trong price action
 
-- **Vào lệnh bằng lệnh dừng.** Brooks khuyên người mới vào lệnh bằng lệnh dừng (Nguồn [3]): lệnh chỉ khớp khi giá đã đi theo hướng mình dự định. Ví dụ của ông: bán ở một bước giá dưới đáy thanh tín hiệu (Nguồn [4]). Mua thì đối xứng: lệnh dừng mua (Buy Stop) đặt trên đỉnh thanh tín hiệu.
+- **Vào lệnh bằng lệnh dừng.** Người mới nên vào lệnh bằng lệnh dừng (Nguồn [3]): lệnh chỉ khớp khi giá đã đi theo hướng mình dự định. Ví dụ: bán ở một bước giá dưới đáy thanh tín hiệu (Nguồn [4]). Mua thì đối xứng: lệnh dừng mua (Buy Stop) đặt trên đỉnh thanh tín hiệu.
 - **Cắt lỗ bằng lệnh dừng.** Lệnh dừng bán dưới giá mua (hoặc lệnh dừng mua trên giá bán khống) giới hạn thua lỗ nếu giá đi ngược (Nguồn [1][2]). Cách chọn mức dừng lỗ có ở [[quy-trinh-giao-dich-price-action]]; khối lượng lệnh có ở [[quan-ly-rui-ro-giao-dich]].
 
 ## Ví dụ
@@ -146,7 +146,7 @@ Bạn mua vàng ở 4.000 USD/ounce và muốn cắt lỗ nếu giá xuống 3.9
 
 - Theo SEC, mỗi loại lệnh đổi một thứ lấy một thứ: lệnh thị trường chắc được khớp nhưng không chắc giá; lệnh giới hạn chắc giá nhưng chỉ khớp khi giá chạm mức đặt.
 - Giá dừng chỉ là điểm kích hoạt. Lệnh dừng thành lệnh thị trường nên giá khớp có thể lệch xa giá dừng; lệnh dừng giới hạn tránh được giá quá tệ nhưng có thể không khớp, đúng lúc cần thoát nhất.
-- Lệnh dừng mua đặt trên giá hiện tại, lệnh dừng bán đặt dưới. Brooks khuyên người mới vào lệnh bằng lệnh dừng, để lệnh chỉ khớp khi giá đã đi theo hướng mình dự định.
+- Lệnh dừng mua đặt trên giá hiện tại, lệnh dừng bán đặt dưới. Người mới nên vào lệnh bằng lệnh dừng, để lệnh chỉ khớp khi giá đã đi theo hướng mình dự định.
 - Trên MetaTrader 5, lệnh "Limit" chờ giá quay lại (mua dưới, bán trên giá hiện tại), lệnh "Stop" chờ giá đi tiếp (mua trên, bán dưới). Sàn hợp đồng crypto của Binance có Stop Market, Stop Limit và Trailing Stop.
 
 ## Bài tập
@@ -165,11 +165,11 @@ Bạn đặt lệnh dừng bán ở 3.950. Một tin bất ngờ khiến giá r�
 
 **Đáp án:** Với **lệnh dừng**, giá 3.950 chỉ là điểm kích hoạt. Lệnh thành lệnh thị trường và khớp ở giá đang có lúc đó, có thể thấp hơn 3.950 nhiều. Với **lệnh dừng giới hạn** 3.945, lệnh chỉ được khớp từ 3.945 trở lên. Nếu giá rơi qua 3.945 mà không ai mua ở mức đó, lệnh **không khớp**, và bạn vẫn giữ vị thế khi giá tiếp tục giảm.
 
-### Câu 3: Vào lệnh theo kiểu Brooks
+### Câu 3: Vào lệnh khi giá vượt thanh tín hiệu
 
-Trên biểu đồ Bitcoin, thanh tín hiệu tăng có đỉnh 95.300 USD. Bạn muốn chỉ mua khi giá vượt đỉnh thanh này. Nên đặt loại lệnh gì, ở đâu? Vì sao Brooks thích cách này?
+Trên biểu đồ Bitcoin, thanh tín hiệu tăng có đỉnh 95.300 USD. Bạn muốn chỉ mua khi giá vượt đỉnh thanh này. Nên đặt loại lệnh gì, ở đâu? Vì sao cách này hợp với người mới?
 
-**Đáp án:** Đặt **lệnh dừng mua** trên đỉnh thanh tín hiệu một bước giá (Stop Market hoặc Stop Limit trên sàn crypto; Buy Stop trên MetaTrader 5), đối xứng với ví dụ bán một bước giá dưới đáy thanh của Brooks. Lệnh chỉ khớp khi giá đã đi theo hướng bạn dự định, nên Brooks khuyên người mới vào lệnh theo cách này.
+**Đáp án:** Đặt **lệnh dừng mua** trên đỉnh thanh tín hiệu một bước giá (Stop Market hoặc Stop Limit trên sàn crypto; Buy Stop trên MetaTrader 5), đối xứng với ví dụ bán một bước giá dưới đáy thanh. Lệnh chỉ khớp khi giá đã đi theo hướng bạn dự định, nên người mới tránh được việc vào lệnh khi tín hiệu chưa được xác nhận.
 
 ## Câu hỏi còn mở
 

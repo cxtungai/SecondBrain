@@ -47,7 +47,7 @@ sources:
     credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, nhưng chỉ đọc được chương mở đầu bản dịch tiếng Đức; phần tiêu chí từng mô hình chưa đọc được.
     accessed: 2026-11-25
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-11-30
 research:
   keyword: Price action
   date: 2026-11-25
@@ -80,18 +80,18 @@ Sau bài này bạn sẽ:
 - **Nến tăng dài**: bên mua kiểm soát. **Nến giảm dài**: bên bán kiểm soát (Nguồn [1]).
 - Vị trí đổi ý nghĩa: một nến giảm dài sau đợt tăng dài có thể đánh dấu bước ngoặt hoặc kháng cự. Sau đợt giảm dài, nó có thể là dấu hiệu bán tháo hoảng loạn (Nguồn [1]).
 - **Marubozu** (nến không bóng): tăng thì mở ở giá thấp nhất và đóng ở giá cao nhất; một bên thắng tuyệt đối suốt phiên (Nguồn [1]).
-- Brooks chia mọi thanh thành hai loại: **thanh [[xu-huong-gia|xu hướng]]** (có thân rõ, một bên kiểm soát) và **thanh cân bằng** (thân nhỏ, như một vùng đi ngang thu nhỏ). Trong xu hướng mạnh, thanh xu hướng không có bóng ở phía đóng cửa cho thấy sức mạnh kéo dài tới tận cuối phiên (Nguồn [2]).
+- Mọi thanh chia thành hai loại: **thanh [[xu-huong-gia|xu hướng]]** (có thân rõ, một bên kiểm soát) và **thanh cân bằng** (thân nhỏ, như một vùng đi ngang thu nhỏ). Trong xu hướng mạnh, thanh xu hướng không có bóng ở phía đóng cửa cho thấy sức mạnh kéo dài tới tận cuối phiên (Nguồn [2]).
 
 ### Đọc bóng nến: giá đã bị từ chối ở đâu
 
 - **Bóng trên dài, bóng dưới ngắn:** bên mua đã đẩy giá lên cao nhưng bên bán ép giá xuống lại trước khi đóng cửa (Nguồn [1]).
-- **Bóng dưới dài, bóng trên ngắn:** bên bán đã đẩy giá xuống sâu nhưng bên mua kéo lên lại (Nguồn [1]). Brooks đọc bóng dưới dài là dấu hiệu lực bán đã bị từ chối và bên mua kiểm soát thanh (Nguồn [2]).
+- **Bóng dưới dài, bóng trên ngắn:** bên bán đã đẩy giá xuống sâu nhưng bên mua kéo lên lại (Nguồn [1]). Bóng dưới dài là dấu hiệu lực bán đã bị từ chối và bên mua kiểm soát thanh (Nguồn [2]).
 - **Thân nhỏ, hai bóng dài** (con quay, spinning top): lưỡng lự. Sau đợt tăng dài, nó cho thấy bên mua đang yếu đi (Nguồn [1]).
 - **Doji** (giá mở ≈ giá đóng): đứng một mình thì trung tính; ý nghĩa đến từ bối cảnh trước và xác nhận sau. Doji chuồn chuồn (bóng dưới dài) và doji bia mộ (bóng trên dài) mang ý nghĩa đảo chiều tuỳ vị trí (Nguồn [1]).
 
 ### Đọc nến trong bối cảnh
 
-Một cây nến chỉ là một phần thông tin. Brooks nhắc: một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh; phải xem nó trong bối cảnh các thanh trước. Ví dụ, một nến bóng dưới dài nhưng chồng lấn nhiều lên các nến trước có thể chỉ là đi ngang ở khung nhỏ hơn (Nguồn [2]). Cách dùng cụ thể:
+Một cây nến chỉ là một phần thông tin. Một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh; phải xem nó trong bối cảnh các thanh trước. Ví dụ, một nến bóng dưới dài nhưng chồng lấn nhiều lên các nến trước có thể chỉ là đi ngang ở khung nhỏ hơn (Nguồn [2]). Cách dùng cụ thể:
 
 - nhóm 1–3 nến có hình dạng đặc trưng (búa, nhấn chìm, sao mai…) → xem [[mau-hinh-nen]];
 - nến tại [[ho-tro-va-khang-cu|hỗ trợ – kháng cự]] hay đường xu hướng → có ý nghĩa hơn nến giữa khoảng trống (tổng hợp của kho);
@@ -121,9 +121,9 @@ Ví dụ giả định: một phiên mở cửa ở 100, lên cao nhất 108, xu
 ## Ý chính cần nhớ
 
 - Mỗi cây nến thể hiện bốn mức giá của một phiên: giá mở cửa và đóng cửa tạo thành thân nến, giá cao nhất và thấp nhất là hai đầu bóng nến. Nến không cho biết trong phiên giá đi lên trước hay xuống trước.
-- Thân nến cho biết bên nào thắng phiên và thắng mạnh hay yếu: thân dài là một bên kiểm soát, thân ngắn là hai bên giằng co. Brooks chia mọi thanh thành thanh xu hướng và thanh cân bằng.
+- Thân nến cho biết bên nào thắng phiên và thắng mạnh hay yếu: thân dài là một bên kiểm soát, thân ngắn là hai bên giằng co. Mọi thanh hoặc là thanh xu hướng, hoặc là thanh cân bằng.
 - Bóng nến cho biết giá đã bị từ chối ở đâu. Bóng dưới dài: bên bán đẩy giá xuống sâu nhưng bên mua kéo lên lại; bóng trên dài thì ngược lại.
-- Một cây nến phải đọc trong bối cảnh. Doji đứng một mình là trung tính, và Brooks nhắc một thanh đảo chiều đơn lẻ không đủ lý do để vào lệnh.
+- Một cây nến phải đọc trong bối cảnh. Doji đứng một mình là trung tính, và một thanh đảo chiều đơn lẻ không đủ lý do để vào lệnh.
 
 ## Bài tập
 
@@ -133,7 +133,7 @@ Tự làm trước, rồi mới mở đáp án. Mọi con số giá là **giả 
 
 Một phiên mở cửa ở 100, lên cao nhất 102, xuống thấp nhất 88 và đóng cửa ở 101. Thân nến và hai bóng nến nằm ở đâu? Phiên này cho biết gì về bên mua và bên bán?
 
-**Đáp án:** Thân nến tăng, nhỏ, từ 100 lên 101. Bóng trên ngắn, từ 101 lên 102. Bóng dưới rất dài, từ 88 lên 100. Bóng dưới dài, bóng trên ngắn nghĩa là bên bán đã đẩy giá xuống sâu nhưng bên mua kéo lên lại. Brooks đọc kiểu bóng dưới dài này là lực bán đã bị từ chối và bên mua kiểm soát thanh. Hình dạng này gần với nến búa; tiêu chí của từng mô hình nằm ở bài [[mau-hinh-nen]].
+**Đáp án:** Thân nến tăng, nhỏ, từ 100 lên 101. Bóng trên ngắn, từ 101 lên 102. Bóng dưới rất dài, từ 88 lên 100. Bóng dưới dài, bóng trên ngắn nghĩa là bên bán đã đẩy giá xuống sâu nhưng bên mua kéo lên lại. Bóng dưới dài kiểu này cho thấy lực bán đã bị từ chối và bên mua kiểm soát thanh. Hình dạng này gần với nến búa; tiêu chí của từng mô hình nằm ở bài [[mau-hinh-nen]].
 
 ### Câu 2: Điều cây nến không cho biết
 
@@ -145,7 +145,7 @@ Hai phiên cùng mở 100, cao nhất 108, thấp nhất 97, đóng 105. Phiên 
 
 Giữa một vùng giá đi ngang, xuất hiện một doji (giá mở gần bằng giá đóng). Đó có phải tín hiệu đảo chiều không?
 
-**Đáp án:** **Không, nếu chỉ dựa vào nó.** Doji đứng một mình thì trung tính; ý nghĩa đến từ bối cảnh trước nó và xác nhận sau nó. Brooks cũng nhắc một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh.
+**Đáp án:** **Không, nếu chỉ dựa vào nó.** Doji đứng một mình thì trung tính; ý nghĩa đến từ bối cảnh trước nó và xác nhận sau nó. Một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh.
 
 ### Câu 4: Cùng một cây nến, hai vị trí
 
