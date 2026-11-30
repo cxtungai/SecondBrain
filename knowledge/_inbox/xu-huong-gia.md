@@ -4,7 +4,7 @@ type: concept
 summary: Thị trường tăng khi đỉnh sau vượt đỉnh trước, giảm khi đáy sau thủng đáy trước, với ba cấp chuyển động chồng lên nhau; không có xu hướng thì giá đi ngang, đang tích luỹ hoặc phân phối.
 tags: [trading, phan-tich-ky-thuat]
 status: draft
-aliases: [Xu hướng, Trend, Cấu trúc thị trường, Market structure, Uptrend, Downtrend, Đi ngang, Trading range, Lý thuyết Dow]
+aliases: [Xu hướng, Trend, Cấu trúc thị trường, Market structure, Uptrend, Downtrend, Đi ngang, Trading range, Lý thuyết Dow, Xu thế cấp 1, Xu thế cấp 2]
 sources:
   - title: "The Stock Market Barometer: A Study of its Forecast Value Based on Charles H. Dow's Theory of the Price Movement"
     url: https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t42r3r118.txt
@@ -82,7 +82,7 @@ Thị trường đang **tăng** khi các đỉnh sau vượt lên trên các đ�
 Sau bài này bạn sẽ:
 
 - nhận ra được thị trường đang tăng, giảm hay đi ngang từ một dãy đỉnh và đáy;
-- phân biệt được ba cấp chuyển động, và giải thích được vì sao nhịp điều chỉnh dễ bị nhầm là đảo chiều;
+- phân biệt được ba cấp xu thế, nói được khi nào xu thế cấp 1 chạy tiếp sau một nhịp điều chỉnh cấp 2, và giải thích được vì sao nhịp điều chỉnh dễ bị nhầm là đảo chiều;
 - giải thích được vì sao nên xem khung thời gian lớn hơn, và vì sao nên giao dịch thuận xu hướng;
 - mô tả được tâm lý đám đông qua một chu kỳ tăng giảm.
 
@@ -94,15 +94,23 @@ Giá chuyển động theo ba cấp chồng lên nhau, diễn ra đồng thời 
 
 | Cấp | Là gì | Thời gian |
 | --- | --- | --- |
-| **Chính** (primary) | Thị trường tăng hoặc giảm lớn | Ít nhất một năm, thường lâu hơn. Số liệu 1900–1923 cho thấy thị trường tăng kéo dài trung bình khoảng 25 tháng, thị trường giảm khoảng 15 tháng |
-| **Thứ cấp** (secondary) | Nhịp hồi mạnh trong thị trường giảm, nhịp điều chỉnh mạnh trong thị trường tăng | Từ 10 tới 60 ngày |
-| **Hằng ngày** (daily) | Dao động từ ngày này sang ngày khác | Khó tính toán và gần như không đáng để ý |
+| **Xu thế cấp 1**: xu thế chính (primary) | Thị trường tăng hoặc giảm lớn | Ít nhất một năm, thường lâu hơn. Số liệu 1900–1923 cho thấy thị trường tăng kéo dài trung bình khoảng 25 tháng, thị trường giảm khoảng 15 tháng |
+| **Xu thế cấp 2**: nhịp điều chỉnh (secondary) | Nhịp điều chỉnh mạnh trong thị trường tăng, nhịp hồi mạnh trong thị trường giảm; đi ngược xu thế cấp 1 | Từ 10 tới 60 ngày |
+| **Dao động hằng ngày** (daily) | Dao động từ ngày này sang ngày khác | Khó tính toán và gần như không đáng để ý |
 
-- **Nhịp điều chỉnh sâu bao nhiêu?** Một chuyển động chính thường kèm một chuyển động thứ cấp ngược chiều **ít nhất ba phần tám** đợt chạy chính: tăng 10 điểm thì hay điều chỉnh khoảng 4 điểm (Nguồn [1]). Đây là quan sát kinh nghiệm, không phải quy luật cố định.
+- **Nhịp điều chỉnh sâu bao nhiêu?** Một xu thế cấp 1 thường kèm một nhịp cấp 2 ngược chiều **ít nhất ba phần tám** đợt chạy chính: tăng 10 điểm thì hay điều chỉnh khoảng 4 điểm (Nguồn [1]). Đây là quan sát kinh nghiệm, không phải quy luật cố định.
 - **Không biết trước độ dài.** Không thể biết trước một chuyển động chính sẽ kéo dài bao lâu (Nguồn [1]).
-- **Khó phân biệt điều chỉnh với đảo chiều.** Rất khó đánh giá đợt tăng đã kết thúc chưa, vì một nhịp giảm có thể chỉ là chuyển động thứ cấp mạnh bất thường; nhịp thứ cấp rất dễ bị nhầm là khởi đầu một xu hướng chính mới (Nguồn [1]). Lúc chuyển sang nhịp thứ cấp, thị trường đổi hướng đột ngột; còn lúc quay lại xu hướng chính thì chậm hơn, và hay được báo trước bằng một giai đoạn đi ngang (Nguồn [1], tr. 144).
+- **Khó phân biệt điều chỉnh với đảo chiều.** Rất khó đánh giá đợt tăng đã kết thúc chưa, vì một nhịp giảm có thể chỉ là nhịp cấp 2 mạnh bất thường, rất dễ bị nhầm là khởi đầu một xu thế cấp 1 mới (Nguồn [1]).
 - **Con số khác nhau giữa các nguồn.** Wyckoff nhớ ba cấp này là xu hướng dài nhiều năm, các sóng 30–60 ngày và các sóng nhỏ một tới vài ngày (Nguồn [5], tr. 30), khác con số 10–60 ngày của Dow. Theo ông, tiền thật nằm ở các sóng 30–60 ngày, vì ở đó việc gom hay xả hàng lộ rõ ngay từ lúc chuẩn bị (Nguồn [5], tr. 38).
 - **Xác nhận chéo.** Trong lý thuyết Dow gốc, hai chỉ số (công nghiệp và đường sắt) phải xác nhận lẫn nhau; hầu như không có chuyển động chính nào mà hai chỉ số không cùng hướng (Nguồn [1]). Hai chỉ số không cần đổi chiều cùng một ngày, cùng hướng là đủ (Nguồn [1], tr. 152–153, 158). Việc xác nhận chỉ có tác dụng khi cả hai đều là thứ được mua bán tự do: giai đoạn 1918–1920, cổ phiếu đường sắt được chính phủ bảo lãnh, chạy như trái phiếu, nên không còn xác nhận chỉ số công nghiệp (Nguồn [1], tr. 186–193). Ngày nay, ý này gần với việc xem khung thời gian lớn hơn hoặc chỉ số chung của thị trường (tổng hợp của kho).
+
+### Xu thế cấp 2 cản đà, rồi xu thế cấp 1 chạy tiếp
+
+Ba cấp không chạy riêng rẽ mà nối nhau thành một nhịp: xu thế cấp 1 chạy, xu thế cấp 2 đi ngược lại và cản đà của nó, rồi xu thế cấp 1 chạy tiếp. Xu thế cấp 2 chính là các nhịp điều chỉnh trong thị trường tăng và các nhịp hồi trong thị trường giảm (Nguồn [1], tr. 142).
+
+- **Khi nào xu thế cấp 1 chạy tiếp.** Thị trường còn là thị trường tăng chừng nào đỉnh sau còn vượt các đỉnh trước, và thành thị trường giảm khi đáy sau thấp hơn các đáy trước (Nguồn [1], tr. 32). Vì vậy, hết nhịp điều chỉnh cấp 2 mà giá vượt đỉnh cũ thì xu thế cấp 1 tăng chạy tiếp; còn nếu nhịp đó thủng cả đáy trước thì cần coi chừng xu thế cấp 1 đã đổi chiều. Thị trường giảm thì ngược lại: hết nhịp hồi, giá thủng đáy cũ là xu thế giảm chạy tiếp.
+- **Vào nhịp cấp 2 thì đột ngột, quay về cấp 1 thì chậm.** Thị trường đổi hướng sang nhịp cấp 2 rất đột ngột; còn lúc quay lại xu thế cấp 1 thì chậm hơn, và thường được báo trước bằng một đường tích luỹ trong thị trường tăng, hay một đường phân phối trong thị trường giảm (Nguồn [1], tr. 143). Nói cách khác, cuối một nhịp cấp 2 hay là một vùng đi ngang, nơi hàng được gom vào (hoặc xả ra) trước khi xu thế chính chạy tiếp. Vùng đó được đọc như một [[#"Đường đi ngang": tích luỹ hay phân phối|đường đi ngang]]; đọc thêm khối lượng để biết sớm hơn là gom hay xả thì xem [[ket-hop-price-action-voi-phuong-phap-khac#Ghép Wyckoff với lý thuyết Dow: xu thế cấp 2 là tích luỹ hay phân phối|ghép Dow với Wyckoff]].
+- **Tâm lý đứng sau nhịp cấp 2.** Cú giảm mạnh mở đầu nhịp cấp 2 khó đoán trước, vì nó không đến từ việc giá điều chỉnh theo giá trị, vốn là việc của xu thế cấp 1. Nó đến từ trạng thái kỹ thuật của thị trường: phía mua đã quá đông người; hoặc ngược lại, trong thị trường giảm người ta vẫn bán khống dù lượng cổ phiếu trôi nổi đang cạn dần. Ở nhịp cấp 2, người giao dịch chuyên nghiệp có lợi thế thật sự so với người nghiệp dư (Nguồn [1], tr. 144).
 
 ### "Đường đi ngang": tích luỹ hay phân phối
 
@@ -143,11 +151,11 @@ Xu hướng là dấu vết của tâm lý đám đông theo thời gian ([[phan
 
 ## Ví dụ
 
-Ví dụ giả định với giá vàng: giá tạo đáy ở 3.800 USD/ounce, lên đỉnh 3.900, điều chỉnh về 3.860, rồi vượt 3.900 lên 3.950. Đỉnh sau (3.950) vượt đỉnh trước (3.900), nên đây là **thị trường tăng**. Nhịp điều chỉnh từ 3.900 về 3.860 lấy lại 40/100 đợt tăng, khớp mức "ít nhất ba phần tám" của một nhịp thứ cấp (Nguồn [1]). Người giao dịch thuận xu hướng sẽ chờ nhịp điều chỉnh tiếp theo để tìm tín hiệu mua (Nguồn [5], tr. 48). Nếu giá thủng xuống dưới 3.860, đáy gần nhất, thì cần coi chừng xu hướng đã đổi (Nguồn [1]).
+Ví dụ giả định với giá vàng: giá tạo đáy ở 3.800 USD/ounce, lên đỉnh 3.900, điều chỉnh về 3.860, rồi vượt 3.900 lên 3.950. Đỉnh sau (3.950) vượt đỉnh trước (3.900), nên đây là **thị trường tăng**: hết nhịp điều chỉnh, xu thế tăng chạy tiếp. Nhịp điều chỉnh từ 3.900 về 3.860 lấy lại 40/100 đợt tăng, khớp mức "ít nhất ba phần tám" của một nhịp cấp 2 (Nguồn [1]). Người giao dịch thuận xu hướng sẽ chờ nhịp điều chỉnh tiếp theo để tìm tín hiệu mua (Nguồn [5], tr. 48). Nếu giá thủng xuống dưới 3.860, đáy gần nhất, thì cần coi chừng xu hướng đã đổi (Nguồn [1]).
 
 ## Hiểu sai thường gặp
 
-- **"Nhịp giảm mạnh nghĩa là xu hướng tăng đã kết thúc."** Có thể chỉ là chuyển động thứ cấp; rất khó phân biệt hai trường hợp này (Nguồn [1]).
+- **"Nhịp giảm mạnh nghĩa là xu hướng tăng đã kết thúc."** Có thể chỉ là nhịp điều chỉnh cấp 2; rất khó phân biệt hai trường hợp này (Nguồn [1]).
 - **"Xu hướng ở khung 5 phút là xu hướng thật."** Nó có thể chỉ là một nhịp trong vùng đi ngang của khung lớn hơn (Nguồn [2]).
 - **"Xu hướng đã đi xa thì sắp đảo chiều."** Xu hướng có quán tính, phần lớn nỗ lực đảo chiều thất bại (Nguồn [4]).
 - **"Lý thuyết Dow là hệ thống để thắng thị trường."** Nó không phải hệ thống kiểu cờ bạc để thắng nhà cái (Nguồn [1]).
@@ -155,7 +163,7 @@ Ví dụ giả định với giá vàng: giá tạo đáy ở 3.800 USD/ounce, l
 ## Ý chính cần nhớ
 
 - Thị trường tăng khi các đỉnh sau vượt đỉnh trước, giảm khi các đáy sau thủng đáy trước. Giá dao động trong biên độ hẹp là đi ngang, tức đang tích luỹ hoặc phân phối, và chưa biết bên nào cho tới khi giá thoát ra.
-- Giá có ba cấp chuyển động diễn ra cùng lúc: chính, thứ cấp và hằng ngày. Nhịp điều chỉnh thứ cấp thường lấy lại ít nhất ba phần tám đợt chạy chính, và rất dễ bị nhầm là khởi đầu một xu hướng mới.
+- Giá có ba cấp chuyển động diễn ra cùng lúc: xu thế cấp 1 (xu thế chính), xu thế cấp 2 (nhịp điều chỉnh đi ngược cấp 1) và dao động hằng ngày. Nhịp cấp 2 thường lấy lại ít nhất ba phần tám đợt chạy chính và rất dễ bị nhầm là đảo chiều; hết nhịp đó mà giá vượt đỉnh cũ thì xu thế cấp 1 tăng chạy tiếp, và việc quay lại thường được báo trước bằng một vùng tích luỹ.
 - Xu hướng và đi ngang lồng vào nhau: phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn, nên xem khung lớn trước khi giao dịch ở khung nhỏ.
 - Xu hướng là yếu tố chính: đi thuận xu hướng, cơ hội thành công được ước tính gấp ba, bốn lần đi ngược; theo một ước tính kinh nghiệm, khoảng 80% nỗ lực đảo chiều thất bại.
 - Xu hướng là dấu vết của tâm lý đám đông: đám đông mua nhiều nhất gần đỉnh, và thị trường giảm thường nhanh và dữ.
@@ -174,15 +182,15 @@ Giá Bitcoin lần lượt tạo đỉnh 120.000, đáy 112.000, đỉnh 117.000
 
 Nhiều tuần liền, giá vàng chạy qua lại giữa 3.950 và 4.000 USD/ounce, không vượt 4.000 và không thủng 3.950. Trạng thái này gọi là gì? Khi nào thì biết bên mua hay bên bán thắng?
 
-**Đáp án:** Đó là **đi ngang**, hay "tạo một đường": giai đoạn tích luỹ hoặc phân phối. Chưa biết là bên nào cho tới khi giá thoát ra. Giá vượt lên trên 4.000 là tín hiệu tăng, nhưng có thể chỉ là nhịp hồi thứ cấp trong thị trường giảm, chưa chắc là khởi đầu xu hướng tăng chính. Giá thủng xuống dưới 3.950 cho thấy thị trường đã "bão hoà".
+**Đáp án:** Đó là **đi ngang**, hay "tạo một đường": giai đoạn tích luỹ hoặc phân phối. Chưa biết là bên nào cho tới khi giá thoát ra. Giá vượt lên trên 4.000 là tín hiệu tăng, nhưng có thể chỉ là nhịp hồi cấp 2 trong thị trường giảm, chưa chắc là khởi đầu xu hướng tăng chính. Giá thủng xuống dưới 3.950 cho thấy thị trường đã "bão hoà".
 
 ### Câu 3: Nhịp giảm này là điều chỉnh hay đảo chiều?
 
 Giá tăng từ 200 lên 240, rồi giảm về 225. Có kết luận được là xu hướng tăng đã kết thúc không?
 
-**Gợi ý:** Nhịp giảm lấy lại bao nhiêu phần đợt tăng? So với mức thường thấy của một nhịp thứ cấp.
+**Gợi ý:** Nhịp giảm lấy lại bao nhiêu phần đợt tăng? So với mức thường thấy của một nhịp điều chỉnh cấp 2.
 
-**Đáp án:** **Chưa kết luận được.** Nhịp giảm 15 điểm trên đợt tăng 40 điểm là 3/8, đúng mức "ít nhất ba phần tám" của một nhịp điều chỉnh thứ cấp. Con số này là quan sát kinh nghiệm, không phải quy luật cố định, và rất khó phân biệt nhịp thứ cấp mạnh với khởi đầu một xu hướng mới. Điều cần theo dõi là định nghĩa: các đáy sau có bắt đầu thủng các đáy trước hay không.
+**Đáp án:** **Chưa kết luận được.** Nhịp giảm 15 điểm trên đợt tăng 40 điểm là 3/8, đúng mức "ít nhất ba phần tám" của một nhịp điều chỉnh cấp 2. Con số này là quan sát kinh nghiệm, không phải quy luật cố định, và rất khó phân biệt nhịp cấp 2 mạnh với khởi đầu một xu hướng mới. Điều cần theo dõi là định nghĩa: giá quay lên vượt 240 (đỉnh cũ) thì xu thế cấp 1 tăng chạy tiếp; các đáy sau bắt đầu thủng các đáy trước thì cần coi chừng xu hướng đã đổi.
 
 ### Câu 4: Xu hướng trên khung 5 phút
 
@@ -204,7 +212,7 @@ Thị trường tăng khi các đỉnh sau vượt các đỉnh trước, và gi
 
 ### Lý thuyết Dow chia xu hướng thành mấy cấp?
 
-Ba cấp diễn ra cùng lúc: chính (ít nhất một năm), thứ cấp (nhịp điều chỉnh hay hồi mạnh, từ 10 tới 60 ngày) và hằng ngày (dao động gần như không đáng để ý) (Nguồn [1]).
+Ba cấp diễn ra cùng lúc: xu thế cấp 1 là xu thế chính (ít nhất một năm); xu thế cấp 2 là nhịp điều chỉnh hay hồi mạnh đi ngược xu thế cấp 1 (từ 10 tới 60 ngày); và dao động hằng ngày, gần như không đáng để ý (Nguồn [1]). Hết nhịp cấp 2 mà giá vượt đỉnh cũ thì xu thế cấp 1 tăng chạy tiếp ([[#Xu thế cấp 2 cản đà, rồi xu thế cấp 1 chạy tiếp]]).
 
 ### Nhịp điều chỉnh thường sâu bao nhiêu?
 

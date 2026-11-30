@@ -118,7 +118,7 @@ Sau bài này bạn sẽ:
 | --- | --- | --- | --- | --- |
 | **Thời kỳ** | Xã luận của Dow, Hamilton viết lại năm 1922 (Nguồn [4]) | 1910, 1922 (Nguồn [5][6]) | Hoàn thiện qua nhiều thế hệ ở Viễn Đông; Nison giới thiệu cho phương Tây năm 1991 (Nguồn [7]) | Từ 2009 (Nguồn [1]) |
 | **Đọc cái gì** | Chỉ số bình quân của cả thị trường (công nghiệp và đường sắt) (Nguồn [4]) | Băng giá: giá và khối lượng từng cổ phiếu, để biết bên lớn gom hay xả (Nguồn [5]) | Từng cây nến: ai thắng phiên đó, thắng mạnh hay yếu (Nguồn [7]) | Từng thanh giá trên biểu đồ, thường là nến 5 phút (Nguồn [1][2]) |
-| **Khung thời gian chính** | Ba cấp cùng lúc: chính (ít nhất một năm), thứ cấp (10–60 ngày), hằng ngày (Nguồn [4]) | Tiền thật nằm ở các sóng 30–60 ngày (Nguồn [6], tr. 38) | Dùng được ở mọi khung, mỗi phiên một cây nến | Thường giao dịch trong ngày; phần lớn xu hướng chỉ là một phần vùng đi ngang của khung lớn hơn (Nguồn [2]) |
+| **Khung thời gian chính** | Ba cấp cùng lúc: xu thế cấp 1 (chính, ít nhất một năm), xu thế cấp 2 (điều chỉnh, 10–60 ngày), dao động hằng ngày (Nguồn [4]) | Tiền thật nằm ở các sóng 30–60 ngày (Nguồn [6], tr. 38) | Dùng được ở mọi khung, mỗi phiên một cây nến | Thường giao dịch trong ngày; phần lớn xu hướng chỉ là một phần vùng đi ngang của khung lớn hơn (Nguồn [2]) |
 | **Khối lượng** | Không phải trọng tâm trong phần đã đọc | Trọng tâm: đọc giá cùng khối lượng (Nguồn [5]) | Không phải trọng tâm trong phần đã đọc | Không phải trọng tâm trong phần đã đọc |
 | **Xác nhận** | Hai chỉ số phải xác nhận lẫn nhau (Nguồn [4]) | Cách giá phản ứng trước áp lực bán (Nguồn [6], tr. 97–101) và trước tin quan trọng (Nguồn [5]) | Nison dành nửa sau sách cho việc kết hợp nến với công cụ phương Tây (Nguồn [7]) | Bối cảnh trước, tín hiệu sau; lần vào lệnh thứ hai tốt hơn lần đầu (Nguồn [1]) |
 | **Thành lệnh thế nào** | Hamilton viết lý thuyết Dow không phải hệ thống để thắng nhà cái (Nguồn [4]) | Sáu nguyên tắc: thuận xu hướng, luôn dừng lỗ 2–3 điểm, lời dự kiến gấp 3–4 lần rủi ro (Nguồn [6], tr. 48–50) | Phần đã đọc không có quy tắc vào lệnh | Thanh tín hiệu và setup (đếm H1, H2…); ví dụ vào lệnh một bước giá bên kia thanh tín hiệu (Nguồn [1][8]) |
@@ -131,8 +131,8 @@ Bảng ghép từ tài liệu gốc của từng trường phái; ô "không ph�
 | Hiện tượng | Lý thuyết Dow | Wyckoff | Nến Nhật | Brooks |
 | --- | --- | --- | --- | --- |
 | **Giá đi ngang** | "Tạo một đường" (making a line): giai đoạn tích luỹ hoặc phân phối (Nguồn [4]) | Gom hàng (accumulation) hoặc xả hàng (distribution) (Nguồn [6], tr. 38–39) | — | Vùng đi ngang (trading range); thanh thân nhỏ là "vùng đi ngang thu nhỏ" (Nguồn [1][2]) |
-| **Nhịp điều chỉnh** | Chuyển động thứ cấp, thường lấy lại ít nhất 3/8 đợt chạy chính (Nguồn [4]) | Cổ phiếu chống đỡ được áp lực bán sau một nhịp giảm thì đáng mua (Nguồn [6], tr. 97–98) | — | Pullback: tạm dừng hoặc đi ngược nhưng không vượt điểm bắt đầu xu hướng (Nguồn [8]) |
-| **Đảo chiều** | Rất khó phân biệt với một nhịp thứ cấp mạnh (Nguồn [4]) | Khi người nội bộ bắt đầu bán là lúc người ngoài nên bán (Nguồn [6], tr. 102, 112) | Các mô hình nến đảo chiều (xem [[mau-hinh-nen]]) | Phần lớn nỗ lực đảo chiều thất bại; ông ước khoảng 80% từ kinh nghiệm (Nguồn [3]) |
+| **Nhịp điều chỉnh** | Xu thế cấp 2, thường lấy lại ít nhất 3/8 đợt chạy chính (Nguồn [4]) | Cổ phiếu chống đỡ được áp lực bán sau một nhịp giảm thì đáng mua (Nguồn [6], tr. 97–98) | — | Pullback: tạm dừng hoặc đi ngược nhưng không vượt điểm bắt đầu xu hướng (Nguồn [8]) |
+| **Đảo chiều** | Rất khó phân biệt với một nhịp cấp 2 mạnh (Nguồn [4]) | Khi người nội bộ bắt đầu bán là lúc người ngoài nên bán (Nguồn [6], tr. 102, 112) | Các mô hình nến đảo chiều (xem [[mau-hinh-nen]]) | Phần lớn nỗ lực đảo chiều thất bại; ông ước khoảng 80% từ kinh nghiệm (Nguồn [3]) |
 
 Bảng này chỉ đặt các cách gọi cạnh nhau; nó không khẳng định các khái niệm trùng khớp hoàn toàn. Mỗi ô theo đúng tài liệu gốc của trường phái đó.
 

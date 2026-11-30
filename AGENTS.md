@@ -161,6 +161,8 @@ Bài tóm tắt, trang giáo dục, bách khoa, blog thuật lại **không** ph
 
 Cấp 1 là quy tắc người dùng đặt ra; cấp 2–3 là quy tắc "linh hoạt nguồn uy tín" của người dùng; cấp 4–5 là đề xuất của agent theo cùng tinh thần, người dùng có thể sửa. `./sb check` cảnh báo bản nháp (`topic`, `concept`, `framework`) có câu định nghĩa (đoạn đầu bài, đoạn đầu mục "Định nghĩa" hoặc "Mục đích") không dẫn tài liệu gốc. Trên web, nguồn `primary: true` có nhãn "📜 Tài liệu gốc"; trong form sửa bài trên Bàn làm việc là ô đánh dấu "Tài liệu gốc".
 
+**Ý người dùng gửi vào bài** (vd. ảnh một đoạn kèm cách hiểu, cách gọi hay cách ghép của họ; làm từ 2026-11-30): đối chiếu với tài liệu gốc trước khi viết. Phần nguồn xác nhận thì viết theo ý họ và dẫn nguồn; nhiều khi tài liệu gốc đã nói đúng ý đó (vd. Hamilton viết rằng việc quay lại xu thế chính thường được báo trước bằng một đường tích luỹ hay phân phối). Phần nguồn nói khác, như đổi một định nghĩa gốc, thì giữ định nghĩa gốc, đặt ý của họ vào đúng chỗ (phần nối ghi "(tổng hợp của kho)"), rồi báo lại cho họ chỗ khác nhau và lý do.
+
 ## Liên kết tri thức
 
 - `[[slug]]`, `[[slug|nhãn hiển thị]]`, `[[slug#tiêu-đề]]`. Cũng có thể viết `[[Tiêu đề]]` hoặc `[[alias]]` — hệ thống tự tìm ghi chú.
@@ -297,6 +299,7 @@ Người dùng dặn (2026-11-29): trọng tâm của kho trading là **phân t�
 - **Ưu tiên tài liệu quốc tế:** tài liệu gốc của tác giả phương pháp, sách chuyên môn, nghiên cứu có bình duyệt, tổ chức quốc tế; tìm bằng tiếng Anh trước. Nguồn tiếng Việt chỉ dùng khi không có nguồn quốc tế tương đương. Việc tra câu hỏi người đọc Việt Nam (gợi ý tìm kiếm, Google Trends) để làm SEO vẫn giữ.
 - **Ví dụ giả định và bài tập** dùng giá vàng (USD/ounce, XAU/USD) hoặc Bitcoin (USD), không dùng giá cổ phiếu. Đây chỉ là con số cho ví dụ, không kéo theo việc nghiên cứu thị trường đó.
 - Tài liệu gốc viết cho cổ phiếu (Dow, Wyckoff, Hamilton) vẫn dẫn đúng ý tác giả, kể cả ví dụ của họ (diễn đạt lại bằng giọng của kho, không trích nguyên văn).
+- **Cách gọi ba cấp của lý thuyết Dow** (người dùng dùng 2026-11-30): **xu thế cấp 1** (xu thế chính, primary), **xu thế cấp 2** (nhịp điều chỉnh trong thị trường tăng, nhịp hồi trong thị trường giảm, đi ngược và cản đà cấp 1; secondary) và **dao động hằng ngày** (daily). Mọi bài dùng cùng cách gọi này. Đây là cấp của xu thế, khác với cấp của lộ trình học (chỉ ghi ẩn cho agent). Bài gốc: `xu-huong-gia`; cách ghép với Wyckoff (cuối nhịp cấp 2 là tích luỹ hay phân phối): `ket-hop-price-action-voi-phuong-phap-khac`.
 
 ## Quy trình
 
