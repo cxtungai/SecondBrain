@@ -26,7 +26,8 @@ Rút từ lần lấy tài liệu ngày 2026-11-30 (một chủ đề có khoả
 - **`<n>` có thể là cả một chủ đề (topic) chứ không phải một tin nhắn.** Bảng bên phải ghi số ảnh, video, tệp; bấm "N files" để xem danh sách.
 - **Telegram tự tải tệp khi lướt danh sách.** Nếu máy người dùng bật tự tải tệp trong nhóm, lướt danh sách tệp sẽ tải ngay mọi tệp dưới giới hạn dung lượng vào `Downloads\Telegram Desktop`. Lần này khoảng 70 tệp đã bị tải mà chưa hỏi. Trước khi lướt một danh sách dài, hỏi người dùng, hoặc nhờ họ tắt tự tải: Settings → Advanced → Automatic media download. Agent không tự đổi cài đặt.
 - **Chấm nguồn:** tệp trong nhóm chat là nguồn mức 1–2 (diễn đàn, mạng xã hội, ghi chép của thành viên). Chỉ dùng làm ý tưởng, khung bài và câu hỏi người đọc Việt Nam hay quan tâm. Dữ kiện vẫn lấy từ tài liệu gốc.
-- **Sách còn bản quyền** (bản PDF của Wiley, FT Press, bản dịch của Nison, tệp từ EbookHay, PDFDrive, epdf.pub…) là bản lậu: không đọc để làm nguồn, không trích.
+- **Sách trong nhóm của người dùng:** người dùng xác nhận (2026-11-30) tài liệu trong nhóm của họ là tài liệu chuẩn, được đọc và dẫn. Trong kho chỉ ghi sách (tên, tác giả, NXB, năm, trang), không ghi link tệp hay tên nhóm. Chấm uy tín theo tác giả và loại sách, không theo nơi lấy: sách gốc của người đặt ra phương pháp vẫn là tài liệu gốc; ghi chép, bản dịch tóm tắt của thành viên là mức 1–2. Sách gặp ở nguồn khác mà không rõ có phải bản lậu không thì hỏi người dùng trước.
+- **Đọc hàng loạt:** `node .claude/skills/research/scripts/doc-thu-muc.mjs "C:/Users/<tên>/Downloads/Telegram Desktop" <thư mục nháp>/tg --tu <mốc giờ ISO>` lấy chữ của mọi PDF, docx, pptx, xlsx vào thư mục nháp kèm `index.tsv` (số trang, số ký tự). Tệp 0 ký tự là bản quét chỉ có ảnh, cần OCR. Đọc mục lục trước, rồi đọc kỹ chương nào phục vụ bài đang viết.
 - **Không mở `.rar`, `.zip`, `.exe`** từ nhóm; chỉ đọc PDF, docx, pptx dưới dạng chữ.
 
 ## Không được làm
