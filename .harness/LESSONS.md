@@ -86,3 +86,8 @@ Mỗi mục: lỗi gặp phải → nguyên nhân gốc → cách sửa → bằ
 - **Cách tránh:** trước khi lướt danh sách tệp trong Telegram, hỏi người dùng hoặc nhờ họ tắt tự tải tệp. Cách mở link, cách chấm nguồn và quy tắc không dùng sách lậu: `.claude/skills/research/references/truy-cap-nguon.md`, mục "Tài liệu trong nhóm Telegram của người dùng".
 - **Không ghi link, mã nhóm hay tên nhóm kín vào repo** (repo công khai): lần đầu ghi bài học này có kèm link nhóm, lệnh đẩy lên bị chặn vì lộ thông tin riêng.
 - **Lần xin quyền đầu tiên bị tính là từ chối** vì người dùng không ở máy để bấm Allow; xin lại khi họ nói đã sẵn sàng thì được.
+
+## 2026-11-30 — Thêm mục mới vào bài dài: kiểm kích thước ngay
+
+- **Lỗi:** thêm mục "Ghép Wyckoff với lý thuyết Dow" làm bài `ket-hop-price-action-voi-phuong-phap-khac` lên 41,5 KB, vượt giới hạn 40 KB, và đã đẩy lên mà không ai báo. `./sb check` không kiểm kích thước; chỉ `.harness/checks/check_repo_size.mjs` (bước `verify` của harness) mới kiểm.
+- **Cách tránh:** sửa bài dài mà không chạy harness thì chạy thêm `node .harness/checks/check_repo_size.mjs`. Gần 40 KB thì bỏ chỗ lặp ý (vd. kịch bản đã có ở bài tập thì chỉ trỏ tới) hoặc tách bài con; bài này đã ghi việc tách vào "Câu hỏi còn mở".
