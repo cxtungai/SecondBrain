@@ -1,7 +1,9 @@
 //! Kho tri thức: đọc ghi chú, kiểm tra, dựng đồ thị liên kết (links, backlinks, gaps, tags).
 
 use crate::mentions::{find_unlinked_mentions, Mention};
-use crate::render::{atx_heading, citation_uses, content_lines, extract_exercises, has_keypoints, has_objectives};
+use crate::render::{
+    atx_heading, broken_section_links, citation_uses, content_lines, extract_exercises, has_keypoints, has_objectives, strip_editor_sections,
+};
 use crate::schema::{self, Source, KNOWN_FIELDS};
 use crate::text::{count_words, extract_wikilinks, markdown_to_plain, normalize_for_search, slugify, vi_cmp};
 use regex::Regex;
@@ -377,8 +379,27 @@ fn quality_warnings(note: &Note) -> Vec<(Level, String)> {
     for e in extract_exercises(&note.body).iter().filter(|e| !e.has_answer) {
         out.push((Level::Warning, format!("Bài tập \"{}\" chưa có đáp án — thêm đoạn mở bằng **Đáp án:** (người đọc bấm mới hiện)", e.question)));
     }
+    for t in broken_section_links(&note.body) {
+        out.push((Level::Warning, format!("Liên kết [[#{t}]] không khớp tiêu đề mục nào trong bài — viết đúng tên mục")));
+    }
+    // Người dùng dặn (2026-11-30): đứng ở chỗ người đọc. Không viết "chưa có bài riêng"; chỗ trỏ trong bài là liên kết.
+    if note.inbox {
+        let reader = strip_editor_sections(&note.body);
+        if let Some(m) = MISSING_TALK.find(&reader) {
+            out.push((Level::Warning, format!("Câu \"…{}…\" nói với người đọc là kho còn thiếu — bỏ đi, hoặc chỉ nêu tên để người đọc tự tìm hiểu (việc cần làm ghi ở \"Câu hỏi còn mở\")", m.as_str())));
+        }
+        if let Some(m) = POINTER_TALK.find(&reader) {
+            out.push((Level::Warning, format!("Chỗ trỏ \"{}\" nên là liên kết bấm được: [[#Tên mục]] hoặc [[#Tên mục|chữ hiện ra]]", m.as_str())));
+        }
+    }
     out
 }
+
+static MISSING_TALK: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?i)chưa có bài[^.\n]{0,20}|kho chưa có[^.\n]{0,20}|chưa có ghi chú[^.\n]{0,20}|chưa nghiên cứu[^.\n]{0,20}").unwrap());
+static POINTER_TALK: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"(?i)(xem|như|ở) (mục|phần|chặng|nguyên lý|bảng|đoạn)[^.\n\[]{0,50}(bên dưới|ở dưới|phía dưới|bên trên|ở trên|phía trên)").unwrap()
+});
 
 static CITATION: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[(\d{1,2})\]").unwrap());
 
@@ -583,6 +604,20 @@ impl Kb {
                 }
             }
             computed.push((links, broken));
+            // Trang công khai chỉ hiện chữ của liên kết tới bài chưa có: thiếu nhãn thì người đọc thấy slug không dấu.
+            if kb.all[i].inbox {
+                for link in extract_wikilinks(&strip_editor_sections(&kb.all[i].body)) {
+                    if link.label.is_none() && link.target.contains('-') && kb.resolve_idx(&link.target).is_none() {
+                        let message = format!(
+                            "Liên kết tới bài chưa có [[{0}]] cần chữ hiện ra, vd. [[{0}|tên tiếng Việt]]: trang công khai chỉ hiện chữ này, không có liên kết",
+                            link.target
+                        );
+                        if !kb.issues.iter().any(|x| x.path == kb.all[i].path && x.message == message) {
+                            kb.issues.push(Issue { path: kb.all[i].path.clone(), level: Level::Warning, message, draft: true });
+                        }
+                    }
+                }
+            }
         }
         for (i, (links, broken)) in computed.into_iter().enumerate() {
             kb.all[i].links = links;

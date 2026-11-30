@@ -96,12 +96,24 @@ Nội dung bài: trích nguồn bằng số thứ tự trong `sources`, ví dụ
 - Trên web, chỗ dẫn hiện thành số nhỏ `[2]` trên dòng (kiểu Wikipedia); bấm vào thì hiện tên nguồn, trang, độ uy tín ngay tại chỗ. File `.md`, `llms.txt` giữ nguyên chữ `(Nguồn [2])` cho AI agent.
 - Mỗi nguồn trong mục "Nguồn tham khảo" tự hiện **"Dùng ở mục: …"** kèm các trang được dẫn (chương trình đếm từ chỗ dẫn trong bài, như phần "hướng dẫn nguồn" của NotebookLM). Nguồn không được dẫn ở đâu, hoặc chỗ dẫn `[n]` vượt quá danh sách nguồn, thì `./sb check` cảnh báo. Muốn nói rõ hơn nguồn hỗ trợ ý gì thì ghi trường `note` của nguồn ("Dùng cho: định nghĩa xu hướng theo Dow").
 
-**Mỗi ý viết một lần** (người dùng dặn 2026-11-29: bài lặp ý thì khó đọc). Một ý, một câu trích hay một đoạn sách chỉ trình bày ở một chỗ trong bài; chỗ khác cần nhắc thì trỏ về ("xem nguyên lý 3", "xem chặng cuối") thay vì viết lại. "Câu hỏi thường gặp" chỉ gồm câu người đọc thật sự tìm (tra theo skill `quy-trinh-seo-geo`, mục Nội dung), không hỏi lại điều mà câu mở bài hay một tiêu đề mục đã trả lời (vd. "X là gì?" khi câu đầu bài đã định nghĩa). Mỗi câu trả lời 1–2 câu, rồi trỏ về mục chi tiết.
+**Mỗi ý viết một lần** (người dùng dặn 2026-11-29: bài lặp ý thì khó đọc). Một ý hay một đoạn sách chỉ trình bày ở một chỗ trong bài; chỗ khác cần nhắc thì trỏ về bằng liên kết tới mục đó (`[[#Tên mục]]`, xem mục dưới) thay vì viết lại. "Câu hỏi thường gặp" chỉ gồm câu người đọc thật sự tìm (tra theo skill `quy-trinh-seo-geo`, mục Nội dung), không hỏi lại điều mà câu mở bài hay một tiêu đề mục đã trả lời (vd. "X là gì?" khi câu đầu bài đã định nghĩa). Mỗi câu trả lời 1–2 câu, rồi trỏ về mục chi tiết.
+
+**Giọng viết và góc nhìn người đọc** (người dùng dặn 2026-11-30). Bài viết như người đã học kỹ các tài liệu rồi tự giảng lại điều mình hiểu, không như bản tóm tắt sách. Trước khi viết, đứng ở chỗ người đọc mà hỏi: họ tìm bài này để làm gì, cần ví dụ nào, hay hiểu sai chỗ nào, đọc xong làm được gì (câu hỏi thật tra theo skill `quy-trinh-seo-geo`).
+
+- **Giọng của kho, không kể lại tác giả.** Viết thẳng điều đã hiểu: "Xu hướng tăng là khi đỉnh sau cao hơn đỉnh trước và đáy sau cao hơn đáy trước (Nguồn [1])", không viết "Theo định nghĩa của Dow mà Hamilton thuật lại, …". Chỗ dẫn nguồn vẫn giữ nguyên: người đọc bấm số nhỏ là thấy sách nào, trang nào. Quy tắc nguồn theo cấp không đổi.
+- **Không trích nguyên văn câu trong sách**, nhất là câu tiếng Anh. Diễn đạt lại sát nghĩa bằng tiếng Việt, giữ chữ rào và điều kiện.
+- **Khi nào vẫn nêu tên người:** nguồn gốc phương pháp ("Wyckoff xây phương pháp này đầu thế kỷ 20"); khi các trường phái nói khác nhau (nêu riêng từng bên, tự kiểm 5); khi giới thiệu tên để người đọc tự tìm đọc thêm; và trong ghi chú `source` (bản đồ một cuốn sách) hay bài so sánh trường phái, nơi "ai nói gì" chính là nội dung.
+- **Ý kiến vẫn là ý kiến** (tự kiểm 2): giọng của kho không biến ước tính của một người thành sự thật chung.
+- **Chỗ trỏ trong bài là liên kết bấm được.** `[[#Tên mục]]` hoặc `[[#Tên mục|chữ hiện ra]]` nhảy tới mục trong chính bài; `[[slug#Tên mục]]` nhảy tới mục của bài khác. Không viết "xem mục … bên dưới / ở trên". `./sb check` cảnh báo `[[#…]]` không khớp tiêu đề nào, và câu "xem mục … bên dưới".
+- **Không nói với người đọc là kho còn thiếu.** Thân bài không có câu "chưa có bài riêng", "kho chưa nghiên cứu", "chưa đọc được sách gốc". Điều kho chưa có thì bỏ, nếu người đọc không cần; hoặc chỉ nêu tên (vd. "nên đọc thêm về sóng Elliott") để người đọc tự tìm hiểu. Việc cần làm và sách chưa đọc được ghi ở `## Câu hỏi còn mở` và `credibility_note`.
+  - Chương trình tự ẩn với người đọc: trang công khai không hiện mục "Câu hỏi còn mở"; liên kết `[[…]]` tới bài chưa có chỉ hiện tên (không gạch đỏ, không chữ "chưa có"); thẻ lộ trình không hiện "bài còn thiếu"; trang chủ, trang kiến thức không đếm mục còn thiếu.
+  - Khu duyệt bài, Bàn làm việc, bản `.md` và `llms-full.txt` cho AI agent vẫn có đủ, để người biên tập và agent biết giới hạn.
+  - Vẫn viết `[[liên-kết]]` tới bài chưa có, để nó thành việc cần nghiên cứu ở trang "Tri thức còn thiếu".
 
 **Tự kiểm sau khi viết** (người dùng đồng ý 2026-11-29, học từ NotebookLM). Nghiên cứu của Hagar, Agustianto và Diakopoulos (2025) so ba công cụ AI tóm tắt tài liệu: lỗi hay gặp nhất không phải bịa số mà là "tự tin quá mức khi diễn giải": ý kiến của một người thành sự thật chung, và AI tự thêm nhận xét về tài liệu. Công cụ buộc ghi nguồn cho từng ý (NotebookLM) mắc ít lỗi nhất. Viết xong một bài (ghi chú, bài viết, content), đọc lại từng câu và hỏi:
 
 1. **Nguồn có nói đúng như vậy không?** Không tìm thấy trong nguồn thì bỏ, hoặc ghi rõ "(tổng hợp của kho)" nếu là suy ra từ nhiều nguồn.
-2. **Ai nói?** Ý kiến, ước tính, kinh nghiệm của một tác giả giữ tên người nói ("Brooks cho rằng…", "theo ước tính của Brooks, khoảng 80%…"), không viết thành sự thật chung ("phần lớn nỗ lực đảo chiều thất bại").
+2. **Ý kiến còn là ý kiến không?** Ý kiến, ước tính, kinh nghiệm của một người vẫn phải đọc ra là ý kiến hay ước tính, dù viết bằng giọng của kho: "ước tính khoảng 80% nỗ lực đảo chiều thất bại (Nguồn [n])", "nhiều người giao dịch theo price action bỏ hẳn chỉ báo", không viết thành sự thật chung ("phần lớn nỗ lực đảo chiều thất bại"). Khi hai nguồn nói khác nhau thì nêu tên từng bên.
 3. **Còn giữ chữ rào và điều kiện của nguồn không?** "Thường", "khoảng", "có lẽ", "trong mẫu 1897–1996", "ở thị trường Mỹ" phải còn nguyên.
 4. **Có tự mô tả nguồn không?** Không viết về tài liệu điều nó không tự nói ("sách dành cho người mới", "được giới chuyên môn đánh giá cao"). Đánh giá nguồn chỉ nằm ở điểm uy tín và `credibility_note`.
 5. **Ghép nhiều nguồn có đúng không?** Chỉ viết chung một câu khi các nguồn nói cùng một ý; nói khác nhau thì nêu riêng từng bên.
@@ -142,10 +154,10 @@ Bài tóm tắt, trang giáo dục, bách khoa, blog thuật lại **không** ph
 
 | Cấp | Được lấy từ đâu |
 | --- | --- |
-| **1. Biết**: định nghĩa, nguồn gốc, nguyên lý cốt lõi, quy tắc của chính phương pháp | **Bắt buộc tài liệu gốc.** Câu định nghĩa phải dẫn ít nhất một nguồn `primary: true`; nguồn thứ cấp chỉ được diễn giải thêm, đặt sau. Chưa đọc được tài liệu gốc thì ghi rõ "lấy qua nguồn thứ cấp, chưa đối chiếu sách gốc" và đưa vào "Câu hỏi còn mở". |
+| **1. Biết**: định nghĩa, nguồn gốc, nguyên lý cốt lõi, quy tắc của chính phương pháp | **Bắt buộc tài liệu gốc.** Câu định nghĩa phải dẫn ít nhất một nguồn `primary: true`; nguồn thứ cấp chỉ được diễn giải thêm, đặt sau. Chưa đọc được tài liệu gốc thì ghi "lấy qua nguồn thứ cấp, chưa đối chiếu sách gốc" ở `credibility_note` của nguồn đó và đưa vào "Câu hỏi còn mở" (không viết câu này trong thân bài). |
 | **2. Hiểu**, **3. Vận dụng**: giải thích cơ chế, ví dụ, bài tập vận dụng, cách làm từng bước | **Linh hoạt** giữa tài liệu gốc và nguồn uy tín ≥ 3: sách chuyên môn, sở giao dịch, tổ chức đào tạo có tên tuổi, nghiên cứu, chuyên gia kiểm chứng được. Không được trái với định nghĩa gốc; cách giải thích khác tác giả gốc thì ghi "theo …". Ví dụ tự dựng ghi rõ là giả định. |
 | **4. Phân tích, đánh giá**: các yếu tố, so sánh trường phái, điểm mạnh, điểm yếu, bằng chứng hiệu quả | Mỗi trường phái được so sánh phải dẫn tài liệu gốc của chính nó; nhận định điểm mạnh, điểm yếu dẫn nguồn uy tín ≥ 3, hoặc ghi rõ là tổng hợp của kho. Bằng chứng hiệu quả lấy từ nghiên cứu có bình duyệt, dữ liệu sơ cấp, cơ quan quản lý (thường ≥ 4); lời của chính tác giả về hiệu quả phương pháp của mình **không** phải bằng chứng hiệu quả. |
-| **5. Sáng tạo**: khai thác điểm mạnh, bù điểm yếu bằng cách kết hợp | Cách kết hợp phải có người viết thật: tác giả gốc, hoặc người thực hành / tổ chức uy tín ≥ 3. Nói rõ đã có kiểm chứng hay chưa. Không tự nghĩ ra chiến lược. |
+| **5. Sáng tạo**: khai thác điểm mạnh, bù điểm yếu bằng cách kết hợp | Mỗi phương pháp được ghép phải dẫn tài liệu gốc hoặc nguồn uy tín ≥ 3 của chính nó. Cách ghép có người viết thật (tác giả gốc, người thực hành / tổ chức uy tín ≥ 3) thì dẫn họ. Ý ghép do người dùng đưa ra (chủ kho) được viết vào: từng phần dựa trên nguồn, phần nối giữa các nguồn ghi "(tổng hợp của kho)". Nói rõ đã có kiểm chứng hay chưa. Agent không tự nghĩ ra chiến lược. |
 
 Cấp 1 là quy tắc người dùng đặt ra; cấp 2–3 là quy tắc "linh hoạt nguồn uy tín" của người dùng; cấp 4–5 là đề xuất của agent theo cùng tinh thần, người dùng có thể sửa. `./sb check` cảnh báo bản nháp (`topic`, `concept`, `framework`) có câu định nghĩa (đoạn đầu bài, đoạn đầu mục "Định nghĩa" hoặc "Mục đích") không dẫn tài liệu gốc. Trên web, nguồn `primary: true` có nhãn "📜 Tài liệu gốc"; trong form sửa bài trên Bàn làm việc là ô đánh dấu "Tài liệu gốc".
 
@@ -175,7 +187,7 @@ Ngày 2026-11-29 người dùng định nghĩa lại thành **năm cấp** (gộ
 | 2. Hiểu | vì sao, cơ chế, thành phần, hiểu sai thường gặp | `concept` |
 | 3. Vận dụng | làm từng bước, ví dụ có số, lỗi khi làm | `framework`, `case-study` |
 | 4. Phân tích, đánh giá | các yếu tố của chủ đề, so sánh trường phái / biến thể, điểm mạnh, điểm yếu, bằng chứng và giới hạn, khi nào không dùng, cách tự kiểm chứng | `concept`, `case-study`, `fact` |
-| 5. Sáng tạo | khai thác điểm mạnh, bù điểm yếu đã nêu ở cấp 4: kết hợp với phương pháp khác, tự xây cách làm — vẫn dựa trên nguồn | `framework` |
+| 5. Sáng tạo | khai thác điểm mạnh, bù điểm yếu đã nêu ở cấp 4 bằng cách kết hợp với phương pháp khác. Phân tích sâu, không chỉ liệt kê (người dùng dặn 2026-11-30): mỗi cách kết hợp nói rõ bù điểm yếu nào, phương pháp kia nhìn thị trường ra sao, nhận ra từng giai đoạn bằng dấu hiệu gì (giá, khối lượng, tin tức, vĩ mô), các bước làm, ví dụ có số (giả định), khi nào cách ghép hỏng — vẫn dựa trên nguồn | `framework` |
 
 **Chọn cấp theo loại tri thức** (gợi ý, không phải luật):
 
@@ -278,11 +290,13 @@ Quy tắc:
 
 Người dùng dặn (2026-11-29): trọng tâm của kho trading là **phân tích kỹ thuật**, tức đọc biểu đồ nến. Phân tích vàng, crypto hay cổ phiếu đều là đọc biểu đồ nến, nên cách đọc dùng chung cho mọi thị trường.
 
+**Sợi chỉ xuyên suốt: đọc biểu đồ là đọc tâm lý đám đông** (người dùng dặn 2026-11-30). Tâm lý của người mua, người bán in vào từng cây nến, từng đợt khối lượng; thị trường phản ứng theo kỳ vọng (vd. đám đông kỳ vọng giá còn lên xa thì có xu hướng mua tích luỹ). Mỗi bài trading, khi giải thích một hình mẫu, một giai đoạn hay một tín hiệu, nói luôn tâm lý người mua bán đứng sau nó, có nguồn (Nison về tâm lý trong nến; Elliott Wave International về "tính cách" từng sóng; Keynes về kỳ vọng và tâm lý đám đông; Hamilton, Wyckoff về việc giá đi trước tin tức).
+
 - **Không nghiên cứu đặc điểm riêng của từng thị trường:** giờ mở, đóng cửa, ngày nghỉ, nơi giao dịch, cấu trúc sàn, phí, đòn bẩy. Không viết ghi chú riêng theo thị trường. Hai bản nháp về thị trường vàng, crypto và bản về cổ phiếu Việt Nam đã bỏ vì lý do này (còn trong lịch sử git).
 - **Không nghiên cứu, không viết về pháp lý** của việc giao dịch ở Việt Nam: nghị định, giấy phép sàn, hợp pháp hay không. Câu hỏi pháp lý của người đọc không đưa vào "Câu hỏi thường gặp", "Câu hỏi còn mở" hay danh sách việc cần nghiên cứu.
 - **Ưu tiên tài liệu quốc tế:** tài liệu gốc của tác giả phương pháp, sách chuyên môn, nghiên cứu có bình duyệt, tổ chức quốc tế; tìm bằng tiếng Anh trước. Nguồn tiếng Việt chỉ dùng khi không có nguồn quốc tế tương đương. Việc tra câu hỏi người đọc Việt Nam (gợi ý tìm kiếm, Google Trends) để làm SEO vẫn giữ.
 - **Ví dụ giả định và bài tập** dùng giá vàng (USD/ounce, XAU/USD) hoặc Bitcoin (USD), không dùng giá cổ phiếu. Đây chỉ là con số cho ví dụ, không kéo theo việc nghiên cứu thị trường đó.
-- Tài liệu gốc viết cho cổ phiếu (Dow, Wyckoff, Hamilton) vẫn trích đúng như tác giả viết, kể cả ví dụ của họ.
+- Tài liệu gốc viết cho cổ phiếu (Dow, Wyckoff, Hamilton) vẫn dẫn đúng ý tác giả, kể cả ví dụ của họ (diễn đạt lại bằng giọng của kho, không trích nguyên văn).
 
 ## Quy trình
 

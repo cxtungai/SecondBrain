@@ -1,6 +1,6 @@
 //! Markdown → HTML (cho người đọc) và Markdown chuẩn (cho AI agent); mục lục, FAQ.
 
-use crate::text::{escape_html, map_outside_code, markdown_to_plain, slugify, WIKILINK};
+use crate::text::{escape_html, map_outside_code, markdown_to_plain, slugify, SECTION_LINK, WIKILINK};
 use pulldown_cmark::{html, CodeBlockKind, CowStr, Event, HeadingLevel, Options, Parser, Tag, TagEnd};
 use regex::Regex;
 use std::sync::LazyLock;
@@ -475,18 +475,78 @@ pub fn strip_citations(text: &str) -> String {
     CITATION_GROUP.replace_all(text, "").to_string()
 }
 
+/// Mục chỉ dành cho người biên tập và AI agent, không hiện trên trang công khai.
+const EDITOR_SECTIONS: [&str; 1] = ["cau-hoi-con-mo"];
+
+/// Bỏ các mục `##` dành cho người biên tập ("Câu hỏi còn mở") khỏi bài, tới tiêu đề `#`/`##` kế tiếp.
+pub fn strip_editor_sections(markdown: &str) -> String {
+    let mut out = String::with_capacity(markdown.len());
+    let (mut skipping, mut fence) = (false, false);
+    for line in markdown.split_inclusive('\n') {
+        let t = line.trim_start();
+        if t.starts_with("```") || t.starts_with("~~~") {
+            fence = !fence;
+        }
+        if !fence && (t.starts_with("# ") || t.starts_with("## ")) {
+            let text = markdown_to_plain(&HEADING_SUFFIX.replace(&HEADING_PREFIX.replace(t.trim_end(), ""), ""));
+            skipping = t.starts_with("## ") && EDITOR_SECTIONS.iter().any(|s| slugify(&text).starts_with(s));
+        }
+        if !skipping {
+            out.push_str(line);
+        }
+    }
+    out
+}
+
+/// Mục (tiêu đề) trong bài mà `[[#…]]` trỏ tới: so theo slug, nên viết có dấu hay không dấu đều được.
+pub fn find_section<'a>(headings: &'a [Heading], target: &str) -> Option<&'a Heading> {
+    let want = slugify(target);
+    headings.iter().find(|h| !want.is_empty() && h.id == want)
+}
+
+/// Các `[[#mục]]` trong bài không khớp tiêu đề mục nào — `./sb check` cảnh báo.
+pub fn broken_section_links(markdown: &str) -> Vec<String> {
+    let headings = all_headings(markdown);
+    let mut out: Vec<String> = Vec::new();
+    map_outside_code(markdown, |text| {
+        for c in SECTION_LINK.captures_iter(text) {
+            let t = c[1].trim().to_string();
+            if find_section(&headings, &t).is_none() && !out.contains(&t) {
+                out.push(t);
+            }
+        }
+        text.to_string()
+    });
+    out
+}
+
 /// Render markdown của ghi chú/bài viết sang HTML.
-/// `resolve(đích, heading)` trả về đích liên kết; `gap_href(đích)` cho liên kết tới ghi chú chưa có.
+/// `resolve(đích, heading)` trả về đích liên kết; `gap_href(đích)` cho liên kết tới ghi chú chưa có —
+/// `None` thì chỉ hiện tên (trang công khai: người đọc không cần biết kho còn thiếu bài nào).
 pub fn render_html(
     markdown: &str,
     resolve: &dyn Fn(&str, Option<&str>) -> Option<LinkTarget>,
-    gap_href: &dyn Fn(&str) -> String,
+    gap_href: &dyn Fn(&str) -> Option<String>,
 ) -> String {
-    let ids: Vec<String> = all_headings(markdown).into_iter().map(|h| h.id).collect();
+    let headings = all_headings(markdown);
+    let ids: Vec<String> = headings.iter().map(|h| h.id.clone()).collect();
     // Đổi chỗ dẫn nguồn và wikilink (ngoài code) thành thẻ HTML trước khi parse. Nguồn trước,
     // để chữ trong tooltip của wikilink không bị đổi.
     let pre = map_outside_code(markdown, |text| {
         let text = citations_to_html(text);
+        // [[#Mục]]: liên kết nhảy tới mục trong chính bài.
+        let text = SECTION_LINK.replace_all(&text, |c: &regex::Captures| {
+            let target = c[1].trim();
+            let label = c.get(2).map(|m| m.as_str().trim());
+            match find_section(&headings, target) {
+                Some(h) => format!(
+                    "<a class=\"wikilink wikilink--section\" href=\"#{}\">{}</a>",
+                    escape_html(&h.id),
+                    escape_html(label.unwrap_or(&h.text))
+                ),
+                None => escape_html(label.unwrap_or(target)),
+            }
+        });
         WIKILINK
             .replace_all(&text, |c: &regex::Captures| {
                 let target = c[1].trim();
@@ -499,11 +559,14 @@ pub fn render_html(
                         escape_html(&t.tooltip),
                         escape_html(label.unwrap_or(&t.title))
                     ),
-                    None => format!(
-                        "<a class=\"wikilink wikilink--broken\" href=\"{}\" title=\"Chưa có ghi chú này — cần nghiên cứu thêm\">{}</a>",
-                        escape_html(&gap_href(target)),
-                        escape_html(label.unwrap_or(target))
-                    ),
+                    None => match gap_href(target) {
+                        Some(href) => format!(
+                            "<a class=\"wikilink wikilink--broken\" href=\"{}\" title=\"Chưa có ghi chú này — cần nghiên cứu thêm\">{}</a>",
+                            escape_html(&href),
+                            escape_html(label.unwrap_or(target))
+                        ),
+                        None => escape_html(label.unwrap_or(target)),
+                    },
                 }
             })
             .to_string()
@@ -575,8 +638,10 @@ static COMMENT_LINE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?
 pub fn to_portable_markdown(markdown: &str, resolve: &dyn Fn(&str) -> Option<(String, String)>) -> String {
     let without = COMMENT_LINE.replace_all(markdown, "");
     map_outside_code(&without, |text| {
+        // [[#Mục]] chỉ có nghĩa trên trang web: bản cho AI giữ chữ, bỏ cú pháp.
+        let text = SECTION_LINK.replace_all(text, |c: &regex::Captures| c.get(2).map(|m| m.as_str()).unwrap_or(&c[1]).trim().to_string());
         WIKILINK
-            .replace_all(text, |c: &regex::Captures| {
+            .replace_all(&text, |c: &regex::Captures| {
                 let target = c[1].trim();
                 let heading = c.get(2).map(|m| m.as_str().trim());
                 let label = c.get(3).map(|m| m.as_str().trim());
@@ -611,7 +676,7 @@ mod tests {
         assert_eq!(faq[&1].sections.iter().map(|s| s.0.as_str()).collect::<Vec<_>>(), ["Bước 1 — Chọn", "Câu hỏi thường gặp"]);
         assert!(u.contains_key(&3) && !u.contains_key(&9), "trong code không tính");
         assert!(has_keypoints(md));
-        let html = render_html(md, &|_, _| None, &|t| t.to_string()).replace('\n', "");
+        let html = render_html(md, &|_, _| None, &|t| Some(t.to_string())).replace('\n', "");
         assert!(html.contains("keypoints-title") && html.contains("<div class=\"keypoints\"><ul><li>Một.</li>"), "{html}");
         assert!(html.contains("</ul></div><h2"), "khung đóng trước mục kế tiếp: {html}");
     }
@@ -620,7 +685,7 @@ mod tests {
     fn nguon_thanh_so_nho() {
         let md = "A đúng (Nguồn [2]). B đúng (Nguồn [1][3]). C (Nguồn [7], tr. 90–92). Mã `(Nguồn [4])`.\n\n\
             ## Câu hỏi thường gặp\n\n### X?\n\nX là Y (Nguồn [2]).\n";
-        let html = render_html(md, &|_, _| None, &|t| t.to_string());
+        let html = render_html(md, &|_, _| None, &|t| Some(t.to_string()));
         assert!(html.contains("A đúng<sup class=\"cite\"><a href=\"#nguon-2\" data-cite=\"2\" title=\"Nguồn 2\">[2]</a></sup>."), "{html}");
         assert!(html.contains("<a href=\"#nguon-1\" data-cite=\"1\" title=\"Nguồn 1\">[1]</a><a href=\"#nguon-3\""), "{html}");
         assert!(html.contains("data-cite=\"7\" data-loc=\"tr. 90–92\" title=\"Nguồn 7, tr. 90–92\">[7]</a></sup>."), "{html}");
@@ -647,12 +712,26 @@ mod tests {
         let html = render_html(
             "## Tiêu đề\n\nXem [[a]] và [[chua-co]], [ngoài](https://x.y).",
             &|t, _| (t == "a").then(|| LinkTarget { href: "/notes/a/".into(), title: "A".into(), tooltip: "tóm tắt".into() }),
-            &|t| format!("/gaps/#{t}"),
+            &|t| Some(format!("/gaps/#{t}")),
         );
         assert!(html.contains("<h2 id=\"tieu-de\">"));
         assert!(html.contains("href=\"/notes/a/\""));
         assert!(html.contains("wikilink--broken"));
         assert!(html.contains("target=\"_blank\""));
+
+        // Trang công khai: bài chưa có chỉ hiện tên, không có liên kết hay chữ "chưa có".
+        let public = render_html("Xem [[chua-co|Chỉ báo]].", &|_, _| None, &|_| None);
+        assert!(public.contains("Xem Chỉ báo.") && !public.contains("<a"), "{public}");
+
+        // [[#Mục]]: nhảy tới mục trong chính bài (viết không dấu cũng khớp); mục không có thì chỉ hiện chữ.
+        let md = "## Điểm yếu\n\nX.\n\n## Kết hợp\n\nBù [[#Điểm yếu]], [[#diem yeu|điểm yếu đã nêu]], [[#Không có]].";
+        let html = render_html(md, &|_, _| None, &|_| None);
+        assert!(html.contains("<a class=\"wikilink wikilink--section\" href=\"#diem-yeu\">Điểm yếu</a>"), "{html}");
+        assert!(html.contains("href=\"#diem-yeu\">điểm yếu đã nêu</a>"), "{html}");
+        assert!(html.contains(", Không có.") && !html.contains("[[#"), "{html}");
+        assert_eq!(broken_section_links(md), vec!["Không có".to_string()]);
+        assert!(markdown_to_plain(md).contains("Bù Điểm yếu, điểm yếu đã nêu, Không có."));
+        assert!(to_portable_markdown(md, &|_| None).contains("Bù Điểm yếu, điểm yếu đã nêu, Không có."));
     }
 
     #[test]
@@ -668,7 +747,7 @@ mod tests {
         assert!(has_objectives(md) && !has_objectives("## Mục đích\n\nX"));
 
         // So khớp không tính xuống dòng giữa các thẻ.
-        let html = render_html(md, &|_, _| None, &|t| t.to_string()).replace('\n', "");
+        let html = render_html(md, &|_, _| None, &|t| Some(t.to_string())).replace('\n', "");
         assert!(html.contains("<h2 id=\"muc-tieu-bai-hoc\" class=\"objectives-title\">"), "{html}");
         assert!(html.contains("<div class=\"objectives\"><ul>"), "{html}");
         assert!(html.contains("</ul></div><h2 id=\"giai-thich\">"), "{html}");

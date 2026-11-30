@@ -31,7 +31,8 @@ updated: {{date}}
 - 
 
 ## Giải thích
-<!-- Bản chất, vì sao quan trọng, cách hoạt động. Ghi nguồn sau khẳng định quan trọng: (Nguồn [1]) — số thứ tự theo danh sách sources; các câu liền nhau cùng nguồn chỉ dẫn một lần, ở cuối câu cuối. -->
+<!-- Bản chất, vì sao quan trọng, cách hoạt động. Ghi nguồn sau khẳng định quan trọng: (Nguồn [1]) — số thứ tự theo danh sách sources; các câu liền nhau cùng nguồn chỉ dẫn một lần, ở cuối câu cuối.
+     Viết bằng giọng của người đã học, không "Theo X, …", không trích nguyên văn; trỏ tới mục khác bằng [[#Tên mục]]. -->
 
 ## Ví dụ
 

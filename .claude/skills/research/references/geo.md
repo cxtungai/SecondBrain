@@ -13,7 +13,7 @@ Người dùng dặn ngày 2026-11-26: tối ưu SEO/GEO được, nhưng **khô
 | Tách đoạn quá dài theo ý, mỗi đoạn một ý trọn vẹn | Cắt vụn bài thành mẩu nhỏ "cho AI dễ đọc". Google nói không cần: hệ thống tự hiểu nhiều chủ đề trên một trang |
 | Dùng bảng khi so sánh, danh sách đánh số khi có các bước | Viết một bản riêng cho AI, hay làm hàng loạt trang cho từng biến thể câu hỏi. Google coi việc sau là spam "nội dung hàng loạt" |
 | Gắn `(Nguồn [n])` đúng chỗ nguồn đó nói, một lần cho các câu liền nhau cùng nguồn | Nhồi từ khoá (nghiên cứu GEO: gần như vô ích) |
-| Trích ngắn nguyên văn tài liệu gốc kèm số trang | Bỏ điều kiện, giới hạn, chỗ "còn tranh cãi" cho câu gọn hơn |
+| Diễn đạt lại ý của tài liệu gốc bằng lời của kho, kèm `(Nguồn [n], tr. x)` | Bỏ điều kiện, giới hạn, chỗ "còn tranh cãi" cho câu gọn hơn |
 | Nêu mục giới hạn / khi nào không áp dụng (từ nguồn đã có) | Tạo trích dẫn, đánh giá hay "chuyên gia" không có thật |
 
 ## Vì sao (bằng chứng)
@@ -38,7 +38,7 @@ Phỏng theo thang "dễ được trích" (citability) của repo geo-seo-claude
 2. **Tự đứng được.** Mỗi đoạn gọi đúng tên chủ thể, không mở bằng "Nó / Điều này / Tuy nhiên / Ngoài ra". Đoạn khoảng 40–150 chữ, một ý.
 3. **Cấu trúc.** `##` → `###` → `####`, không nhảy cấp. Tiêu đề mục dạng câu hỏi khi tự nhiên. Bảng khi so sánh từ 3 thứ. Danh sách đánh số cho các bước. In đậm thuật ngữ ở lần đầu.
 4. **Bằng chứng cụ thể.** Số liệu kèm thị trường, giai đoạn, cách đo và `(Nguồn [n])`. Tên người, sách, năm, số trang. Không viết "nhiều nghiên cứu cho thấy" khi không nêu được nghiên cứu nào.
-5. **Trích nguyên văn ngắn** từ tài liệu gốc cho ý cốt lõi (kèm số trang, kèm câu dịch sát nghĩa). Ngắn, đúng chữ, không trích để trang trí.
+5. **Không trích nguyên văn câu trong sách** (người dùng dặn 2026-11-30: bài viết bằng giọng của người đã học, xem AGENTS.md mục "Giọng viết và góc nhìn người đọc"). Diễn đạt lại sát nghĩa, giữ chữ rào, dẫn `(Nguồn [n], tr. x)`. Bài GEO 2024 thấy câu trích giúp được AI nhắc tới nhiều hơn, nhưng cách trình bày người dùng chọn đứng trên mẹo GEO; nguồn và số trang vẫn còn nên không mất độ tin cậy.
 6. **Cân bằng.** Có mục giới hạn, chỗ còn tranh cãi hoặc khi nào không áp dụng.
 7. **Phần riêng của kho.** Bản đồ sách có số trang, so sánh giữa các tác giả gốc, ví dụ có số: đây là thứ AI không tìm được ở nơi khác.
 8. **Ngày.** `updated` đúng ngày sửa; số liệu có mốc thời gian.
@@ -48,7 +48,7 @@ Phỏng theo thang "dễ được trích" (citability) của repo geo-seo-claude
 ## Khi sửa bài cũ theo gợi ý
 
 - Chỉ đổi cách trình bày. Giữ nguyên khẳng định, con số, nguồn và sắc thái.
-- Muốn thêm câu trích hay số liệu: đọc lại nguồn, có `(Nguồn [n])` và số trang. Không tìm được trong nguồn thì thôi.
+- Muốn thêm số liệu hay ý của nguồn: đọc lại nguồn, có `(Nguồn [n])` và số trang. Không tìm được trong nguồn thì thôi.
 - Ghi chú đã duyệt (`verified`): báo rõ cho người dùng đã sửa trình bày ở đâu để họ xem lại.
 
 ## Phần kỹ thuật chương trình đã tự lo

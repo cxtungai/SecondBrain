@@ -2,6 +2,20 @@
 
 Mỗi lần tối ưu được điều gì mới thì thêm một mục ở **đầu** danh sách: ngày, đổi gì, vì sao, bằng chứng. Quy trình (`SKILL.md`, `references/`) luôn là bản mới nhất; nhật ký cho biết vì sao nó thành ra như vậy.
 
+## 2026-11-30 — Bản 1.5: đối chiếu sơ đồ "SEO hiện đại" 5 nhánh; viết đứng ở chỗ người đọc
+
+**Người dùng đưa** sơ đồ "Modern SEO Cluster" (SEO, AEO, GEO, AIO, SXO, mỗi nhánh 5 mục) và nhờ xem xét tích hợp.
+
+- **Đánh giá:** dùng làm danh sách kiểm, không tách thành 5 quy trình. AEO, GEO, AIO trùng nhau phần lớn, và Google nói tối ưu cho AI vẫn là SEO. Bảng đối chiếu 25 mục với các giai đoạn nằm trong `SKILL.md`, mục "Năm nhánh".
+- **Đã có:** SEO kỹ thuật, on-page, thẩm quyền chủ đề, câu hỏi thường gặp, trích dẫn cho AI, ý định tìm kiếm.
+- **Thêm vào quy trình:** đo tốc độ trang bằng PageSpeed Insights mỗi tháng (`references/do-luong.md`, mục 4).
+- **Chờ người dùng:** `sameAs` cho tác giả / thương hiệu (cần trang hồ sơ công khai), công cụ thống kê người đọc (cần quyết về quyền riêng tư).
+- **SXO qua cách viết** (người dùng dặn cùng ngày, AGENTS.md mục "Giọng viết và góc nhìn người đọc"):
+  - viết bằng giọng của người đã học và hiểu, không kể "tác giả X nói", không trích nguyên văn câu tiếng Anh;
+  - chỗ trỏ "xem mục … bên dưới" thành liên kết bấm nhảy tới mục (`[[#Tên mục]]`);
+  - trang công khai không nói kho còn thiếu bài: liên kết tới bài chưa có chỉ hiện tên, ẩn "Câu hỏi còn mở", ẩn số bài còn thiếu (chương trình tự làm).
+- **Sửa `../research/references/geo.md`:** bỏ mẹo "trích ngắn nguyên văn tài liệu gốc". Bài GEO 2024 thấy câu trích giúp được AI nhắc tới nhiều hơn, nhưng người dùng muốn giọng của kho. Theo nguyên tắc 1, cách trình bày theo ý người dùng đứng trên mẹo GEO, miễn không mất nguồn: chỗ dẫn `[n]` vẫn giữ.
+
 ## 2026-11-29 — Bản 1.4: chỉ phân tích kỹ thuật, bỏ câu hỏi về thị trường và pháp lý
 
 **Người dùng dặn:** phân tích vàng, cổ phiếu hay crypto đều là đọc biểu đồ nến; không quan tâm đặc điểm từng thị trường (ngày nghỉ, giờ mở, đóng cửa); bỏ hẳn pháp lý Việt Nam; tập trung phân tích kỹ thuật và ưu tiên tài liệu quốc tế.

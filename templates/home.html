@@ -8,7 +8,7 @@
     <input type="search" name="q" placeholder="Tìm khái niệm, số liệu, phương pháp… (gõ không dấu cũng được)" aria-label="Tìm trong kho tri thức" />
   </form>
   <p class="stat-line">
-    {{ stats.notes }} ghi chú · {{ stats.verified }} đã kiểm chứng · {{ stats.articles }} bài viết · {{ stats.gaps }} mục còn thiếu ·
+    {{ stats.notes }} ghi chú · {{ stats.verified }} đã kiểm chứng · {{ stats.articles }} bài viết ·{% if editor %} {{ stats.gaps }} mục còn thiếu ·{% endif %}
     <a href="{{ url('ai/') }}">Kết nối AI agent →</a>
   </p>
 </section>

@@ -23,7 +23,11 @@ Bộ 5–10 câu hỏi chính, mỗi chủ đề đã đăng một câu, vd. "pr
 - Người dùng tự hỏi ChatGPT, Perplexity, Gemini, Google (chế độ AI), Copilot, rồi ghi lại 3 điều: có trích web không, trích trang nào, trích đúng hay sai.
 - Trích sai thì xem lại đoạn bị trích. Thường đó là đoạn không tự đứng được: mở bằng "Nó…", thiếu tên chủ thể, hoặc thiếu điều kiện.
 
-## 4. Ghi kết quả và chọn việc
+## 4. Tốc độ và trải nghiệm trang (SXO)
+
+Agent tự làm, không cần tài khoản: mở `https://pagespeed.web.dev/` (hoặc gọi `https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=<trang>&strategy=mobile`) cho trang chủ và 1–2 bài dài nhất. Ghi điểm hiệu năng trên điện thoại và ba chỉ số Core Web Vitals (LCP, INP, CLS). Chỉ sửa khi có chỉ số ở mức "kém"; web tĩnh thường đạt sẵn.
+
+## 5. Ghi kết quả và chọn việc
 
 Thêm một mục vào `trang-thai.md` theo mẫu:
 
@@ -32,6 +36,7 @@ Thêm một mục vào `trang-thai.md` theo mẫu:
 - Google: X trang đã lập chỉ mục, Y lượt hiển thị, Z lượt nhấp; truy vấn nổi bật: …
 - Bing: … ; AI Performance: …
 - AI trích web: k/n câu hỏi (đúng/sai: …)
+- Tốc độ (điện thoại): điểm …; LCP …, INP …, CLS …
 - Việc tháng sau (1–3 việc): …
 ```
 

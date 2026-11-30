@@ -4,7 +4,10 @@
 use crate::articles::{intent_label, Article, INTENTS};
 use crate::kb::{level_name, Kb, Level, Note};
 use crate::project::Loaded;
-use crate::render::{citation_uses, extract_exercises, exercises_id, extract_faq, extract_headings, merge_locs, render_html, to_portable_markdown, LinkTarget};
+use crate::render::{
+    citation_uses, extract_exercises, exercises_id, extract_faq, extract_headings, merge_locs, render_html, strip_editor_sections, to_portable_markdown,
+    LinkTarget,
+};
 use crate::schema::{self, credibility_info, source_kind_label, status_info, type_label, NOTE_TYPES, STATUSES};
 use crate::seo;
 use crate::text::{format_date, markdown_to_plain, slugify, strip_diacritics, today, vi_cmp};
@@ -158,6 +161,8 @@ impl Site {
         env.add_function("url", move |p: Option<String>| -> String { format!("{}/{}", b, p.unwrap_or_default().trim_start_matches('/')) });
         env.add_global("site", minijinja::Value::from_serialize(&data.config));
         env.add_global("dev", dev);
+        // Chế độ biên tập (Bàn làm việc, Khu duyệt bài): hiện cả chỗ kho còn thiếu bài. Trang công khai thì không.
+        env.add_global("editor", dev);
         let pending = data.kb.inbox_idx.len() + data.articles.drafts().len();
         env.add_global("pending", pending);
         Site { data, base, site_url: site_url.map(|s| s.trim_end_matches('/').to_string()), dev, review: None, env, today: today() }
@@ -167,6 +172,7 @@ impl Site {
     /// trang nào cũng noindex, nút duyệt mở issue GitHub (xem .github/workflows/duyet.yml).
     pub fn into_review(mut self, review: Review) -> Site {
         self.env.add_global("review", true);
+        self.env.add_global("editor", true);
         self.env.add_global("review_pending", self.pending_count());
         self.review = Some(review);
         self
@@ -315,7 +321,9 @@ impl Site {
             }
             None
         };
-        render_html(md, &resolve, &|t| self.gap_href(t))
+        // Trang công khai: liên kết tới bài chưa có chỉ hiện tên, để người đọc tự tìm hiểu nếu muốn.
+        let editor = self.dev || self.review.is_some();
+        render_html(md, &resolve, &|t| editor.then(|| self.gap_href(t)))
     }
 
     /// HTML của bài trên web: nội dung + hình minh hoạ trong `minh-hoa/<slug>.md` (nếu có).
@@ -607,11 +615,15 @@ impl Site {
                 }
                 if count > 0 {
                     parts.push(format!("{count} bài"));
+                } else if all > 0 && !with_drafts && l.level != Some(1) {
+                    // Trang công khai: bài con chưa đăng thì người đọc chỉ có phần viết trong bài chủ đề.
+                    parts.push("Ngay trong bài này".into());
                 }
-                if all > count {
+                // Người dùng dặn (2026-11-30): người đọc không cần biết kho còn thiếu bài nào — chỉ hiện khi biên tập.
+                if all > count && with_drafts {
                     parts.push(format!("{} bài còn thiếu", all - count));
                 }
-                json!({"num": k + 1, "title": l.heading, "id": l.id, "status": parts.join(" · "), "empty": all > 0 && count == 0})
+                json!({"num": k + 1, "title": l.heading, "id": l.id, "status": parts.join(" · "), "empty": with_drafts && all > 0 && count == 0})
             })
             .collect();
         // Mỗi nguồn: được dẫn ở những mục nào, những trang nào (như "hướng dẫn nguồn" của NotebookLM).
@@ -635,7 +647,10 @@ impl Site {
             })
             .collect();
         let articles: Vec<Json> = if note.inbox { vec![] } else { self.data.articles.for_note(&note.slug).iter().map(|a| self.article_card(a)).collect() };
-        let headings = extract_headings(&note.body);
+        // "Câu hỏi còn mở" là ghi chú cho người biên tập và AI agent (còn trong bản .md, llms-full.txt):
+        // trang công khai không hiện, vì người đọc không cần biết kho chưa đọc được gì.
+        let body = if with_drafts { note.body.clone() } else { strip_editor_sections(&note.body) };
+        let headings = extract_headings(&body);
 
         let mut lds = vec![
             json!({
@@ -672,8 +687,8 @@ impl Site {
                 "inbox": note.inbox, "status": note.status, "md_url": self.url(&format!("notes/{}.md", note.slug)),
             },
             "original": original.map(|o| self.link(o)),
-            "crumbs": crumbs, "html": self.page_html(&note.slug, &note.body, false),
-            "toc": if headings.len() >= 3 { self.toc(&note.body) } else { vec![] },
+            "crumbs": crumbs, "html": self.page_html(&note.slug, &body, false),
+            "toc": if headings.len() >= 3 { self.toc(&body) } else { vec![] },
             "sources": sources, "parent": parent.map(|p| self.link(p)), "lesson_nav": lesson_nav,
             "place": place.as_ref().map(|p| json!({"topic": self.link(p.topic), "index": p.index, "total": p.total,
                 "stage": p.stage.map(|(k, l)| json!({"num": k, "title": l.heading, "id": l.id}))})),
@@ -682,7 +697,7 @@ impl Site {
             "exercises": extract_exercises(&note.body).len(), "exercises_id": exercises_id(&note.body),
             "backlinks": backlinks.iter().map(|n| self.link(n)).collect::<Vec<_>>(),
             "outgoing": outgoing.iter().map(|n| self.link(n)).collect::<Vec<_>>(),
-            "broken": note.broken_links.iter().map(|b| json!({"name": b, "href": self.gap_href(b)})).collect::<Vec<_>>(),
+            "broken": if with_drafts { note.broken_links.iter().map(|b| json!({"name": b, "href": self.gap_href(b)})).collect::<Vec<_>>() } else { vec![] },
             "related": related.iter().take(5).map(|(_, n)| self.link(n)).collect::<Vec<_>>(),
             "articles": articles,
             "graph": if note.links.is_empty() && note.backlinks.is_empty() { Json::Null } else { json!(self.graph_data(Some(&note.slug))) },
@@ -848,6 +863,7 @@ impl Site {
 
     fn hub(&self) -> String {
         let kb = self.kb();
+        let editor = self.dev || self.review.is_some();
         let mut topics = kb.by_type("topic");
         topics.sort_by(|a, b| vi_cmp(&a.title, &b.title));
         let pillars: Vec<Json> = topics
@@ -863,7 +879,7 @@ impl Site {
                     .collect();
                 json!({"index": i + 1, "index_pad": format!("{:02}", i + 1), "slug": t.slug, "title": t.title, "summary": t.summary,
                     "url": self.note_url(&t.slug), "count": children.len(), "groups": groups,
-                    "broken": t.broken_links.iter().map(|b| json!({"name": b, "href": self.gap_href(b)})).collect::<Vec<_>>()})
+                    "broken": if editor { t.broken_links.iter().map(|b| json!({"name": b, "href": self.gap_href(b)})).collect::<Vec<_>>() } else { vec![] }})
             })
             .collect();
         let covered: HashSet<&str> = topics.iter().flat_map(|t| std::iter::once(t.slug.as_str()).chain(t.links.iter().map(|s| s.as_str()))).collect();
@@ -1492,6 +1508,52 @@ mod tests {
         assert!(!b.contains("Hiểu"));
         let sach = String::from_utf8(site.render("duyet/notes/sach/").unwrap().body).unwrap();
         assert!(sach.contains("Hết lộ trình"));
+    }
+
+    /// Người dùng dặn (2026-11-30): đứng ở chỗ người đọc — trang công khai không nói kho còn thiếu gì,
+    /// chỗ trỏ trong bài là liên kết bấm được. Khu duyệt bài vẫn hiện đủ cho người biên tập.
+    #[test]
+    fn trang_cong_khai_khong_noi_cho_thieu() {
+        let raw = |kind: &str, title: &str, status: &str, body: &str| {
+            format!("---\ntitle: {title}\ntype: {kind}\nsummary: Mẫu.\nstatus: {status}\ncreated: 2026-01-01\n---\n{body}\n")
+        };
+        let topic = "PA là cách đọc giá. Kết hợp với [[chi-bao|chỉ báo]] để bù [[#Điểm yếu]].\n\n## Lộ trình học\n\n\
+            ### Đọc giá thế nào\n<!-- cấp 2 · Hiểu -->\n\nGiải thích ngắn.\n\n- [[chua-co]]: bài sẽ viết.\n\n\
+            ## Điểm yếu\n\nX.\n\n## Câu hỏi còn mở\n\n- Chưa đọc được sách gốc của Y.\n\n## Liên quan\n\n- [[chua-co]]\n";
+        let files = |status: &str, dir: &str| {
+            vec![FileEntry { path: format!("knowledge/{dir}/pa.md"), raw: raw("topic", "PA", status, topic) }]
+        };
+        let public_kb = Kb::build(&files("verified", "topics"), false);
+        let articles = Articles::build(&[], &public_kb, false);
+        let public = Site::new(Loaded { config: Config::default(), config_error: None, kb: public_kb, articles, figures: Default::default() }, "/Repo", None, false);
+        let page = String::from_utf8(public.render("notes/pa/").unwrap().body).unwrap();
+        assert!(page.contains("<a class=\"wikilink wikilink--section\" href=\"#diem-yeu\">Điểm yếu</a>"), "{page}");
+        assert!(page.contains("Kết hợp với chỉ báo"), "{page}");
+        assert!(!page.contains("wikilink--broken") && !page.contains("còn thiếu") && !page.contains("Cần nghiên cứu thêm"), "{page}");
+        assert!(!page.contains("Câu hỏi còn mở") && !page.contains("Chưa đọc được sách gốc"), "{page}");
+        assert!(page.contains("Ngay trong bài này") && page.contains("<h2 id=\"lien-quan\">"), "{page}");
+        let hub = String::from_utf8(public.render("kien-thuc/").unwrap().body).unwrap();
+        assert!(!hub.contains("Còn thiếu") && !hub.contains("Tri thức còn thiếu"), "{hub}");
+        let home = String::from_utf8(public.render("").unwrap().body).unwrap();
+        assert!(!home.contains("mục còn thiếu"));
+        // Bản cho AI agent vẫn giữ "Câu hỏi còn mở" (để không nói quá điều kho biết).
+        assert!(String::from_utf8(public.render("notes/pa.md").unwrap().body).unwrap().contains("Câu hỏi còn mở"));
+
+        let draft_kb = Kb::build(&files("draft", "_inbox"), true);
+        let articles = Articles::build(&[], &draft_kb, true);
+        let review = Site::new(Loaded { config: Config::default(), config_error: None, kb: draft_kb, articles, figures: Default::default() }, "/Repo", None, false)
+            .into_review(Review { repo: None, branch: None });
+        let page = String::from_utf8(review.render("duyet/notes/pa/").unwrap().body).unwrap();
+        assert!(page.contains("wikilink--broken") && page.contains("Câu hỏi còn mở") && page.contains("Cần nghiên cứu thêm"), "{page}");
+
+        // ./sb check nhắc câu nói với người đọc là kho còn thiếu, và chỗ trỏ "xem mục … bên dưới".
+        let body = "Định nghĩa.\n\n## A\n\nKho chưa có bài riêng về chỉ báo. Xem mục Điểm yếu bên dưới. Sai [[#Không có]].\n\n## Câu hỏi còn mở\n\n- Chưa có bài về Z.\n";
+        let kb = Kb::build(&[FileEntry { path: "knowledge/_inbox/x.md".into(), raw: raw("concept", "X", "draft", body) }], true);
+        let warns: Vec<&str> = kb.issues.iter().map(|i| i.message.as_str()).collect();
+        assert!(warns.iter().any(|m| m.contains("nói với người đọc là kho còn thiếu") && m.contains("chưa có bài riêng")), "{warns:?}");
+        assert!(!warns.iter().any(|m| m.contains("về Z")), "{warns:?}");
+        assert!(warns.iter().any(|m| m.contains("Xem mục Điểm yếu bên dưới") && m.contains("[[#Tên mục]]")), "{warns:?}");
+        assert!(warns.iter().any(|m| m.contains("[[#Không có]] không khớp")), "{warns:?}");
     }
 
     #[test]

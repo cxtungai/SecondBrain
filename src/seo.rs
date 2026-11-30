@@ -7,6 +7,8 @@ use crate::render::{all_headings, extract_faq, extract_headings};
 use crate::text::{keyword_core, markdown_to_plain, normalize_for_search, slugify};
 use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
 use serde::Serialize;
+use regex::Regex;
+use std::sync::LazyLock;
 
 // ---------- Cấu trúc bài cho GEO ----------
 //
@@ -176,6 +178,21 @@ fn h(out: &mut Vec<Hint>, ok: bool, label: String, tip: &str) {
     out.push(Hint { ok, label, tip: tip.to_string() });
 }
 
+static AUTHOR_VOICE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(concat!(
+        // Tên người viết hoa chữ đầu; bỏ qua tên viết tắt của tổ chức (SEC, CMT) — văn bản chính thức thì nói "theo SEC" là đúng.
+        r#"(?:^|[\s(])[Tt]heo (?:ông|bà|[A-ZĐ]\p{Ll}+)\b"#,
+        r#"|\b[A-ZĐ]\p{Ll}+ (?:viết|cho rằng|nhấn mạnh|thừa nhận|khuyên|gọi đây là)\b"#,
+        r#"|["“][A-Za-z][A-Za-z',;:\- ]{25,}["”]"#,
+    ))
+    .unwrap()
+});
+
+/// Số chỗ kể lại tác giả ("Theo Brooks, …", "Wyckoff viết …", câu trích tiếng Anh) — gợi ý viết bằng giọng của kho.
+fn author_voice_count(markdown: &str) -> usize {
+    AUTHOR_VOICE.find_iter(&crate::text::map_outside_code(markdown, |t| t.to_string())).count()
+}
+
 fn first_paragraph(markdown: &str) -> String {
     let cleaned = regex::Regex::new(r"(?s)<!--.*?-->").unwrap().replace_all(markdown, "").to_string();
     for (ev, range) in Parser::new(&cleaned).into_offset_iter() {
@@ -250,10 +267,12 @@ pub fn note_hints(note: &Note, today: &str) -> Vec<Hint> {
         h(&mut out, steps, if steps { "Có các bước đánh số hoặc bảng".into() } else { "Chưa có bước đánh số hoặc bảng".into() },
             "Phương pháp / quy trình nên có danh sách bước đánh số hoặc bảng — người đọc làm theo được, AI trích chính xác hơn.");
     }
-    if note.kind != "topic" && note.sources.iter().any(|x| x.credibility.is_some_and(|c| c >= 4)) {
-        let quoted = s.blockquote || regex::Regex::new(r"“[^”]{40,}”").unwrap().is_match(&note.body);
-        h(&mut out, quoted, if quoted { "Có trích nguyên văn tài liệu gốc".into() } else { "Chưa trích nguyên văn tài liệu gốc".into() },
-            "Một câu trích ngắn, đúng nguyên văn (kèm số trang) từ tài liệu gốc giúp người đọc và AI tin hơn. Giữ ngắn, không dịch sai ý, không trích để trang trí.");
+    // Người dùng dặn (2026-11-30): viết bằng giọng của người đã học, không kể "tác giả X nói", không trích
+    // nguyên văn câu trong sách. Ghi chú source (bản đồ một cuốn sách) thì "ai nói gì" chính là nội dung.
+    if note.kind != "source" {
+        let told = author_voice_count(&crate::render::strip_editor_sections(&note.body));
+        h(&mut out, told <= 3, if told <= 3 { "Viết bằng giọng của kho".into() } else { format!("Còn {told} chỗ kể lại tác giả (\"Theo X\", \"X viết\", câu trích tiếng Anh)") },
+            "Viết như người đã học rồi tự giảng lại: nói thẳng điều đã hiểu, giữ (Nguồn [n]) để người đọc bấm xem. Chỉ nêu tên người khi nói nguồn gốc phương pháp, khi các trường phái nói khác nhau, hay để người đọc tự tìm đọc thêm (AGENTS.md, mục \"Giọng viết và góc nhìn người đọc\").");
     }
     h(&mut out, !note.backlinks.is_empty(), format!("{} ghi chú liên kết tới", note.backlinks.len()), "Trang không có liên kết nội bộ trỏ tới khó được Google tìm thấy — thêm vào ghi chú chủ đề hoặc mục Liên quan.");
     h(&mut out, note.word_count >= 150, format!("{} từ", note.word_count), "Nội dung mỏng (< 150 từ) — bổ sung giải thích, ví dụ, giới hạn.");
@@ -341,6 +360,9 @@ mod tests {
         let md = "Mở bài nêu ý chính.\n\n## Định nghĩa\n\nMô hình búa là nến có bóng dưới dài.\n\n## Cách dùng\n\nTuy nhiên cần chờ xác nhận.\n\n## Các bước\n\n1. Một\n2. Hai\n\n#### Nhảy cấp\n\n> Trích nguyên văn.\n\n## Câu hỏi thường gặp\n\nNó không tính.\n";
         let s = analyze(md);
         assert!(s.lead && s.ordered_list && s.blockquote && !s.table);
+        // Giọng của kho: đếm chỗ kể lại tác giả, không đếm câu viết thẳng hay tên trong nguồn gốc phương pháp.
+        assert_eq!(author_voice_count("Theo Brooks, xu hướng có quán tính. Wyckoff viết rằng giá phản ánh. \"The trend is the main factor here\"."), 3);
+        assert_eq!(author_voice_count("Xu hướng có quán tính (Nguồn [1]). Wyckoff xây phương pháp này năm 1910; đi theo xu hướng."), 0);
         assert_eq!(s.heading_skip.as_deref(), Some("Nhảy cấp"));
         // "Các bước" mở đầu bằng danh sách, "Câu hỏi thường gặp" bỏ qua -> xét 2 mục, 1 mục chưa tự đứng được.
         assert_eq!(self_contained(&s), (1, 2, Some("Cách dùng".to_string())));

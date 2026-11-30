@@ -10,7 +10,9 @@ updated: {{date}}
 
 <!-- Ghi chú chủ đề là trang giới thiệu và bản đồ nội dung: dẫn người đọc qua các chặng của "Lộ trình học".
      Web tự đọc mục này: thứ tự đọc, "Bài 3/8 trong lộ trình …", nút bài trước / bài tiếp,
-     thẻ lộ trình ở đầu trang (chỉ các chặng có trong mục này). -->
+     thẻ lộ trình ở đầu trang (chỉ các chặng có trong mục này).
+     Giọng viết (người dùng dặn 2026-11-30): như người đã học rồi tự giảng lại — không "Theo X, …", không trích nguyên văn câu trong sách;
+     chỗ trỏ trong bài viết [[#Tên mục]]; không nói với người đọc là kho còn thiếu bài (việc cần làm ghi ở "Câu hỏi còn mở"). -->
 
 ## Tổng quan
 <!-- X là gì, bắt nguồn từ đâu, nguyên lý cốt lõi, gồm những phần nào. Câu định nghĩa dẫn tài liệu gốc.
@@ -49,7 +51,7 @@ updated: {{date}}
 <!-- Ghi chú source: bản đồ sách / tài liệu gốc để tra cứu. -->
 
 ## Câu hỏi còn mở
-<!-- Những gì chưa có trong kho — AI agent sẽ biết đây là khoảng trống. -->
+<!-- Cho người biên tập và AI agent: những gì chưa có trong kho, sách chưa đọc được. Trang công khai tự ẩn mục này. -->
 
 ## Câu hỏi thường gặp
 

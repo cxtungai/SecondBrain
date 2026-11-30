@@ -25,7 +25,7 @@ updated: {{date}}
 ## Ý chính
 -
 
-## Trích dẫn đáng chú ý
-<!-- > "Nguyên văn trích dẫn" — kèm số trang/phút nếu có. -->
+## Ý đáng chú ý
+<!-- Diễn đạt lại sát nghĩa bằng tiếng Việt, kèm số trang/phút; không chép nguyên văn câu trong sách (người dùng dặn 2026-11-30). -->
 
 ## Ghi chú được tạo từ nguồn này

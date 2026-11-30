@@ -55,6 +55,6 @@
   {% if tags %}
   <div class="tag-cloud" style="margin-top:1.25rem">{% for t in tags %}<a class="tag" href="{{ t.url }}">#{{ t.name }}<small>{{ t.count }}</small></a>{% endfor %}</div>
   {% endif %}
-  <p class="stat-line"><a href="{{ url('gaps/') }}">Tri thức còn thiếu ({{ gaps }}) →</a></p>
+  {% if editor %}<p class="stat-line"><a href="{{ url('gaps/') }}">Tri thức còn thiếu ({{ gaps }}) →</a></p>{% endif %}
 </section>
 {% endblock %}

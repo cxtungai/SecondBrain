@@ -414,7 +414,7 @@ fn preview_html(site: &Site, body: &str, with_articles: bool) -> String {
         }
         None
     };
-    render_html(body, &resolve, &|t| format!("/gaps/#{}", slugify(t)))
+    render_html(body, &resolve, &|t| Some(format!("/gaps/#{}", slugify(t))))
 }
 
 // ---------- API ----------

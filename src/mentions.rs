@@ -1,7 +1,7 @@
 //! "Nhắc tên chưa liên kết": ghi chú A nhắc tên/alias của ghi chú B nhưng chưa có [[B]].
 
 use crate::kb::Note;
-use crate::text::{fold_char, WIKILINK};
+use crate::text::{fold_char, SECTION_LINK, WIKILINK};
 use regex::Regex;
 use serde::Serialize;
 use std::sync::LazyLock;
@@ -59,6 +59,7 @@ fn searchable_text(body: &str) -> Vec<char> {
     let s = blank(&INLINE_CODE, &s);
     let s = blank(&COMMENT, &s);
     let s = blank(&WIKILINK, &s);
+    let s = blank(&SECTION_LINK, &s);
     let s = blank(&MD_LINK, &s);
     s.chars().collect()
 }

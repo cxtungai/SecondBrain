@@ -73,6 +73,11 @@ pub fn keyword_core(input: &str) -> String {
 pub static WIKILINK: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"\[\[([^\[\]|#\n]+)(?:#([^\[\]|\n]+))?(?:\|([^\[\]\n]+))?\]\]").unwrap());
 
+/// Liên kết tới một mục trong chính bài: `[[#Tiêu đề mục]]` hoặc `[[#Tiêu đề mục|chữ hiện ra]]`.
+/// Thay cho câu "xem mục … bên dưới": người đọc bấm vào là nhảy tới mục đó. Nhóm 1 = mục, 2 = nhãn.
+pub static SECTION_LINK: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\[\[#([^\[\]|\n]+)(?:\|([^\[\]\n]+))?\]\]").unwrap());
+
 static CODE_OR_COMMENT: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r"(?m)(^```[\s\S]*?^```[^\n]*$|^~~~[\s\S]*?^~~~[^\n]*$|`[^`\n]+`|<!--[\s\S]*?-->)").unwrap()
 });
@@ -128,6 +133,7 @@ pub fn markdown_to_plain(markdown: &str) -> String {
     let s = WIKILINK.replace_all(&s, |c: &regex::Captures| {
         c.get(3).map(|m| m.as_str()).unwrap_or(&c[1]).to_string()
     });
+    let s = SECTION_LINK.replace_all(&s, |c: &regex::Captures| c.get(2).map(|m| m.as_str()).unwrap_or(&c[1]).to_string());
     let s = RE_IMG.replace_all(&s, "$1");
     let s = RE_LINK.replace_all(&s, "$1");
     let s = RE_TAG.replace_all(&s, " ");

@@ -41,6 +41,36 @@ Tham số: **$ARGUMENTS**
 
 Giai đoạn 1 và 3 là phần nền, phải xong trước. Giai đoạn 4–6 mới quyết định thứ hạng và việc được AI trích dẫn.
 
+## Năm nhánh "SEO hiện đại" và chỗ của chúng trong quy trình
+
+Người dùng đưa sơ đồ "Modern SEO Cluster" (2026-11-30) chia SEO thành 5 nhánh: **SEO** (công cụ tìm kiếm), **AEO** (công cụ trả lời), **GEO** (AI tạo sinh), **AIO** (tối ưu cho AI), **SXO** (trải nghiệm tìm kiếm). Đánh giá của agent:
+
+- **Dùng làm danh sách kiểm, không làm thành 5 quy trình riêng.** AEO, GEO và AIO chồng lên nhau gần hết (AI Overview nằm ở cả AEO lẫn AIO). Google nói tối ưu cho AI của Google vẫn là SEO, không cần viết riêng cho AI (`../research/references/geo.md`). Tách riêng sẽ dễ dẫn tới viết bản riêng cho máy, trái nguyên tắc 1.
+- **Nhánh đáng chú ý nhất với trang tri thức là SXO:** người đọc ở lại, đọc tiếp, quay lại. Cái này đến từ cách viết đứng ở chỗ người đọc (AGENTS.md, mục "Giọng viết và góc nhìn người đọc"), không từ mẹo kỹ thuật.
+
+| Nhánh | Mục trong sơ đồ | Ở đâu trong quy trình | Tình trạng |
+| --- | --- | --- | --- |
+| SEO | Technical SEO | Giai đoạn 1, 3 | ✅ chương trình tự làm, `kiem-tra-web.mjs` |
+| | On-Page SEO | `./sb seo`, `seo-article` | ✅ |
+| | Topical Authority | ghi chú chủ đề + Lộ trình học + liên kết nội bộ | ✅ |
+| | Entity & Semantic SEO | JSON-LD (Organization, Article, DefinedTermSet), từ điển, alias | ⏳ thiếu `sameAs` cho tác giả / thương hiệu: cần người dùng cho biết trang hồ sơ công khai (nếu muốn) |
+| | Off-Page SEO | Giai đoạn 5 | ⬜ chờ có bài đã duyệt |
+| AEO | Featured Snippets, Question-Based Content | câu đầu trả lời thẳng, mỗi mục mở bằng câu tự đứng được (`geo.md`) | ✅ |
+| | FAQ Optimization | "Câu hỏi thường gặp" theo câu người đọc thật sự tìm (Giai đoạn 4) | ✅ Google chỉ còn hiện kết quả FAQ đặc biệt cho trang chính phủ, y tế (ghi chú `du-lieu-co-cau-truc`); dữ liệu FAQ vẫn giúp máy đọc đúng |
+| | Voice Search SEO | không làm riêng: câu trả lời ngắn, tự đứng được đã đủ | — |
+| | AI Overview Optimization | giống SEO; bật Search generative AI (Giai đoạn 2) | ✅ |
+| GEO | AI Citations, Entity Signals | nguồn có điểm uy tín, `llms.txt`, `knowledge.json` | ✅ |
+| | LLM Visibility, AI Recommendations | hỏi lại các AI mỗi tháng (Giai đoạn 6) | ⬜ chưa tới kỳ đo |
+| | Brand Mentions | Giai đoạn 5; không tạo nhắc tới giả | ⬜ |
+| AIO | AI Search Visibility, AI Mode, AI Overview | trùng GEO và AEO ở trên | — |
+| | AI Search Analytics | báo cáo AI của Search Console và Bing (Giai đoạn 6) | ⬜ chưa tới kỳ đo |
+| | AI Content Optimization | trùng `geo.md`; không viết bản riêng cho AI | ✅ |
+| SXO | Search Intent | `intent` của bài SEO; tra câu hỏi người đọc trước khi viết | ✅ |
+| | UX & Page Experience | web tĩnh, nhẹ, đọc được trên điện thoại | ⏳ thêm đo tốc độ trang (PageSpeed Insights) vào Giai đoạn 6 |
+| | Content Experience | lộ trình học, bài trước / bài tiếp, bài tập, chỗ dẫn nguồn bấm xem tại chỗ, chỗ trỏ trong bài bấm nhảy tới mục; viết giọng của người đã học, không kể "tác giả nói"; không nói với người đọc là kho còn thiếu bài | ✅ (2026-11-30) |
+| | CRO | trang tri thức không bán gì: "chuyển đổi" là đọc tiếp bài kế, theo hết lộ trình | ✅ qua nút bài tiếp |
+| | Engagement & Retention | chưa đo được: GitHub Pages không có số liệu người đọc. Muốn đo phải thêm công cụ thống kê, cần người dùng quyết (quyền riêng tư, thông báo cookie) | ⬜ chờ người dùng |
+
 ## Giai đoạn 0 — Dựng trang tri thức mới từ Second Brain
 
 1. **Tạo repo mới** từ repo Second Brain. Có hai cách: trên GitHub bấm **Use this template** (repo gốc phải bật "Template repository" trong Settings), hoặc nhờ agent sao chép. Repo phải public, vì GitHub Pages với repo private cần gói trả phí.

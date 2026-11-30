@@ -155,7 +155,7 @@ mod tests {
         assert!(figs.issues.iter().any(|i| i.message.contains("không tìm thấy mục \"Không có\"")));
         assert!(figs.issues.iter().any(|i| i.level == Level::Error && i.message.contains("4 số")));
         let html = "<p>Nến là gì.</p>\n<h2 id=\"cau-tao\">Cấu tạo</h2>\n<p>Thân và bóng.</p>\n<h3 id=\"chi-tiet\">Chi tiết</h3>\n<p>X.</p>\n<h2 id=\"khac\">Khác</h2>\n<p>Y.</p>\n";
-        let out = insert(html, figs.for_slug("nen").unwrap(), &|md| crate::render::render_html(md, &|_, _| None, &|t| t.to_string()));
+        let out = insert(html, figs.for_slug("nen").unwrap(), &|md| crate::render::render_html(md, &|_, _| None, &|t| Some(t.to_string())));
         let (fig_at, sub_at, next_at) = (out.find("hinh-nen").unwrap(), out.find("id=\"chi-tiet\"").unwrap(), out.find("id=\"khac\"").unwrap());
         // Hình nằm cuối mục "Cấu tạo" (sau cả mục con), trước mục kế tiếp cùng cấp.
         assert!(sub_at < fig_at && fig_at < next_at);
@@ -176,7 +176,7 @@ mod tests {
         };
         let figs = Figures::build(&[fig], &kb, &articles);
         assert!(figs.issues.is_empty(), "{:?}", figs.issues.iter().map(|i| &i.message).collect::<Vec<_>>());
-        let render = |md: &str| crate::render::render_html(md, &|_, _| None, &|t| t.to_string());
+        let render = |md: &str| crate::render::render_html(md, &|_, _| None, &|t| Some(t.to_string()));
         let out = insert(&render(body), figs.for_slug("nen").unwrap(), &render);
         let at = |s: &str| out.find(s).unwrap_or_else(|| panic!("thiếu {s}: {out}"));
         // Hình của câu 1 nằm giữa đề và đáp án ẩn; hình của cả mục nằm cuối mục, sau câu 2.
