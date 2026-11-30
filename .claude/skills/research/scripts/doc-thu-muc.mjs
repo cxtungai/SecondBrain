@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 const args = process.argv.slice(2);
 const tuIdx = args.indexOf('--tu');
 const since = tuIdx >= 0 ? new Date(args[tuIdx + 1]).getTime() : 0;
-const [src, out] = args.filter((a, i) => a !== '--tu' && i !== tuIdx + 1);
+const [src, out] = args.filter((a, i) => tuIdx < 0 || (i !== tuIdx && i !== tuIdx + 1));
 if (!src || !out) { console.error('Dùng: node doc-thu-muc.mjs <thư mục nguồn> <thư mục ra> [--tu <ISO>]'); process.exit(1); }
 const docPdf = path.join(path.dirname(fileURLToPath(import.meta.url)), 'doc-pdf.mjs');
 fs.mkdirSync(out, { recursive: true });
