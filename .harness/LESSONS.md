@@ -78,3 +78,11 @@ Mỗi mục: lỗi gặp phải → nguyên nhân gốc → cách sửa → bằ
 - **Số trang trong bản txt của Hamilton:** dòng tiêu đề trang ("SECONDARY SWINGS 143", "144 THE STOCK MARKET BAROMETER") đứng ở đầu trang, nên chữ đứng trước dòng "144 …" thuộc trang 143. Bài Xu hướng giá từng ghi câu ở tr. 143 thành tr. 144; đã sửa.
 - **Git Bash đổi đường dẫn:** `BASE_PATH=/SecondBrain ./sb build` thành `C:/Program Files/Git/SecondBrain`. Thêm `MSYS_NO_PATHCONV=1` thì `--out /c/Users/…` lại thành `C:/c/Users/…` (lần này tạo nhầm thư mục `C:\c`; lệnh xoá bị chặn, để người dùng tự xoá). Cách đúng: `MSYS_NO_PATHCONV=1 BASE_PATH=/SecondBrain ./sb build --out 'C:/Users/…'`, hoặc chạy trong PowerShell.
 - **Bằng chứng:** `./sb check --inbox --verbose` 0 lỗi, 0 cảnh báo; bản dựng thử có 30 liên kết `[[#…]]` và 22 liên kết `[[slug#…]]` trên 6 trang đều có đích; hình nến mới không có nhãn đè nhau, trang không tràn ngang ở khổ 375 px.
+
+## 2026-11-30 — Lấy tài liệu từ nhóm Telegram
+
+- **Việc:** người dùng nhờ vào một link nhóm Telegram kín để lấy tài liệu. Link đó trỏ tới cả một chủ đề (khoảng 90 tệp), không phải một tin nhắn.
+- **Lỗi:** khi agent lướt danh sách tệp để ghi tên, Telegram Desktop tự tải khoảng 70 tệp (mọi tệp dưới giới hạn tự tải) vào `Downloads\Telegram Desktop` mà chưa hỏi người dùng. Đã báo lại cho người dùng.
+- **Cách tránh:** trước khi lướt danh sách tệp trong Telegram, hỏi người dùng hoặc nhờ họ tắt tự tải tệp. Cách mở link, cách chấm nguồn và quy tắc không dùng sách lậu: `.claude/skills/research/references/truy-cap-nguon.md`, mục "Tài liệu trong nhóm Telegram của người dùng".
+- **Không ghi link, mã nhóm hay tên nhóm kín vào repo** (repo công khai): lần đầu ghi bài học này có kèm link nhóm, lệnh đẩy lên bị chặn vì lộ thông tin riêng.
+- **Lần xin quyền đầu tiên bị tính là từ chối** vì người dùng không ở máy để bấm Allow; xin lại khi họ nói đã sẵn sàng thì được.
