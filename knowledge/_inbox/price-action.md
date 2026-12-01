@@ -141,8 +141,17 @@ sources:
     primary: true
     credibility_note: Bản đọc thử do chính tác giả đăng; dùng để nêu quan điểm của Volman về scalping, không làm căn cứ cho hiệu quả. Tóm tắt ở ghi chú sach-bob-volman.
     accessed: 2026-11-29
+  - title: "Japanese Candlestick Charting Techniques — bản lược dịch tiếng Việt \"Biểu đồ kỹ thuật hình nến Nhật Bản\""
+    author: Steve Nison (phần 1 do Lê Trung Dũng, Nguyễn Thanh Quế lược dịch; phần 2 do Lê Thu lược dịch)
+    publisher: New York Institute of Finance (bản gốc tiếng Anh); bản lược dịch không ghi nhà xuất bản
+    date: 1991
+    kind: book
+    credibility: 3
+    primary: true
+    credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, qua bản lược dịch tiếng Việt; dùng chương 4 (dùng tín hiệu đảo chiều theo xu hướng chính). Dẫn theo chương vì số trang khác bản gốc.
+    accessed: 2026-12-01
 created: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-01
 research:
   keyword: Price action
   date: 2026-11-25
@@ -181,10 +190,10 @@ Năm nguyên lý dưới đây là cách price action nhìn thị trường. Ch�
 | --- | --- | --- |
 | **Bối cảnh / cấu trúc** | Thị trường đang có xu hướng hay đi ngang? Khung lớn hơn nói gì? | [[xu-huong-gia]] |
 | **Vùng giá** | Giá đang ở đâu so với đỉnh, đáy cũ, cạnh của vùng đi ngang? | [[ho-tro-va-khang-cu]] |
-| **Tín hiệu** | Thanh nến gần nhất cho thấy bên nào thắng? | [[bieu-do-nen-nhat]], [[mau-hinh-nen]] |
+| **Tín hiệu** | Thanh nến gần nhất, hay mô hình giá vừa hoàn tất, cho thấy bên nào thắng? | [[bieu-do-nen-nhat]], [[mau-hinh-nen]], [[mau-hinh-gia-co-dien]] |
 | **Kế hoạch lệnh** | Vào ở đâu, dừng lỗ ở đâu, chốt lời ở đâu? | [[quy-trinh-giao-dich-price-action]] |
 
-**Bối cảnh trước, tín hiệu sau.** Một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh; phải xem nó trong bối cảnh các thanh trước đó (Nguồn [1]).
+**Bối cảnh trước, tín hiệu sau.** Một thanh đảo chiều đơn lẻ không đủ lý do vào lệnh; phải xem nó trong bối cảnh các thanh trước đó (Nguồn [1]). Tín hiệu đảo chiều chỉ dùng để mở lệnh mới khi nó cùng chiều xu hướng chính; ngược chiều thì nó chỉ là tín hiệu ngừng vào thêm theo chiều cũ (Nguồn [15], chương 4).
 
 ### Cách dùng tóm tắt
 
@@ -218,6 +227,7 @@ Các bài dưới đây giải thích từng thành phần mà price action đ�
 Các bài dưới đây đưa những thành phần đó vào một lệnh: nhận ra tín hiệu, chọn loại lệnh, vào lệnh, đặt dừng lỗ, tính khối lượng và quản lý lệnh.
 
 - [[mau-hinh-nen]]: các mô hình nến và cách đánh giá thanh tín hiệu.
+- [[mau-hinh-gia-co-dien]]: vai đầu vai, hai đỉnh, tam giác, cờ; cách đo mục tiêu giá và nhận ra phá vỡ giả.
 - [[cac-loai-lenh-giao-dich]]: lệnh thị trường, lệnh giới hạn, lệnh dừng; tên lệnh trên MetaTrader 5 và sàn crypto.
 - [[quy-trinh-giao-dich-price-action]]: các bước từ đọc bối cảnh tới quản lý lệnh.
 - [[quan-ly-rui-ro-giao-dich]]: quy tắc 2%, cách tính khối lượng lệnh, giới hạn một chuỗi lệnh thua.
@@ -246,7 +256,7 @@ Trước khi dùng bằng tiền thật, cần biết phương pháp gồm nhữ
 - **Khó làm trong thời gian thực.** Nhìn lại biểu đồ cũ thì thấy rõ điểm vào và ra; làm khi giá đang chạy thì khó hơn nhiều (Nguồn [1]).
 - **Chỉ thấy giá, không thấy ai đứng sau.** Một vùng đi ngang có thể là tích luỹ hay phân phối, và chưa biết là bên nào cho tới khi giá thoát ra (Nguồn [5]).
 - **Khó phân biệt điều chỉnh với đảo chiều.** Một nhịp điều chỉnh cấp 2 mạnh có thể trông giống hệt khởi đầu một xu thế chính mới (Nguồn [5], tr. 32, 143).
-- **Không cho mục tiêu giá.** Nến báo tín hiệu nhưng không cho biết giá sẽ đi tới đâu (Nguồn [8], tr. 26).
+- **Không cho mục tiêu giá.** Nến báo tín hiệu nhưng không cho biết giá sẽ đi tới đâu (Nguồn [8], tr. 26). Mô hình giá cổ điển có quy tắc đo, nhưng cũng chỉ là gợi ý với nhiều ngoại lệ ([[mau-hinh-gia-co-dien#Đo mục tiêu giá|quy tắc đo]]).
 - **Không phải hệ thống thắng chắc.** Lý thuyết Dow không phải hệ thống để thắng thị trường, và chiếc phong vũ biểu thị trường không hoàn hảo (Nguồn [5]). Vốn có thể bị hao mòn vì giao dịch quá nhiều hoặc phán đoán kém (Nguồn [6]).
 
 Mỗi điểm yếu ở đây là chỗ cần ghép thêm phương pháp khác: [[#Nên kết hợp price action với gì]].
@@ -295,7 +305,7 @@ Mỗi [[#Điểm yếu|điểm yếu]] ở chặng trước gợi ra một thứ
 | Chỉ thấy giá, không biết vùng đi ngang là gom hay xả | Khối lượng và chu kỳ Wyckoff | Khối lượng cho thấy hàng đang được hấp thụ hay bán ra, nên biết sớm hơn vùng đi ngang nghiêng về bên nào |
 | Khó phân biệt nhịp điều chỉnh với đảo chiều | Ba cấp xu thế của lý thuyết Dow, đọc thêm khối lượng kiểu Wyckoff | Vùng đi ngang cuối nhịp điều chỉnh cấp 2 là tái tích luỹ thì xu thế cấp 1 thường chạy tiếp; là xả hàng thì xu thế có thể đã đổi ([[ket-hop-price-action-voi-phuong-phap-khac#Ghép Wyckoff với lý thuyết Dow: xu thế cấp 2 là tích luỹ hay phân phối|cách ghép]]) |
 | Không biết đang ở đoạn nào của cả đợt lớn | Sóng Elliott | Đếm sóng cho biết giá đang ở nhịp đẩy hay nhịp điều chỉnh, gần đầu hay gần cuối đợt |
-| Nến không cho mục tiêu giá | Vùng giá cũ, độ rộng của vùng tích luỹ, các mốc của sóng | Có chỗ đặt chốt lời trước khi vào lệnh |
+| Nến không cho mục tiêu giá | Vùng giá cũ, độ rộng của vùng tích luỹ, quy tắc đo của mô hình giá cổ điển, các mốc của sóng | Có chỗ đặt chốt lời trước khi vào lệnh |
 | Khó biết thế nào là "đỉnh", "đáy" | Chỉ báo dao động (có trường phái bỏ hẳn) | Biết giá đã đi quá đà chưa |
 | Biết khi nào, chưa biết mua gì | Nền tảng doanh nghiệp, bối cảnh kinh tế | Chọn đúng thứ để mua, rồi dùng price action chọn lúc |
 
@@ -310,10 +320,10 @@ Bản đồ từng cuốn sách gốc: ý cốt lõi, quy tắc giữ đúng tê
 
 ## Câu hỏi còn mở
 
-- **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*); sách gốc của Nison phần mô hình nến và nửa sau về kết hợp nến với công cụ phương Tây; sách của Schabacker (1932) và Edwards & Magee (1948) về mẫu hình cổ điển.
-- **Chưa có bài riêng:** cách đọc khối lượng; chỉ báo kỹ thuật ([[chi-bao-ky-thuat]]); mẫu hình giá cổ điển ([[mau-hinh-gia-co-dien]]).
+- **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*); sách của Edwards & Magee (1948). Các sách này không có trong tài liệu người dùng gửi.
+- **Chưa có bài riêng:** cách đọc khối lượng; chỉ báo kỹ thuật ([[chi-bao-ky-thuat]]). Tài liệu cho hai bài này đã có (Dormeier, Coulling về khối lượng; Lim, Droke, Elder về chỉ báo), chờ viết; tài liệu gốc của từng chỉ báo (Wilder, Appel, Bollinger) vẫn phải tìm thêm.
 - **Sách nhiều người Việt tìm mà kho mới đọc một phần hoặc chưa đọc:** hai cuốn của Bob Volman mới đọc bản đọc thử; sách của Lance Beggs chưa đọc.
-- **SMC / ICT** (nhiều người tìm "price action và smc"): chưa viết. Người đặt ra các khái niệm ICT (Michael J. Huddleston) dạy qua video, trang của ông không có định nghĩa dạng văn bản. Các bài kiểm chứng order block, fair value gap tìm được (11/2026) đều là backtest của blog hoặc bên bán phần mềm, chưa có nghiên cứu bình duyệt.
+- **SMC / ICT** (nhiều người tìm "price action và smc"): chưa viết. Người đặt ra các khái niệm ICT (Michael J. Huddleston) dạy qua video, trang của ông không có định nghĩa dạng văn bản. Tài liệu người dùng gửi có một khoá SMC bán lẻ (uy tín 1), chỉ dùng được làm ý tưởng, không thay được tài liệu gốc. Các bài kiểm chứng order block, fair value gap tìm được (11/2026) đều là backtest của blog hoặc bên bán phần mềm, chưa có nghiên cứu bình duyệt.
 - **Đọc nhiều khung thời gian:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (tìm lại ngày 29/11/2026, không thấy bài gốc năm 1986 hay bản đọc thử chính thức của sách), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
 
 ## Câu hỏi thường gặp

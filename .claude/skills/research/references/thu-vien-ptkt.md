@@ -15,6 +15,12 @@ Lập ngày 2026-11-30, theo lời người dùng: "thống kê lại toàn bộ
   - đọc hết: 7 bài giảng price action (Chris Capre), kế hoạch giao dịch của khoá Flipping Markets, phần đầu tài liệu Precision Markets;
   - các tệp khác: mới đọc trang đầu, mục lục và vài đoạn;
   - khi viết một chủ đề, đọc kỹ đúng chương ghi dưới đây rồi mới dẫn.
+- **Đã đọc thêm (2026-12-01), khi cập nhật Price action:**
+  - Nison phần 1 (068): chương 3–6, 8; phần 2 (061): lời mở phần 2, chương 11 (đổi cực), 15 (khối lượng), 20 (cách tác giả dùng nến). Đã dùng cho `mau-hinh-nen`, `ho-tro-va-khang-cu`, `so-sanh-cac-truong-phai-price-action`, `price-action`, `mau-hinh-gia-co-dien`.
+  - Schabacker (074): Study II, III (đỉnh tròn, tam giác), IV (hai đỉnh, vai đầu vai phức, mở rộng), VI (định nghĩa tiếp diễn, cờ, cờ đuôi nheo), IX (cả chương), X (quy tắc đo, phá vỡ giả, rũ bỏ). Đã dùng cho bài mới `mau-hinh-gia-co-dien` và `ho-tro-va-khang-cu`. Chưa đọc kỹ: Study V, VII, VIII, XI, XII.
+- **Cách dẫn trang:**
+  - **Schabacker (074):** trang in = trang PDF − 21 (Study I ở tr. PDF 22 = tr. in 1). Chữ trong PDF bị mã hoá lệch vài ký tự: `Õ` là dấu nháy đơn, `Þ` là "fi", `ß` là "fl", `Ò Ó` là ngoặc kép, `Ð` là gạch ngang. Một số câu bị mất chữ ở chỗ xuống dòng (vd. ngưỡng "khoảng 1 điểm" ở tr. 60): đọc theo câu trước và sau, ghi vào "Câu hỏi còn mở" nếu không chắc.
+  - **Nison (068, 061):** bản lược dịch, số trang khác bản gốc, nên dẫn theo chương ("Nguồn [n], chương 4"). Phần 1 do Lê Trung Dũng, Nguyễn Thanh Quế lược dịch; phần 2 do Lê Thu lược dịch. Chương 20 có chỗ dịch nhầm "mua" trong khi mạch ví dụ là lệnh bán (dừng lỗ trên đường cổ, mục tiêu thấp hơn): đọc theo mạch ví dụ và ghi ở `credibility_note`.
 
 ## Danh mục tài liệu chính
 
@@ -23,7 +29,7 @@ Cột "id" là số tệp trong `index.tsv`. Cột "Uy tín" là gợi ý ban đ
 | id | Tài liệu | Loại | Uy tín | Ghi chú |
 | --- | --- | --- | --- | --- |
 | 074 | Richard W. Schabacker, *Technical Analysis and Stock Market Profits* (1932; bản Harriman House Classics, Donald Mack biên tập) | Sách gốc mô hình giá | 4, gốc | 472 trang PDF có chữ. Edwards & Magee (1948) ghi phần một của họ dựa phần lớn vào sách này |
-| 068, 061 | Steve Nison, *Japanese Candlestick Charting Techniques*, bản lược dịch tiếng Việt "Biểu đồ kỹ thuật hình nến Nhật Bản" (Lê Trung Dũng, Nguyễn Thanh Quế) | Sách gốc nến Nhật (bản dịch) | 4, gốc | 068 là phần 1 (cơ bản, hơn 50 mẫu hình); 061 là phần 2, chương 10–20 (kết hợp với kỹ thuật phương Tây). Bản lược dịch: đối chiếu khi trích chi tiết |
+| 068, 061 | Steve Nison, *Japanese Candlestick Charting Techniques*, bản lược dịch tiếng Việt "Biểu đồ kỹ thuật hình nến Nhật Bản" (phần 1: Lê Trung Dũng, Nguyễn Thanh Quế; phần 2: Lê Thu) | Sách gốc nến Nhật (bản dịch) | 4, gốc | 068 là phần 1 (cơ bản, hơn 50 mẫu hình); 061 là phần 2, chương 10–20 (kết hợp với kỹ thuật phương Tây). Bản lược dịch: đối chiếu khi trích chi tiết |
 | 078 | Mark Andrew Lim, *The Handbook of Technical Analysis* (Wiley 2015), kèm Test Bank | Giáo trình tổng hợp | 4 | 980 trang PDF, 29 chương có câu hỏi ôn tập. Trang bắt đầu từng chương ở mục chủ đề |
 | 081 | Mark Douglas, *Trading in the Zone* (2000), bản tiếng Việt "Tâm lý giao dịch" | Sách gốc tâm lý giao dịch | 4, gốc | 11 chương |
 | 077 | Jared Tendler, *The Mental Game of Trading* (2021) | Sách tâm lý giao dịch | 3–4 | Chỉ 40 trang (phần đầu) |
@@ -101,7 +107,7 @@ Mỗi chủ đề ghi: kho đã có gì, nguồn gốc, nguồn tốt khác, tà
 - **Cộng đồng:** Cuốn 1 chương 3–4 (vẽ trendline, đường mới, khi nào dừng chỉnh, đừng vẽ quá nhiều; dự báo xu hướng khi trendline bị phá), cùng tệp Trendline (080) và Xu hướng thị trường (084).
 
 ### 3. Hỗ trợ và kháng cự
-- **Kho:** `ho-tro-va-khang-cu` (đã có). Câu hỏi còn mở "chưa đọc tài liệu gốc về kháng cự cũ thành hỗ trợ mới" giờ có nguồn: Schabacker Study IX "Support and Resistance Levels" (tr. 301), gồm:
+- **Kho:** `ho-tro-va-khang-cu` (đã có; ngày 2026-12-01 đã thêm định nghĩa, trí nhớ đám đông, đổi vai, thời hạn tác dụng theo Study IX và nguyên lý "đổi cực" của Nison). Schabacker Study IX "Support and Resistance Levels" (tr. 301) gồm:
   - "Tops Become Bottoms";
   - giá trị của biểu đồ tuần;
   - yếu tố khối lượng khi ước lượng ảnh hưởng về sau;
@@ -114,7 +120,7 @@ Mỗi chủ đề ghi: kho đã có gì, nguồn gốc, nguồn tốt khác, tà
   - Cuốn 2 chương 3 "Vùng giằng co", mỗi setup có mục tâm lý.
 
 ### 4. Mô hình giá cổ điển
-- **Kho:** còn thiếu (`[[mau-hinh-gia-co-dien]]` trong trang Tri thức còn thiếu).
+- **Kho:** `mau-hinh-gia-co-dien` (bản nháp 2026-12-01, theo Study II–IV, VI, X). Còn có thể thêm: Study V (tam giác ngược, kim cương, hình chữ nhật, hòn đảo) và Handbook chương 13.
 - **Gốc:** Schabacker:
   - Study II (tr. 29): người trong cuộc và công chúng, khối lượng ở điểm đảo chiều, đảo chiều một ngày, vai đầu vai, đường cổ, độ tin cậy, "logic của mô hình";
   - Study III (tr. 65): đáy tròn, tam giác cân, tam giác vuông, tam giác tăng và giảm, nêm, độ tin cậy của phá vỡ sớm và muộn, quan hệ giữa cỡ mô hình và quãng đường giá;
@@ -133,7 +139,7 @@ Mỗi chủ đề ghi: kho đã có gì, nguồn gốc, nguồn tốt khác, tà
 - **Gốc:** Schabacker Study VII: khoảng trống phá vỡ (break-away gap), tiếp diễn (continuation gap), kiệt sức (exhaustion gap), các biến thể của hòn đảo, khoảng trống ngày chia cổ tức. Nến Nhật có "window" (Nison, chương về mô hình tiếp diễn).
 
 ### 6. Biểu đồ nến và mô hình nến
-- **Kho:** `bieu-do-nen-nhat`, `mau-hinh-nen` (đã có). Hai bài đang dẫn mô tả mô hình qua ChartSchool vì chưa đọc được sách gốc. Bản dịch Nison (068) có:
+- **Kho:** `bieu-do-nen-nhat`, `mau-hinh-nen` (đã có). Ngày 2026-12-01, `mau-hinh-nen` đã đối chiếu tiêu chí từng mô hình với bản dịch Nison (chương 4–6, 8); `bieu-do-nen-nhat` chưa thêm gì từ chương 3. Bản dịch Nison (068) có:
   - cấu tạo nến (chương 3);
   - các mô hình đảo chiều: búa, người treo cổ, nhấn chìm, sao mai, sao hôm, doji, harami…;
   - mô hình tiếp diễn (chương 7: rising, falling three methods, mat-hold).
@@ -276,8 +282,8 @@ Gốc là Goichi Hosoda: không có trong thư viện.
 
 ## Gợi ý thứ tự viết bài (đề xuất của agent, người dùng quyết)
 
-1. Mô hình giá cổ điển: Schabacker II–VII, X; Handbook chương 13. Lấp chỗ trống đang có.
-2. Cập nhật `mau-hinh-nen`, `bieu-do-nen-nhat` theo bản dịch Nison, và `ho-tro-va-khang-cu` theo Schabacker IX.
+1. ~~Mô hình giá cổ điển~~ (đã viết 2026-12-01). Còn lại: Study V, VII; Handbook chương 13.
+2. ~~Cập nhật `mau-hinh-nen` theo bản dịch Nison, `ho-tro-va-khang-cu` theo Schabacker IX~~ (đã làm 2026-12-01). Còn lại: `bieu-do-nen-nhat` theo chương 3 của Nison.
 3. Đường xu hướng: Schabacker VIII.
 4. Chỉ báo kỹ thuật: Handbook chương 8–12, 21, Droke, Elder. Cần tìm thêm tài liệu gốc của Wilder, Appel, Bollinger.
 5. Đọc khối lượng: Dormeier, Coulling, Handbook chương 6.

@@ -84,7 +84,7 @@ sources:
     credibility_note: Đoạn trích chương 2 cuốn sách hệ thống hoá lý thuyết sóng của R. N. Elliott, do chính công ty của Prechter đăng; đọc toàn văn trang. Công ty này bán dịch vụ dự báo theo sóng Elliott.
     accessed: 2026-11-30
 created: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-01
 research:
   keyword: phân tích kỹ thuật
   date: 2026-11-29
@@ -151,7 +151,7 @@ Phần lý thuyết cổ điển gồm biểu đồ, lý thuyết Dow, các mô 
 | --- | --- | --- |
 | Lý thuyết Dow, xu hướng | ba cấp chuyển động, giai đoạn đi ngang, xác nhận chéo | [[xu-huong-gia]] |
 | Hỗ trợ, kháng cự | vùng giá thường chặn đà tăng hoặc giảm | [[ho-tro-va-khang-cu]] |
-| Mẫu hình giá cổ điển | vai–đầu–vai, tam giác, cờ, khoảng trống giá | — |
+| Mẫu hình giá cổ điển | vai–đầu–vai, tam giác, cờ, khoảng trống giá | [[mau-hinh-gia-co-dien]] |
 | Nến Nhật | thân, bóng và mô hình nến | [[bieu-do-nen-nhat]], [[mau-hinh-nen]] |
 | Chỉ báo | công cụ tính từ giá và khối lượng | — |
 | Price action, Wyckoff | đọc chính giá từng thanh, giá cùng khối lượng | [[price-action]], [[so-sanh-cac-truong-phai-price-action]] |
@@ -229,9 +229,9 @@ Sách của Edwards và Magee (in lần đầu 1948), sách nến Nhật của N
 ## Câu hỏi còn mở
 
 - Bản đọc thử sách Edwards và Magee dừng giữa câu định nghĩa; phần mô hình giá (từ chương 6) chưa đọc được.
-- Sách *Technical Analysis of the Financial Markets* của John J. Murphy: chưa tìm được bản đọc thử chính thức.
+- Sách *Technical Analysis of the Financial Markets* của John J. Murphy: chưa tìm được bản đọc thử chính thức; bản người dùng gửi là bản quét không có chữ.
 - Sách của Frost và Prechter: mới đọc phần tính cách từng sóng (chương 2) do Elliott Wave International đăng.
-- Chưa có bài về [[chi-bao-ky-thuat|chỉ báo kỹ thuật]] và [[mau-hinh-gia-co-dien|mẫu hình giá cổ điển]].
+- Chưa có bài về [[chi-bao-ky-thuat|chỉ báo kỹ thuật]]. Mô hình giá cổ điển đã có bài riêng theo sách gốc của Schabacker (1932), nền của phần mô hình trong sách Edwards và Magee.
 
 ## Liên quan
 
@@ -241,6 +241,7 @@ Sách của Edwards và Magee (in lần đầu 1948), sách nến Nhật của N
 - [[ho-tro-va-khang-cu]]
 - [[bieu-do-nen-nhat]]
 - [[mau-hinh-nen]]
+- [[mau-hinh-gia-co-dien]]
 - [[so-sanh-cac-truong-phai-price-action]]
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]
 - [[wyckoff-how-i-trade-and-invest]]

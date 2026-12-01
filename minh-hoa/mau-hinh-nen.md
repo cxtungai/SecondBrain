@@ -55,7 +55,7 @@ ten: Nhấn chìm giảm — đối xứng, sau đà tăng
 ```
 
 ```nen
-ten: Xuyên đường — mở dưới giá đóng cửa trước, đóng trên điểm giữa thân
+ten: Xuyên đường — mở dưới giá thấp nhất phiên trước, đóng trên điểm giữa thân nến giảm
 112 113 106 107
 107 108 101 102
 100.5 106 100 105.2 | Xuyên đường
@@ -63,7 +63,7 @@ ngang 104.5 Điểm giữa thân
 ```
 
 ```nen
-ten: Mây đen che phủ — mở trên giá đóng cửa trước, đóng dưới điểm giữa thân
+ten: Mây đen che phủ — mở trên giá cao nhất phiên trước, đóng dưới điểm giữa thân nến tăng
 88 93 87 92
 93 99 92.5 98
 99.5 100 94.5 95 | Mây đen
@@ -141,12 +141,12 @@ ten: Thanh yếu — thân nhỏ, bóng dài ở phía đối diện
 ## Ví dụ áp dụng
 
 ```nen
-ten: Nến búa ở hỗ trợ 50.000 đồng, phiên sau xác nhận
-56000 56300 54600 54800
-54800 55000 53200 53400
-53400 53600 51800 52000
-52000 52300 50400 50600
-49800 50300 48500 50200 | Búa
-50200 52500 50100 52400 | Xác nhận
-ngang 50000 Hỗ trợ cũ
+ten: Giá vàng: nến búa ở hỗ trợ 5.000 USD, phiên sau xác nhận (giả định)
+5600 5630 5460 5480
+5480 5500 5320 5340
+5340 5360 5180 5200
+5200 5230 5040 5060
+4980 5030 4850 5020 | Búa
+5020 5250 5010 5240 | Xác nhận
+ngang 5000 Hỗ trợ cũ
 ```

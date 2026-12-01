@@ -91,3 +91,11 @@ Mỗi mục: lỗi gặp phải → nguyên nhân gốc → cách sửa → bằ
 
 - **Lỗi:** thêm mục "Ghép Wyckoff với lý thuyết Dow" làm bài `ket-hop-price-action-voi-phuong-phap-khac` lên 41,5 KB, vượt giới hạn 40 KB, và đã đẩy lên mà không ai báo. `./sb check` không kiểm kích thước; chỉ `.harness/checks/check_repo_size.mjs` (bước `verify` của harness) mới kiểm.
 - **Cách tránh:** sửa bài dài mà không chạy harness thì chạy thêm `node .harness/checks/check_repo_size.mjs`. Gần 40 KB thì bỏ chỗ lặp ý (vd. kịch bản đã có ở bài tập thì chỉ trỏ tới) hoặc tách bài con; bài này đã ghi việc tách vào "Câu hỏi còn mở".
+
+## 2026-12-01 — Cập nhật Price action bằng tài liệu người dùng gửi
+
+- **Việc:** lấp các chỗ "chưa đọc được tài liệu gốc" của Price action và bài con bằng sách trong thư viện `.claude/skills/research/references/thu-vien-ptkt.md` (Nison bản lược dịch, Schabacker 1932); viết bài mới `mau-hinh-gia-co-dien`.
+- **Lỗi YAML:** giá trị không đặt trong ngoặc kép mà chứa ": " (`author: Richard W. Schabacker (biên tập tái bản: Donald Mack)`) làm cả bài không được đọc; `./sb check` báo "mapping values are not allowed … line 9" và bài biến mất khỏi kho (các bài khác báo liên kết tới bài chưa có). Số dòng trong lỗi YAML tính từ dòng ngay sau `---`, nên dòng thật trong file là số đó cộng 1. Cách tránh: trong `sources`, giá trị nào có dấu ":" thì đặt trong ngoặc kép, hoặc viết lại không dùng ":".
+- **Script sửa nhiều chỗ:** viết script ra tệp trong scratchpad bằng công cụ Write rồi chạy `node <tệp>`; heredoc dài chứa backtick và ngoặc kép trong Git Bash từng bị lỗi "unexpected EOF". Mỗi lần thay phải kiểm chuỗi cũ có trong tệp (ném lỗi nếu không), và bỏ `\r` trước khi so (tệp CRLF).
+- **Đổi ví dụ cổ phiếu sang vàng, Bitcoin** (quy tắc ở AGENTS.md, mục Hướng nghiên cứu): ví dụ và bài tập cũ của `mau-hinh-nen`, `ho-tro-va-khang-cu` còn dùng giá cổ phiếu tính bằng đồng; đã chia 10 thành USD/ounce và vẽ lại khối `nen` tương ứng trong `minh-hoa/`. Bài khác còn ví dụ cổ phiếu thì sửa khi đụng tới.
+- **Bằng chứng:** task `secondbrain-20261201000227-ccc95aaf`; `./sb check --inbox` 0 lỗi; `verify` qua cả 5 bước (check, build, cargo test, kích thước, test harness).

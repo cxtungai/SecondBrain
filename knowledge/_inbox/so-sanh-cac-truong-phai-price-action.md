@@ -94,8 +94,17 @@ sources:
     primary: true
     credibility_note: Tài liệu gốc; chỉ đọc được phần mở đầu và 3 nguyên tắc đầu trong 78 nguyên tắc.
     accessed: 2026-11-25
+  - title: "Japanese Candlestick Charting Techniques — bản lược dịch tiếng Việt \"Biểu đồ kỹ thuật hình nến Nhật Bản\""
+    author: Steve Nison (phần 1 do Lê Trung Dũng, Nguyễn Thanh Quế lược dịch; phần 2 do Lê Thu lược dịch)
+    publisher: New York Institute of Finance (bản gốc tiếng Anh); bản lược dịch không ghi nhà xuất bản
+    date: 1991
+    kind: book
+    credibility: 3
+    primary: true
+    credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, qua bản lược dịch tiếng Việt; dùng chương 4, 6, 8 (phần 1) và lời mở phần 2, chương 11–16, 20 (phần 2). Dẫn theo chương vì số trang khác bản gốc.
+    accessed: 2026-12-01
 created: 2026-11-26
-updated: 2026-11-30
+updated: 2026-12-01
 research:
   keyword: Price action
   date: 2026-11-26
@@ -119,10 +128,10 @@ Sau bài này bạn sẽ:
 | **Thời kỳ** | Xã luận của Dow, Hamilton viết lại năm 1922 (Nguồn [4]) | 1910, 1922 (Nguồn [5][6]) | Hoàn thiện qua nhiều thế hệ ở Viễn Đông; Nison giới thiệu cho phương Tây năm 1991 (Nguồn [7]) | Từ 2009 (Nguồn [1]) |
 | **Đọc cái gì** | Chỉ số bình quân của cả thị trường (công nghiệp và đường sắt) (Nguồn [4]) | Băng giá: giá và khối lượng từng cổ phiếu, để biết bên lớn gom hay xả (Nguồn [5]) | Từng cây nến: ai thắng phiên đó, thắng mạnh hay yếu (Nguồn [7]) | Từng thanh giá trên biểu đồ, thường là nến 5 phút (Nguồn [1][2]) |
 | **Khung thời gian chính** | Ba cấp cùng lúc: xu thế cấp 1 (chính, ít nhất một năm), xu thế cấp 2 (điều chỉnh, 10–60 ngày), dao động hằng ngày (Nguồn [4]) | Tiền thật nằm ở các sóng 30–60 ngày (Nguồn [6], tr. 38) | Dùng được ở mọi khung, mỗi phiên một cây nến | Thường giao dịch trong ngày; phần lớn xu hướng chỉ là một phần vùng đi ngang của khung lớn hơn (Nguồn [2]) |
-| **Khối lượng** | Không phải trọng tâm trong phần đã đọc | Trọng tâm: đọc giá cùng khối lượng (Nguồn [5]) | Không phải trọng tâm trong phần đã đọc | Không phải trọng tâm trong phần đã đọc |
-| **Xác nhận** | Hai chỉ số phải xác nhận lẫn nhau (Nguồn [4]) | Cách giá phản ứng trước áp lực bán (Nguồn [6], tr. 97–101) và trước tin quan trọng (Nguồn [5]) | Nison dành nửa sau sách cho việc kết hợp nến với công cụ phương Tây (Nguồn [7]) | Bối cảnh trước, tín hiệu sau; lần vào lệnh thứ hai tốt hơn lần đầu (Nguồn [1]) |
-| **Thành lệnh thế nào** | Hamilton viết lý thuyết Dow không phải hệ thống để thắng nhà cái (Nguồn [4]) | Sáu nguyên tắc: thuận xu hướng, luôn dừng lỗ 2–3 điểm, lời dự kiến gấp 3–4 lần rủi ro (Nguồn [6], tr. 48–50) | Phần đã đọc không có quy tắc vào lệnh | Thanh tín hiệu và setup (đếm H1, H2…); ví dụ vào lệnh một bước giá bên kia thanh tín hiệu (Nguồn [1][8]) |
-| **Thái độ với chỉ báo** | Hamilton không cần ghép thêm chỉ số khác, vì giá đã phản ánh chúng (Nguồn [4]) | Kết hợp với yếu tố nền tảng của doanh nghiệp (Nguồn [6], tr. 90–92) | Kết hợp với công cụ phương Tây (Nguồn [7]) | Bỏ chỉ báo: chỉ báo làm khó thấy giá hơn (Nguồn [3]) |
+| **Khối lượng** | Không phải trọng tâm trong phần đã đọc | Trọng tâm: đọc giá cùng khối lượng (Nguồn [5]) | Phụ trợ: khối lượng đo sức của chuyển động giá; giá kiểm tra lại hỗ trợ với khối lượng thấp là bên bán đã yếu, kiểm tra kháng cự với khối lượng thấp là bên mua đã yếu (Nguồn [10], chương 15) | Không phải trọng tâm trong phần đã đọc |
+| **Xác nhận** | Hai chỉ số phải xác nhận lẫn nhau (Nguồn [4]) | Cách giá phản ứng trước áp lực bán (Nguồn [6], tr. 97–101) và trước tin quan trọng (Nguồn [5]) | Phiên sau xác nhận mô hình; tín hiệu càng đáng tin khi nhiều công cụ kỹ thuật cùng chỉ về một vùng giá (Nguồn [10], chương 4 và lời mở phần 2) | Bối cảnh trước, tín hiệu sau; lần vào lệnh thứ hai tốt hơn lần đầu (Nguồn [1]) |
+| **Thành lệnh thế nào** | Hamilton viết lý thuyết Dow không phải hệ thống để thắng nhà cái (Nguồn [4]) | Sáu nguyên tắc: thuận xu hướng, luôn dừng lỗ 2–3 điểm, lời dự kiến gấp 3–4 lần rủi ro (Nguồn [6], tr. 48–50) | Chỉ mở lệnh mới theo tín hiệu đảo chiều cùng chiều xu hướng chính; luôn có một mức giá mà giá vượt qua thì nhận định sai, dừng lỗ đặt ở đó (Nguồn [10], chương 4, lời mở phần 2, chương 20) | Thanh tín hiệu và setup (đếm H1, H2…); ví dụ vào lệnh một bước giá bên kia thanh tín hiệu (Nguồn [1][8]) |
+| **Thái độ với chỉ báo** | Hamilton không cần ghép thêm chỉ số khác, vì giá đã phản ánh chúng (Nguồn [4]) | Kết hợp với yếu tố nền tảng của doanh nghiệp (Nguồn [6], tr. 90–92) | Kết hợp với công cụ phương Tây (Nguồn [7]): đường xu hướng, mức thoái lui, đường trung bình, chỉ báo dao động, khối lượng, sóng Elliott (Nguồn [10], chương 11–16) | Bỏ chỉ báo: chỉ báo làm khó thấy giá hơn (Nguồn [3]) |
 
 Bảng ghép từ tài liệu gốc của từng trường phái; ô "không phải trọng tâm trong phần đã đọc" chỉ nói về phần tài liệu gốc được dẫn ở đây, không có nghĩa là tác giả bỏ qua điều đó.
 
@@ -130,9 +139,9 @@ Bảng ghép từ tài liệu gốc của từng trường phái; ô "không ph�
 
 | Hiện tượng | Lý thuyết Dow | Wyckoff | Nến Nhật | Brooks |
 | --- | --- | --- | --- | --- |
-| **Giá đi ngang** | "Tạo một đường" (making a line): giai đoạn tích luỹ hoặc phân phối (Nguồn [4]) | Gom hàng (accumulation) hoặc xả hàng (distribution) (Nguồn [6], tr. 38–39) | — | Vùng đi ngang (trading range); thanh thân nhỏ là "vùng đi ngang thu nhỏ" (Nguồn [1][2]) |
+| **Giá đi ngang** | "Tạo một đường" (making a line): giai đoạn tích luỹ hoặc phân phối (Nguồn [4]) | Gom hàng (accumulation) hoặc xả hàng (distribution) (Nguồn [6], tr. 38–39) | Doji, harami: hai bên cân bằng, đà cũ bị hãm lại và thị trường thường chuyển sang lặng (Nguồn [10], chương 6, 8) | Vùng đi ngang (trading range); thanh thân nhỏ là "vùng đi ngang thu nhỏ" (Nguồn [1][2]) |
 | **Nhịp điều chỉnh** | Xu thế cấp 2, thường lấy lại ít nhất 3/8 đợt chạy chính (Nguồn [4]) | Cổ phiếu chống đỡ được áp lực bán sau một nhịp giảm thì đáng mua (Nguồn [6], tr. 97–98) | — | Pullback: tạm dừng hoặc đi ngược nhưng không vượt điểm bắt đầu xu hướng (Nguồn [8]) |
-| **Đảo chiều** | Rất khó phân biệt với một nhịp cấp 2 mạnh (Nguồn [4]) | Khi người nội bộ bắt đầu bán là lúc người ngoài nên bán (Nguồn [6], tr. 102, 112) | Các mô hình nến đảo chiều (xem [[mau-hinh-nen]]) | Phần lớn nỗ lực đảo chiều thất bại; ông ước khoảng 80% từ kinh nghiệm (Nguồn [3]) |
+| **Đảo chiều** | Rất khó phân biệt với một nhịp cấp 2 mạnh (Nguồn [4]) | Khi người nội bộ bắt đầu bán là lúc người ngoài nên bán (Nguồn [6], tr. 102, 112) | Mô hình nến đảo chiều chỉ báo xu hướng cũ có thể thay đổi: giá có thể đi ngang, chạy tiếp hoặc quay đầu (Nguồn [10], chương 4; xem [[mau-hinh-nen]]) | Phần lớn nỗ lực đảo chiều thất bại; ông ước khoảng 80% từ kinh nghiệm (Nguồn [3]) |
 
 Bảng này chỉ đặt các cách gọi cạnh nhau; nó không khẳng định các khái niệm trùng khớp hoàn toàn. Mỗi ô theo đúng tài liệu gốc của trường phái đó.
 
@@ -146,14 +155,14 @@ Bảng này chỉ đặt các cách gọi cạnh nhau; nó không khẳng địn
 
 - **Thứ được đọc:** cả thị trường (Dow), từng cổ phiếu cùng khối lượng (Wyckoff), từng phiên (nến Nhật), từng thanh trong ngày (Brooks).
 - **Khung thời gian:** từ nhiều tháng, nhiều năm (Dow) xuống sóng 30–60 ngày (Wyckoff) và tới từng thanh 5 phút (Brooks).
-- **Mức cụ thể của quy tắc vào lệnh:** Dow, theo Hamilton, là phong vũ biểu thị trường chứ không phải hệ thống giao dịch (Nguồn [4]); Wyckoff có quy tắc dừng lỗ và tỷ lệ lời/lỗ rõ ràng (Nguồn [6], tr. 48–49); Brooks có thanh tín hiệu và setup cụ thể (Nguồn [1][8]).
+- **Mức cụ thể của quy tắc vào lệnh:** Dow, theo Hamilton, là phong vũ biểu thị trường chứ không phải hệ thống giao dịch (Nguồn [4]); Wyckoff có quy tắc dừng lỗ và tỷ lệ lời/lỗ rõ ràng (Nguồn [6], tr. 48–49); nến Nhật có quy tắc dùng tín hiệu theo xu hướng chính (Nguồn [10], chương 4); Brooks có thanh tín hiệu và setup cụ thể (Nguồn [1][8]).
 
 Các ý so sánh trong mục này là tổng hợp của kho từ các ô trong bảng trên, không phải nhận định của một tác giả.
 
 ## Hiểu sai thường gặp
 
 - **"Price action là phát minh của Brooks."** Brooks hệ thống hoá cách đọc từng thanh; ý đọc xu hướng, đi ngang, cung cầu đã có từ Dow và Wyckoff (Nguồn [4][5][6]).
-- **"Wyckoff và nến Nhật là hai phương pháp đối lập."** Phần đã đọc không cho thấy điều đó; chúng đọc hai thứ khác nhau (khối lượng và bên lớn so với từng phiên), và Nison tự kết hợp nến với công cụ phương Tây (Nguồn [7]).
+- **"Wyckoff và nến Nhật là hai phương pháp đối lập."** Phần đã đọc không cho thấy điều đó; chúng đọc hai thứ khác nhau (khối lượng và bên lớn so với từng phiên), và Nison tự kết hợp nến với công cụ phương Tây, kể cả khối lượng (Nguồn [7]) (Nguồn [10], chương 15).
 - **"Con số 80% đảo chiều thất bại là số liệu nghiên cứu."** Đó là ước tính từ kinh nghiệm của Brooks (Nguồn [3]).
 
 ## Bài tập
@@ -164,7 +173,7 @@ Tự làm trước, rồi mới mở đáp án.
 
 Trong bốn truyền thống, truyền thống nào đặt khối lượng làm trọng tâm, và để trả lời câu hỏi gì?
 
-**Đáp án:** **Wyckoff.** Ông đọc giá cùng khối lượng trên băng giá để biết cổ phiếu đang được bên lớn gom vào hay xả ra. Trong phần tài liệu gốc kho đã đọc, ba truyền thống còn lại không lấy khối lượng làm trọng tâm.
+**Đáp án:** **Wyckoff.** Ông đọc giá cùng khối lượng trên băng giá để biết cổ phiếu đang được bên lớn gom vào hay xả ra. Trong phần tài liệu gốc kho đã đọc, ba truyền thống còn lại không lấy khối lượng làm trọng tâm; nến Nhật chỉ dùng khối lượng để phụ trợ, ví dụ giá kiểm tra lại hỗ trợ với khối lượng thấp là bên bán đã yếu.
 
 ### Câu 2: Cùng là giá đi ngang
 
@@ -174,7 +183,7 @@ Giá chạy qua lại trong một khoảng hẹp suốt nhiều tuần. Dow, Wyc
 
 ## Câu hỏi còn mở
 
-- Phần sau sách của Nison (kết hợp nến với công cụ phương Tây) chưa đọc được, nên cột "Nến Nhật" còn mỏng.
+- Cột "Nến Nhật" đọc qua bản lược dịch tiếng Việt sách của Nison; chưa đối chiếu với bản gốc tiếng Anh. Ô "nhịp điều chỉnh" của nến Nhật còn trống.
 - Quan điểm của Hamilton và Brooks về khối lượng chưa có trong phần đã đọc.
 
 ## Câu hỏi thường gặp
