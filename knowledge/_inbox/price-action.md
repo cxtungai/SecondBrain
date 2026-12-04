@@ -151,7 +151,7 @@ sources:
     credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, qua bản lược dịch tiếng Việt; dùng chương 4 (dùng tín hiệu đảo chiều theo xu hướng chính). Dẫn theo chương vì số trang khác bản gốc.
     accessed: 2026-12-01
 created: 2026-11-25
-updated: 2026-12-01
+updated: 2026-12-04
 research:
   keyword: Price action
   date: 2026-11-25
@@ -300,6 +300,8 @@ Mỗi [[#Điểm yếu|điểm yếu]] ở chặng trước gợi ra một thứ
 
 - [[ket-hop-price-action-voi-phuong-phap-khac]]: ghép price action với chu kỳ Wyckoff (đọc qua khối lượng, tin tức, bối cảnh kinh tế), với ba cấp xu thế của lý thuyết Dow, với sóng Elliott, với nền tảng doanh nghiệp và chỉ báo dao động.
 - [[cau-truc-wyckoff]]: bên trong một vùng gom hàng hay xả hàng — các sự kiện, năm pha A–E, hỗ trợ và kháng cự của vùng.
+- [[doc-khoi-luong]]: đọc giá cùng khối lượng — phần price action thuần bỏ qua: bốn pha của xu hướng, nỗ lực và kết quả, khối lượng khi phá vỡ.
+- [[chi-bao-ky-thuat]]: đường trung bình, MACD, RSI, dải Bollinger; quá mua, quá bán và phân kỳ; dùng chỉ báo mà không để nó thay giá.
 
 | Điểm yếu của price action | Ghép thêm | Bù được gì |
 | --- | --- | --- |
@@ -322,7 +324,7 @@ Bản đồ từng cuốn sách gốc: ý cốt lõi, quy tắc giữ đúng tê
 ## Câu hỏi còn mở
 
 - **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*); sách của Edwards & Magee (1948). Các sách này không có trong tài liệu người dùng gửi.
-- **Chưa có bài riêng:** cách đọc khối lượng; chỉ báo kỹ thuật ([[chi-bao-ky-thuat]]). Tài liệu cho hai bài này đã có (Dormeier, Coulling về khối lượng; Lim, Droke, Elder về chỉ báo), chờ viết; tài liệu gốc của từng chỉ báo (Wilder, Appel, Bollinger) vẫn phải tìm thêm.
+- **Khối lượng và chỉ báo** đã có bài ([[doc-khoi-luong]], [[chi-bao-ky-thuat]], 2026-12-04); tài liệu gốc của RSI (Wilder) và MACD (Appel) vẫn chưa đọc, xem "Câu hỏi còn mở" của từng bài.
 - **Sách nhiều người Việt tìm mà kho mới đọc một phần hoặc chưa đọc:** hai cuốn của Bob Volman mới đọc bản đọc thử; sách của Lance Beggs chưa đọc.
 - **SMC / ICT** (nhiều người tìm "price action và smc"): chưa viết. Người đặt ra các khái niệm ICT (Michael J. Huddleston) dạy qua video, trang của ông không có định nghĩa dạng văn bản. Tài liệu người dùng gửi có một khoá SMC bán lẻ (uy tín 1), chỉ dùng được làm ý tưởng, không thay được tài liệu gốc. Các bài kiểm chứng order block, fair value gap tìm được (11/2026) đều là backtest của blog hoặc bên bán phần mềm, chưa có nghiên cứu bình duyệt.
 - **Đọc nhiều khung thời gian:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (tìm lại ngày 29/11/2026, không thấy bài gốc năm 1986 hay bản đọc thử chính thức của sách), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.

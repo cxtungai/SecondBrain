@@ -84,7 +84,7 @@ sources:
     credibility_note: Đoạn trích chương 2 cuốn sách hệ thống hoá lý thuyết sóng của R. N. Elliott, do chính công ty của Prechter đăng; đọc toàn văn trang. Công ty này bán dịch vụ dự báo theo sóng Elliott.
     accessed: 2026-11-30
 created: 2026-11-29
-updated: 2026-12-01
+updated: 2026-12-04
 research:
   keyword: phân tích kỹ thuật
   date: 2026-11-29
@@ -153,7 +153,8 @@ Phần lý thuyết cổ điển gồm biểu đồ, lý thuyết Dow, các mô 
 | Hỗ trợ, kháng cự | vùng giá thường chặn đà tăng hoặc giảm | [[ho-tro-va-khang-cu]] |
 | Mẫu hình giá cổ điển | vai–đầu–vai, tam giác, cờ, khoảng trống giá | [[mau-hinh-gia-co-dien]] |
 | Nến Nhật | thân, bóng và mô hình nến | [[bieu-do-nen-nhat]], [[mau-hinh-nen]] |
-| Chỉ báo | công cụ tính từ giá và khối lượng | — |
+| Khối lượng | lực cầu, lực cung đứng sau một chuyển động giá | [[doc-khoi-luong]] |
+| Chỉ báo | công cụ tính từ giá và khối lượng | [[chi-bao-ky-thuat]] |
 | Price action, Wyckoff | đọc chính giá từng thanh, giá cùng khối lượng | [[price-action]], [[so-sanh-cac-truong-phai-price-action]] |
 | Sóng Elliott | nhịp năm sóng đẩy, ba sóng điều chỉnh, và tâm lý của từng sóng (Nguồn [8]) | [[ket-hop-price-action-voi-phuong-phap-khac#Sóng Elliott: biết đang ở đoạn nào của cả đợt|Sóng Elliott]] |
 
@@ -231,7 +232,7 @@ Sách của Edwards và Magee (in lần đầu 1948), sách nến Nhật của N
 - Bản đọc thử sách Edwards và Magee dừng giữa câu định nghĩa; phần mô hình giá (từ chương 6) chưa đọc được.
 - Sách *Technical Analysis of the Financial Markets* của John J. Murphy: chưa tìm được bản đọc thử chính thức; bản người dùng gửi là bản quét không có chữ.
 - Sách của Frost và Prechter: mới đọc phần tính cách từng sóng (chương 2) do Elliott Wave International đăng.
-- Chưa có bài về [[chi-bao-ky-thuat|chỉ báo kỹ thuật]]. Mô hình giá cổ điển đã có bài riêng theo sách gốc của Schabacker (1932), nền của phần mô hình trong sách Edwards và Magee.
+- Chỉ báo kỹ thuật và đọc khối lượng đã có bài (2026-12-04). Mô hình giá cổ điển đã có bài riêng theo sách gốc của Schabacker (1932), nền của phần mô hình trong sách Edwards và Magee.
 
 ## Liên quan
 

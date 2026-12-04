@@ -11,6 +11,9 @@
 //! - `vung giá1 giá2 nhãn`                vùng giá tô nhạt (cả chiều ngang)
 //! - `vung giá1 giá2 nhãn @3-8`           vùng giá chỉ từ cây nến thứ 3 tới thứ 8, nhãn đặt dưới vùng
 //! - `pha 3-8 nhãn`                       dải dọc đánh dấu một pha / giai đoạn từ cây nến 3 tới 8, nhãn ở mép trên
+//! - `tb 20 [nhãn]`, `tbm 20 [nhãn]`       đường trung bình cộng / trung bình mũ 20 phiên của giá đóng cửa, vẽ đè lên giá
+//! - `rsi 14`                             RSI 14 phiên (cách tính của Wilder) ở khung dưới, có mức 70 và 30; thay cho khối lượng
+//! - `bb 20 2`                            dải Bollinger: trung bình cộng 20 phiên ± 2 độ lệch chuẩn của giá đóng cửa
 //! - `giai-phau`                          ghi tên các phần (thân, bóng, giá mở/đóng/cao/thấp) cho nến đầu tiên
 //!
 //! Hình nhiều nến (trên 22 chỗ) tự thu hẹp nến và cao hơn, để khi thu nhỏ cho vừa trang vẫn đọc được.
@@ -55,7 +58,69 @@ struct Figure {
     lines: Vec<(f64, String)>,
     zones: Vec<Zone>,
     phases: Vec<Phase>,
+    /// Đường trung bình vẽ đè lên giá: (số phiên, có phải trung bình mũ không, nhãn).
+    mas: Vec<(usize, bool, String)>,
+    /// RSI tính từ giá đóng cửa, vẽ ở khung dưới (thay cho khối lượng).
+    rsi: Option<usize>,
+    /// Dải Bollinger: (số phiên, số lần độ lệch chuẩn).
+    bb: Option<(usize, f64)>,
     anatomy: bool,
+}
+
+/// Trung bình cộng (`ema = false`) hoặc trung bình mũ của giá đóng cửa; chỗ trống làm đứt chuỗi.
+fn moving_average(closes: &[Option<f64>], n: usize, ema: bool) -> Vec<Option<f64>> {
+    let mut out = vec![None; closes.len()];
+    let mut run: Vec<f64> = Vec::new();
+    let mut prev: Option<f64> = None;
+    for (i, c) in closes.iter().enumerate() {
+        let Some(c) = *c else {
+            run.clear();
+            prev = None;
+            continue;
+        };
+        run.push(c);
+        if run.len() < n {
+            continue;
+        }
+        let v = match (ema, prev) {
+            (true, Some(p)) => {
+                let k = 2.0 / (n as f64 + 1.0);
+                c * k + p * (1.0 - k)
+            }
+            _ => run[run.len() - n..].iter().sum::<f64>() / n as f64,
+        };
+        prev = Some(v);
+        out[i] = Some(v);
+    }
+    out
+}
+
+/// RSI của Wilder: trung bình mức tăng so với trung bình mức giảm của n phiên, làm trơn kiểu Wilder.
+fn rsi_series(closes: &[Option<f64>], n: usize) -> Vec<Option<f64>> {
+    let mut out = vec![None; closes.len()];
+    let (mut last, mut count, mut g, mut l) = (None::<f64>, 0usize, 0.0, 0.0);
+    for (i, c) in closes.iter().enumerate() {
+        let Some(c) = *c else {
+            (last, count, g, l) = (None, 0, 0.0, 0.0);
+            continue;
+        };
+        if let Some(p) = last {
+            let (up, down) = ((c - p).max(0.0), (p - c).max(0.0));
+            count += 1;
+            if count <= n {
+                g += up / n as f64;
+                l += down / n as f64;
+            } else {
+                g = (g * (n as f64 - 1.0) + up) / n as f64;
+                l = (l * (n as f64 - 1.0) + down) / n as f64;
+            }
+            if count >= n {
+                out[i] = Some(if l == 0.0 { 100.0 } else { 100.0 - 100.0 / (1.0 + g / l) });
+            }
+        }
+        last = Some(c);
+    }
+    out
 }
 
 fn num(s: &str) -> Option<f64> {
@@ -87,6 +152,25 @@ fn parse(src: &str) -> Result<Figure, String> {
         if first == "ngang" {
             let p = words.next().and_then(num).ok_or_else(|| at("thiếu giá cho đường ngang"))?;
             f.lines.push((p, words.collect::<Vec<_>>().join(" ")));
+            continue;
+        }
+        if first == "tb" || first == "tbm" {
+            let n = words.next().and_then(|w| w.parse::<usize>().ok()).filter(|n| *n >= 2).ok_or_else(|| at("thiếu số phiên của đường trung bình, vd. tb 5"))?;
+            let ema = first == "tbm";
+            let label = words.collect::<Vec<_>>().join(" ");
+            let label = if label.is_empty() { format!("{} {n}", if ema { "Trung bình mũ" } else { "Trung bình" }) } else { label };
+            f.mas.push((n, ema, label));
+            continue;
+        }
+        if first == "bb" {
+            let n = words.next().and_then(|w| w.parse::<usize>().ok()).filter(|n| *n >= 2).ok_or_else(|| at("thiếu số phiên của dải Bollinger, vd. bb 20 2"))?;
+            let k = words.next().and_then(num).filter(|k| *k > 0.0).unwrap_or(2.0);
+            f.bb = Some((n, k));
+            continue;
+        }
+        if first == "rsi" {
+            let n = words.next().and_then(|w| w.parse::<usize>().ok()).filter(|n| *n >= 2).ok_or_else(|| at("thiếu số phiên của RSI, vd. rsi 9"))?;
+            f.rsi = Some(n);
             continue;
         }
         if first == "pha" {
@@ -194,15 +278,55 @@ pub fn render(src: &str) -> Result<String, String> {
         hi = hi.max(z.hi);
         lo = lo.min(z.lo);
     }
+    // Đường trung bình và RSI tính từ giá đóng cửa (chỗ trống làm đứt chuỗi).
+    let closes: Vec<Option<f64>> = f.slots.iter().map(|s| s.as_ref().map(|c| c.c)).collect();
+    let ma_series: Vec<Vec<Option<f64>>> = f.mas.iter().map(|(n, ema, _)| moving_average(&closes, *n, *ema)).collect();
+    for v in ma_series.iter().flatten().flatten() {
+        hi = hi.max(*v);
+        lo = lo.min(*v);
+    }
+    // Dải Bollinger: trung bình cộng n phiên ± k độ lệch chuẩn của cùng n giá đóng cửa.
+    let bands: Option<(Vec<Option<f64>>, Vec<Option<f64>>, Vec<Option<f64>>)> = f.bb.map(|(n, k)| {
+        let mid = moving_average(&closes, n, false);
+        let sd: Vec<Option<f64>> = (0..closes.len())
+            .map(|i| {
+                let m = mid[i]?;
+                let w: Vec<f64> = closes[i + 1 - n..=i].iter().map(|c| c.unwrap_or(m)).collect();
+                Some((w.iter().map(|c| (c - m).powi(2)).sum::<f64>() / n as f64).sqrt())
+            })
+            .collect();
+        let up = mid.iter().zip(&sd).map(|(m, s)| Some((*m)? + k * (*s)?)).collect();
+        let dn = mid.iter().zip(&sd).map(|(m, s)| Some((*m)? - k * (*s)?)).collect();
+        (mid, up, dn)
+    });
+    if let Some((_, up, dn)) = &bands {
+        for v in up.iter().chain(dn).flatten() {
+            hi = hi.max(*v);
+            lo = lo.min(*v);
+        }
+    }
+    let bb_label = f.bb.map(|(n, k)| format!("Bollinger {n}, {}", fmt_price(k)));
+    let rsi = f.rsi.filter(|_| !f.anatomy).map(|n| rsi_series(&closes, n));
     let pad = if hi > lo { (hi - lo) * 0.06 } else { 1.0 };
     let (hi, lo) = (hi + pad, lo - pad);
 
-    let side_labels: Vec<String> = f.lines.iter().map(|(p, t)| format!("{t} {}", fmt_price(*p))).chain(f.zones.iter().filter(|z| z.span.is_none()).map(|z| z.label.clone())).collect();
-    // Khối lượng: một dải cột dưới biểu đồ giá, chỉ khi có nến ghi số thứ 5.
+    let side_labels: Vec<String> = f
+        .lines
+        .iter()
+        .map(|(p, t)| format!("{t} {}", fmt_price(*p)))
+        .chain(f.zones.iter().filter(|z| z.span.is_none()).map(|z| z.label.clone()))
+        .chain(f.mas.iter().map(|(_, _, t)| t.clone()))
+        .chain(bb_label.clone())
+        .collect();
+    // Khung dưới: RSI (nếu có lệnh `rsi`), không thì khối lượng khi có nến ghi số thứ 5.
     let vmax = candles.iter().filter_map(|c| c.v).fold(0.0, f64::max);
-    let vol_h = if vmax > 0.0 && !f.anatomy { 48.0 } else { 0.0 };
+    let vol_h = if f.anatomy { 0.0 } else if rsi.is_some() { 90.0 } else if vmax > 0.0 { 48.0 } else { 0.0 };
     let vol_base = top + plot_h + bottom + vol_h;
-    let right = if f.anatomy { 150.0 } else { 10.0 + side_labels.iter().map(|s| text_w(s)).fold(if vol_h > 0.0 { text_w("Khối lượng") } else { 0.0 }, f64::max) };
+    let panel_name = match f.rsi {
+        Some(n) if rsi.is_some() => format!("RSI {n}"),
+        _ => "Khối lượng".to_string(),
+    };
+    let right = if f.anatomy { 150.0 } else { 10.0 + side_labels.iter().map(|s| text_w(s)).fold(if vol_h > 0.0 { text_w(&panel_name) } else { 0.0 }, f64::max) };
     let left = if f.anatomy { 78.0 } else { 10.0 };
     let plot_w = (f.slots.len() as f64 * slot).max(if f.anatomy { slot } else { 120.0 });
     let width = left + plot_w + right;
@@ -254,8 +378,36 @@ pub fn render(src: &str) -> Result<String, String> {
         svg += &format!(r#"<line class="nen-ngang" x1="{left:.1}" y1="{yy:.1}" x2="{:.1}" y2="{yy:.1}"/>"#, left + plot_w);
         svg += &format!(r#"<text class="nen-chu" x="{:.1}" y="{:.1}">{} <tspan class="nen-gia">{}</tspan></text>"#, left + plot_w + 6.0, yy + 4.0, escape_html(t), fmt_price(*p));
     }
+    // Đường trung bình: đường liền đè lên giá, nhãn ở mép phải ngang điểm cuối.
+    for (k, ((_, _, label), series)) in f.mas.iter().zip(&ma_series).enumerate() {
+        let class = if k == 0 { "nen-tb" } else { "nen-tb nen-tb2" };
+        svg += &polyline(series.iter().enumerate().map(|(i, v)| v.map(|v| (cx(i), y(v)))), class);
+        if let Some(last) = series.iter().rev().flatten().next() {
+            svg += &format!(r#"<text class="nen-chu" x="{:.1}" y="{:.1}">{}</text>"#, left + plot_w + 6.0, y(*last) + 4.0, escape_html(label));
+        }
+    }
+    // Dải Bollinger: đường giữa nét đứt, hai dải liền; nhãn ở mép phải ngang dải trên.
+    if let (Some((mid, up, dn)), Some(label)) = (&bands, &bb_label) {
+        for (series, class) in [(mid, "nen-tb nen-tb2"), (up, "nen-bb"), (dn, "nen-bb")] {
+            svg += &polyline(series.iter().enumerate().map(|(i, v)| v.map(|v| (cx(i), y(v)))), class);
+        }
+        if let Some(last) = up.iter().rev().flatten().next() {
+            svg += &format!(r#"<text class="nen-chu" x="{:.1}" y="{:.1}">{}</text>"#, left + plot_w + 6.0, y(*last) + 4.0, escape_html(label));
+        }
+    }
+    // RSI: đường RSI trong khung 0–100, hai mức 70 và 30 nét đứt.
+    if let (Some(series), true) = (rsi.as_ref(), vol_h > 0.0) {
+        let ry = |v: f64| vol_base - v / 100.0 * vol_h;
+        svg += &format!(r#"<line class="nen-chi" x1="{left:.1}" y1="{vol_base:.1}" x2="{:.1}" y2="{vol_base:.1}"/>"#, left + plot_w);
+        for lv in [70.0, 30.0] {
+            svg += &format!(r#"<line class="nen-ngang" x1="{left:.1}" y1="{:.1}" x2="{:.1}" y2="{:.1}"/>"#, ry(lv), left + plot_w, ry(lv));
+            svg += &format!(r#"<text class="nen-chu" x="{:.1}" y="{:.1}">{lv:.0}</text>"#, left + plot_w + 6.0, ry(lv) + 4.0);
+        }
+        svg += &format!(r#"<text class="nen-chu" x="{:.1}" y="{:.1}">{}</text>"#, left + plot_w + 6.0, vol_base - vol_h + 10.0, escape_html(&panel_name));
+        svg += &polyline(series.iter().enumerate().map(|(i, v)| v.map(|v| (cx(i), ry(v)))), "nen-cb");
+    }
     // Khối lượng: đường đáy, chữ "Khối lượng", cột cùng màu nến.
-    if vol_h > 0.0 {
+    if vol_h > 0.0 && rsi.is_none() {
         svg += &format!(r#"<line class="nen-chi" x1="{left:.1}" y1="{vol_base:.1}" x2="{:.1}" y2="{vol_base:.1}"/>"#, left + plot_w);
         svg += &format!(r#"<text class="nen-chu" x="{:.1}" y="{:.1}">Khối lượng</text>"#, left + plot_w + 6.0, vol_base - 4.0);
         for (i, s) in f.slots.iter().enumerate() {
@@ -313,11 +465,31 @@ pub fn render(src: &str) -> Result<String, String> {
     let title = f.title.clone().unwrap_or_else(|| "Hình nến minh hoạ".into());
     let desc = describe(&f);
     Ok(format!(
-        r#"<figure class="hinh-nen"><svg viewBox="0 0 {width:.0} {height:.0}" width="{width:.0}" height="{height:.0}" role="img" aria-label="{}"><title>{}</title>{svg}</svg><figcaption>{}</figcaption></figure>"#,
+        r#"<figure class="hinh-nen"><svg viewBox="0 0 {width:.0} {height:.0}" width="{width:.0}" height="{height:.0}" style="--w:{width:.0}px" role="img" aria-label="{}"><title>{}</title>{svg}</svg><figcaption>{}</figcaption></figure>"#,
         escape_html(&format!("{title}. {desc}")),
         escape_html(&title),
         escape_html(&title)
     ))
+}
+
+/// Vẽ một đường gấp khúc qua các điểm; `None` làm đứt đường.
+fn polyline(points: impl Iterator<Item = Option<(f64, f64)>>, class: &str) -> String {
+    let mut out = String::new();
+    let mut cur: Vec<String> = Vec::new();
+    let flush = |cur: &mut Vec<String>, out: &mut String| {
+        if cur.len() >= 2 {
+            *out += &format!(r#"<polyline class="{class}" points="{}"/>"#, cur.join(" "));
+        }
+        cur.clear();
+    };
+    for p in points {
+        match p {
+            Some((x, y)) => cur.push(format!("{x:.1},{y:.1}")),
+            None => flush(&mut cur, &mut out),
+        }
+    }
+    flush(&mut cur, &mut out);
+    out
 }
 
 /// Mô tả ngắn bằng chữ cho trình đọc màn hình.
@@ -329,7 +501,12 @@ fn describe(f: &Figure) -> String {
     if !phases.is_empty() {
         s += &format!(", chia theo: {}", phases.join(", "));
     }
-    if f.slots.iter().flatten().any(|c| c.v.is_some()) {
+    for (_, _, label) in &f.mas {
+        s += &format!(", đường {label}");
+    }
+    if let Some(n) = f.rsi {
+        s += &format!(", kèm RSI {n}");
+    } else if f.slots.iter().flatten().any(|c| c.v.is_some()) {
         s += ", kèm cột khối lượng";
     }
     if !marked.is_empty() {
@@ -379,8 +556,30 @@ vung 50 60 X @3-1").unwrap_err().contains("@3-8"));
         assert_eq!(kl.matches("class=\"nen-kl ").count(), 2);
         assert!(kl.contains(">Khối lượng</text>") && kl.contains("kèm cột khối lượng"));
         assert!(!ngan.contains("nen-kl") && render("100 108 97 105 -5").is_err());
+        let cb = render("100 101 99 100 50\n100 103 99 102\n102 105 101 104\n104 107 103 106\ntb 2\ntbm 3 TBM\nrsi 2").unwrap();
+        assert!(cb.contains("class=\"nen-tb\"") && cb.contains("nen-tb2") && cb.contains("class=\"nen-cb\"") && cb.contains(">RSI 2</text>") && cb.contains(">TBM</text>"));
+        assert!(!cb.contains("nen-kl") && cb.contains("kèm RSI 2"));
+        assert!(render("100 101 99 100\ntb x").is_err() && render("100 101 99 100\nrsi 1").is_err());
+        let bb = render("100 101 99 100\n100 103 99 102\n102 105 101 104\nbb 2 2").unwrap();
+        assert_eq!(bb.matches("class=\"nen-bb\"").count(), 2);
+        assert!(bb.contains(">Bollinger 2, 2</text>"));
         let g = render("giai-phau\n100 108 97 105").unwrap();
         assert!(g.contains("Giá đóng cửa <tspan class=\"nen-gia\">105</tspan>") && g.contains(">Bóng dưới</text>"));
+    }
+
+    #[test]
+    fn trung_binh_va_rsi() {
+        let c: Vec<Option<f64>> = [1.0, 2.0, 3.0, 4.0].iter().map(|v| Some(*v)).collect();
+        assert_eq!(moving_average(&c, 2, false), vec![None, Some(1.5), Some(2.5), Some(3.5)]);
+        let e = moving_average(&c, 2, true);
+        assert_eq!(e[1], Some(1.5));
+        assert!((e[2].unwrap() - (3.0 * 2.0 / 3.0 + 1.5 / 3.0)).abs() < 1e-9);
+        assert_eq!(rsi_series(&c, 2), vec![None, None, Some(100.0), Some(100.0)]);
+        let d: Vec<Option<f64>> = [10.0, 11.0, 10.0, 11.0, 10.0].iter().map(|v| Some(*v)).collect();
+        let r = rsi_series(&d, 2);
+        assert!(r[2].is_some_and(|v| (v - 50.0).abs() < 1e-9));
+        let gap = vec![Some(1.0), Some(2.0), None, Some(3.0), Some(4.0)];
+        assert_eq!(moving_average(&gap, 2, false)[3], None);
     }
 
     #[test]

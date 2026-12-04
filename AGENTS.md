@@ -349,6 +349,7 @@ Kho tri thức chỉ có chữ. Hình minh hoạ nằm riêng ở `minh-hoa/<slu
   - thêm `| Nhãn` để tô nổi một cây nến; `| ^Nhãn` buộc nhãn nằm trên nến, `| _Nhãn` buộc nằm dưới;
   - `ngang 98 Hỗ trợ`: đường ngang; `vung 50 60 Gom hàng @1-6`: vùng giá (tuỳ chọn chỉ từ nến 1 tới 6);
   - `pha 5-12 Pha A`: dải dọc đánh dấu một pha, giai đoạn hay con sóng, nhãn ở mép trên (vd. năm pha Wyckoff, bốn giai đoạn gom – đẩy – xả – đạp);
+  - chỉ báo tự tính từ giá đóng cửa (không tự gõ số chỉ báo): `tb 20` đường trung bình cộng, `tbm 20` trung bình mũ, `bb 20 2` dải Bollinger, `rsi 14` RSI kiểu Wilder ở khung dưới (thay cho khối lượng, có mức 70 và 30). Muốn hình cho thấy một điều (RSI trên 70 lâu, phân kỳ), chọn chuỗi giá rồi tính thử trước khi vẽ;
   - `giai-phau`: ghi tên thân, bóng, giá mở/đóng/cao/thấp; `-`: chỗ trống.
   - Hình trên 22 nến tự thu hẹp nến và cao hơn để vừa trang; nên giữ dưới khoảng 35 nến.
 - **Bài học cần hình trực quan** (người dùng dặn 2026-12-04: "để học hiệu quả cần có cả hình ảnh trực quan"). Bài trading ở chặng Hiểu và Vận dụng có hình nến cho mỗi cấu trúc, mô hình, khái niệm chính mà người đọc cần "thấy" mới hiểu (vd. sơ đồ Wyckoff với các pha, hỗ trợ và kháng cự; định nghĩa xu hướng tăng, giảm; từng mô hình giá), cho ví dụ có số, và cho câu bài tập đọc biểu đồ. Viết bài mới hay thêm mục mới thì vẽ hình luôn trong cùng lần làm. Phương pháp đọc khối lượng (Wyckoff, VSA) thì vẽ kèm cột khối lượng.

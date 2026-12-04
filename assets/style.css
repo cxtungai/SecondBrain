@@ -1561,6 +1561,15 @@ mark {
 .nen-pha-ranh { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 2 4; opacity: 0.6; }
 .nen-pha-chu { font-size: 11px; font-weight: 700; fill: var(--muted); }
 .nen-kl { fill-opacity: 0.45; stroke-width: 0; }
+.nen-tb { fill: none; stroke: var(--accent); stroke-width: 1.6; }
+.nen-tb2 { stroke: var(--muted); stroke-dasharray: 5 3; }
+.nen-cb { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+.nen-bb { fill: none; stroke: var(--accent); stroke-width: 1.1; stroke-opacity: 0.7; }
+/* Màn hình hẹp: hình lớn không thu nhỏ quá 3/4 cỡ gốc (chữ còn đọc được), vuốt ngang để xem hết. */
+@media (max-width: 640px) {
+  .hinh-nen { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .hinh-nen svg { min-width: calc(var(--w, 0px) * 0.75); margin: 0; }
+}
 
 /* ---------- Số nguồn trong bài: "[2]" nhỏ trên dòng, bấm xem nguồn tại chỗ ---------- */
 .prose sup.cite {

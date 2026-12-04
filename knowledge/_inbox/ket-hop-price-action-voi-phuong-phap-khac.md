@@ -87,7 +87,7 @@ sources:
     credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây; đọc toàn văn chương mở đầu bản dịch tiếng Đức (tr. 17–30).
     accessed: 2026-11-30
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 research:
   keyword: price action kết hợp
   date: 2026-11-30
@@ -128,7 +128,7 @@ Cột của giai đoạn đạp giá suy ra từ chiều ngược của chiến 
 
 ### Đọc giai đoạn bằng khối lượng
 
-Wyckoff đọc thị trường bằng ba quy luật (Nguồn [3]):
+Wyckoff đọc thị trường bằng ba quy luật (Nguồn [3]); cách đọc khối lượng nói chung, không riêng Wyckoff, ở bài [[doc-khoi-luong]]:
 
 - **Cung và cầu:** cầu lớn hơn cung thì giá tăng, cung lớn hơn cầu thì giá giảm.
 - **Nguyên nhân và kết quả:** vùng đi ngang là "nguyên nhân", đợt giá sau đó là "kết quả". Cỡ của vùng, đo bằng cách đếm ngang trên biểu đồ điểm và hình (point and figure), dùng để ước lượng quãng đường của đợt giá sau.

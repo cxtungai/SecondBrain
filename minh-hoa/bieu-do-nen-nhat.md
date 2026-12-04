@@ -140,3 +140,28 @@ ten: (b) Nến giảm dài ngay sau một đợt giảm dài
 3680 3690 3630 3640
 3640 3645 3530 3540 | b
 ```
+
+## Giá mở cửa và giá đóng cửa: hai mốc tâm lý của phiên
+
+```nen
+ten: Giá đóng cửa là mốc xác nhận (Bitcoin, giả định): nến A vượt 100.000 trong phiên nhưng đóng cửa dưới — chưa xác nhận; nến B đóng cửa trên 100.000 — lần vượt được xác nhận
+96000 98500 95800 98200
+98200 101200 97800 99400 | ^A
+99400 99800 98200 98600
+98600 99300 97900 99100
+99100 99900 98800 99700
+99700 100900 99600 100700 | ^B
+ngang 100000 Kháng cự
+```
+
+## Câu 5: Vượt trong phiên hay vượt khi đóng cửa?
+
+```nen
+ten: Giá vàng (giả định): phiên 1 lên tới 4.030 nhưng đóng cửa 3.990; vài phiên sau, phiên 2 đóng cửa 4.020
+3950 3980 3940 3975
+3975 4030 3970 3990 | ^1
+3990 3995 3955 3960
+3960 3985 3950 3980
+3980 4025 3975 4020 | ^2
+ngang 4000 Kháng cự
+```

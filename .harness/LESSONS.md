@@ -122,3 +122,11 @@ Mỗi mục: lỗi gặp phải → nguyên nhân gốc → cách sửa → bằ
 - **Việc:** người dùng hỏi giới hạn 40 KB là của GitHub hay do agent đặt. Thực ra đây là quy tắc một phiên Claude tự đặt ngày 2026-11-25 (commit 9d1534d), không phải giới hạn của GitHub (GitHub cảnh báo ở 50 MB, chặn ở 100 MB mỗi file). Người dùng dặn: "không giữ cố định, cần linh hoạt để giữ bài viết thành một mạch đủ ý".
 - **Đã đổi:** `check_repo_size.mjs` không còn báo lỗi hay cảnh báo theo độ dài bài; bài trên 40 KB chỉ được nhắc (ℹ) đọc lại mạch bài. Giữ mức 300 KB mỗi file để chặn nhầm lẫn kiểu dán dữ liệu thô. Sửa theo: `AGENTS.md` ("Giữ kho nhẹ"), skill research, `KE-HOACH.md`.
 - **Bài học:** con số do agent tự đặt thì ghi rõ là đề xuất của agent, để người dùng biết mà chỉnh; đừng trình bày như giới hạn kỹ thuật. Lý do tách bài phải là mạch nội dung (phần tự đứng được), không phải dung lượng.
+
+## 2026-12-04 — Làm nốt kế hoạch: khối lượng, chỉ báo, nến Nhật, điện thoại
+
+- **Việc:** người dùng: "xem plan làm đến đâu rồi làm nốt đi". Đã viết `doc-khoi-luong`, `chi-bao-ky-thuat`, bổ sung `bieu-do-nen-nhat` (Nison chương 2–3), sửa cách hiện hình trên điện thoại; đánh dấu xong trong `KE-HOACH.md`.
+- **Hình chỉ báo tự tính, không tự gõ số:** thêm lệnh `tb`, `tbm`, `bb`, `rsi` vào `src/nen.rs` (tính từ giá đóng cửa như cách tính chuẩn: RSI của Wilder, dải Bollinger độ lệch chuẩn tổng thể). Để hình cho thấy đúng điều bài nói, viết chuỗi giá đóng cửa rồi tính thử RSI, dải Bollinger bằng một script nhỏ trước khi vẽ; RSI 9–14 trong vùng đi ngang ít khi chạm 30/70 vì làm trơn mạnh, nên hình vùng đi ngang dùng RSI 5. Số trong bài sửa theo số đã tính (vd. RSI 81 và 71 ở phân kỳ).
+- **Điện thoại:** hình 30 nến trở lên bị thu còn khoảng một nửa, chữ khoảng 5px. Đã cho hình trên màn hình hẹp không thu nhỏ quá 3/4 cỡ gốc (`--w` trên thẻ svg, `min-width` trong CSS) và vuốt ngang trong khung hình; trang không bị tràn.
+- **Bí danh chung chung gây gợi ý sai:** bí danh "Chỉ báo" làm `./sb check` gợi ý liên kết cho câu "chỉ báo được các trang" trong bài IndexNow (nghĩa "chỉ báo cho"). Bỏ bí danh một từ dễ trùng nghĩa thường.
+- **Bằng chứng:** `cargo test` 33/33; `./sb check --inbox` 0 lỗi; bộ dò nhãn đè 0 lỗi trên 48 hình của 5 trang; xem tận mắt trên bản xem trước, cả khổ 375px.

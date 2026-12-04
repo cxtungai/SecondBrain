@@ -149,7 +149,7 @@ Mỗi chủ đề ghi: kho đã có gì, nguồn gốc, nguồn tốt khác, tà
 - **Cộng đồng:** sổ tay mô hình nến (086), "Bắt đáy cùng nến đảo chiều + phân kỳ RSI" (022).
 
 ### 7. Chỉ báo kỹ thuật
-- **Kho:** còn thiếu (`[[chi-bao-ky-thuat]]`).
+- **Kho:** `chi-bao-ky-thuat` (bản nháp 2026-12-04). Đã đọc: Handbook chương 8 (tr. in 235–262; trang in = trang PDF − 26), Elder *Two Roads Diverged* bản dịch tr. 3–14, Droke phần giới thiệu và chương 1 (tr. 7–11), Nison phần 2 chương 13–14, và trang "Bollinger Band Rules" của chính Bollinger (tài liệu gốc, 22 quy tắc). Chưa đọc: Handbook chương 9, 11, 12, 21; tài liệu gốc của Wilder (RSI) và Appel (MACD).
 - **Nguồn:** Handbook có các chương:
   - 8 "Window Oscillators and Overlay Indicators" (tr. PDF 261);
   - 9 "Divergence Analysis" (293);
@@ -177,7 +177,7 @@ Gốc của các tỉ lệ (Elliott, Frost & Prechter) đã có trong kho qua EW
 Gốc là Goichi Hosoda: không có trong thư viện.
 
 ### 10. Khối lượng, VSA
-- **Kho:** bài `ket-hop-…` ghi còn thiếu bài riêng về đọc khối lượng.
+- **Kho:** `doc-khoi-luong` (bản nháp 2026-12-04). Đã đọc: Dormeier chương 4–7 (tr. in 32–91; trang in = trang PDF − 19), Coulling phần giới thiệu (tr. in 3–16; trang in = trang PDF − 1), Nison phần 2 chương 15. Chưa đọc: Dormeier chương 8–17 (khối lượng trong mô hình, OBV, VPCI), Handbook chương 6, Schabacker "General Review of Volume".
 - **Nguồn:**
   - Dormeier: khối lượng trong xu hướng (chương 7) và trong mô hình (chương 8), OBV và các chỉ báo tích luỹ, VPCI (chương 17), độ rộng thị trường;
   - Coulling: VPA trên forex với khối lượng tick;
@@ -283,10 +283,10 @@ Gốc là Goichi Hosoda: không có trong thư viện.
 ## Gợi ý thứ tự viết bài (đề xuất của agent, người dùng quyết)
 
 1. ~~Mô hình giá cổ điển~~ (đã viết 2026-12-01). Còn lại: Study V, VII; Handbook chương 13.
-2. ~~Cập nhật `mau-hinh-nen` theo bản dịch Nison, `ho-tro-va-khang-cu` theo Schabacker IX~~ (đã làm 2026-12-01). Còn lại: `bieu-do-nen-nhat` theo chương 3 của Nison.
+2. ~~Cập nhật `mau-hinh-nen` theo bản dịch Nison, `ho-tro-va-khang-cu` theo Schabacker IX~~ (đã làm 2026-12-01); ~~`bieu-do-nen-nhat` theo chương 3 của Nison~~ (2026-12-04).
 3. Đường xu hướng: Schabacker VIII.
-4. Chỉ báo kỹ thuật: Handbook chương 8–12, 21, Droke, Elder. Cần tìm thêm tài liệu gốc của Wilder, Appel, Bollinger.
-5. Đọc khối lượng: Dormeier, Coulling, Handbook chương 6.
+4. ~~Chỉ báo kỹ thuật~~ (đã viết 2026-12-04). Còn lại: tài liệu gốc Wilder, Appel; Handbook chương 9, 11, 12.
+5. ~~Đọc khối lượng~~ (đã viết 2026-12-04). Còn lại: Dormeier chương 8–17, Handbook chương 6.
 6. Khoảng trống giá: Schabacker VII.
 7. Phá vỡ giả: dựa vào gốc đã có trong kho.
 8. Tâm lý người giao dịch: Douglas.

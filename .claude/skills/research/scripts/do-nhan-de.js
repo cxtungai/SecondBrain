@@ -4,7 +4,8 @@
 // nhãn chạm thân/bóng nến, bị đường ngang gạch qua, tràn mép, hoặc đè lên chữ khác.
 const SLUGS = ['price-action', 'xu-huong-gia', 'ho-tro-va-khang-cu', 'bieu-do-nen-nhat', 'mau-hinh-nen', 'mau-hinh-gia-co-dien',
   'cac-loai-lenh-giao-dich', 'quy-trinh-giao-dich-price-action', 'quan-ly-rui-ro-giao-dich', 'so-sanh-cac-truong-phai-price-action',
-  'ket-hop-price-action-voi-phuong-phap-khac', 'kiem-chung-phuong-phap-giao-dich', 'cau-truc-wyckoff', 'phan-tich-ky-thuat'];
+  'ket-hop-price-action-voi-phuong-phap-khac', 'kiem-chung-phuong-phap-giao-dich', 'cau-truc-wyckoff', 'phan-tich-ky-thuat',
+  'doc-khoi-luong', 'chi-bao-ky-thuat'];
 (async () => {
   const host = document.createElement('div');
   host.style.cssText = 'position:absolute;left:0;top:0;width:900px;visibility:hidden';

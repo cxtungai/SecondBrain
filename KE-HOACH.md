@@ -29,9 +29,9 @@ Tiêu chí "xong":
 - [x] Bài chặng Hiểu và Vận dụng có Mục tiêu bài học, Ý chính cần nhớ, Bài tập có đáp án (`./sb check` không còn nhắc).
 - [x] Mọi bài trong lộ trình có hình nến ở mục cần hình, không nhãn bị đè (`kiem-hinh.mjs`, `do-nhan-de.js`) (2026-12-04).
 - [ ] **Người dùng duyệt các bài mẫu** trên Khu duyệt bài và chốt khung, hoặc nói chỗ cần sửa khung.
-- [ ] Hai bài còn thiếu để chủ đề Price action đủ: **đọc khối lượng** và **chỉ báo kỹ thuật** (`[[chi-bao-ky-thuat]]`). Tài liệu đã có trong thư viện; chờ người dùng chọn bài viết trước.
-- [ ] `bieu-do-nen-nhat`: bổ sung theo chương 3 sách Nison (bản dịch).
-- [ ] Xem các hình trên màn hình điện thoại.
+- [x] Hai bài còn thiếu để chủ đề Price action đủ: `doc-khoi-luong` (Dormeier, Coulling, Nison, Wyckoff) và `chi-bao-ky-thuat` (Lim, quy tắc của Bollinger, Nison, Elder, Droke), có hình và bài tập (2026-12-04).
+- [x] `bieu-do-nen-nhat`: bổ sung theo chương 2–3 sách Nison: định nghĩa dẫn sách gốc, giá mở cửa và giá đóng cửa là hai mốc tâm lý (2026-12-04).
+- [x] Xem các hình trên màn hình điện thoại: hình lớn giữ cỡ chữ đọc được, vuốt ngang để xem hết (2026-12-04).
 - [ ] Chốt khung vào workflow lần cuối sau khi người dùng duyệt: sửa bảng "Cấu trúc bài viết chuẩn" và template theo góp ý.
 
 ## 3. Các ý đã chốt (phải giữ khi làm)
@@ -63,13 +63,11 @@ Muốn làm việc nào dưới đây thì hỏi người dùng trước.
 ## 5. Bước tiếp theo (theo thứ tự)
 
 1. Người dùng duyệt các bài trong lộ trình Price action trên Khu duyệt bài (https://cxtungai.github.io/SecondBrain/duyet/); sửa theo góp ý.
-2. Viết bài còn thiếu theo lựa chọn của người dùng: đọc khối lượng hoặc chỉ báo kỹ thuật, theo đúng khung ở `AGENTS.md`, "Cấu trúc bài viết chuẩn", kèm hình.
-3. Bổ sung `bieu-do-nen-nhat` theo chương 3 Nison.
-4. Chốt khung sau khi duyệt; đánh dấu giai đoạn xong ở mục 2.
-5. Hỏi người dùng mục tiêu giai đoạn kế tiếp (vd. áp khung cho một chủ đề mới, hay viết bài SEO từ các bài đã duyệt), rồi ghi vào mục 2.
+2. Chốt khung sau khi duyệt; đánh dấu giai đoạn xong ở mục 2.
+3. Hỏi người dùng mục tiêu giai đoạn kế tiếp (vd. áp khung cho một chủ đề mới, hay viết bài SEO từ các bài đã duyệt), rồi ghi vào mục 2.
 
 ## 6. Nhật ký giai đoạn
 
 - 2026-11-25 → 11-30: dựng kho, Bàn làm việc, Khu duyệt bài, quy trình SEO/GEO; nghiên cứu Price action và lộ trình năm cấp; thư viện tài liệu phân tích kỹ thuật từ nhóm Telegram của người dùng.
 - 2026-12-01: lấp chỗ thiếu tài liệu gốc (Nison, Schabacker); bài mới mô hình giá cổ điển.
-- 2026-12-04: hình nến có dải pha, khối lượng; bài mới cấu trúc Wyckoff; hình cho cả lộ trình Price action; bảng "Cấu trúc bài viết chuẩn"; tạo file kế hoạch này; bỏ giới hạn 40 KB mỗi bài, độ dài linh hoạt theo mạch bài.
+- 2026-12-04: hình nến có dải pha, khối lượng; bài mới cấu trúc Wyckoff; hình cho cả lộ trình Price action; bảng "Cấu trúc bài viết chuẩn"; tạo file kế hoạch này; bỏ giới hạn 40 KB mỗi bài, độ dài linh hoạt theo mạch bài; hai bài mới đọc khối lượng và chỉ báo kỹ thuật; biểu đồ nến Nhật theo Nison chương 3; hình vẽ được đường trung bình, dải Bollinger, RSI; hình lớn đọc được trên điện thoại. Mọi việc giai đoạn này đã xong, chỉ còn chờ người dùng duyệt.

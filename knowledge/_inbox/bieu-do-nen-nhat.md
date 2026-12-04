@@ -11,7 +11,7 @@ sources:
     publisher: StockCharts.com — ChartSchool
     kind: education
     credibility: 3
-    credibility_note: Nguồn thứ cấp (trang giáo dục của nhà cung cấp phần mềm biểu đồ) tóm theo sách gốc của Nison và Morris; dùng vì chưa đọc được phần mô hình trong sách gốc.
+    credibility_note: Nguồn thứ cấp (trang giáo dục của nhà cung cấp phần mềm biểu đồ) tóm theo sách gốc của Nison và Morris; dùng để diễn giải thêm, cấu tạo nến đã đối chiếu với sách của Nison (Nguồn [6]).
     accessed: 2026-11-25
   - title: "Reading Price Charts Bar by Bar — Chapter 1: Price Action (trích đoạn của nhà xuất bản)"
     url: https://media.wiley.com/product_data/excerpt/52/04704439/0470443952.pdf
@@ -44,10 +44,20 @@ sources:
     kind: book
     credibility: 3
     primary: true
-    credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, nhưng chỉ đọc được chương mở đầu bản dịch tiếng Đức; phần tiêu chí từng mô hình chưa đọc được.
+    credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây; đọc chương mở đầu bản dịch tiếng Đức. Cấu tạo nến và cách đọc giá mở, giá đóng lấy ở bản lược dịch tiếng Việt (Nguồn [6]).
     accessed: 2026-11-25
+  - title: "Japanese Candlestick Charting Techniques — bản lược dịch tiếng Việt \"Biểu đồ kỹ thuật hình nến Nhật Bản\""
+    author: Steve Nison (phần 1 do Lê Trung Dũng, Nguyễn Thanh Quế lược dịch)
+    publisher: New York Institute of Finance (bản gốc tiếng Anh); bản lược dịch không ghi nhà xuất bản
+    date: 1991
+    kind: book
+    credibility: 3
+    primary: true
+    credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, qua bản lược dịch tiếng Việt; đọc chương 2 (đoạn về Homma) và chương 3 (cấu tạo biểu đồ nến). Bản lược dịch có thể bỏ bớt chi tiết và số trang khác bản gốc, nên dẫn theo chương.
+    note: "Dùng cho: định nghĩa, cấu tạo nến, ý nghĩa giá mở và giá đóng"
+    accessed: 2026-12-04
 created: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-04
 research:
   keyword: Price action
   date: 2026-11-25
@@ -56,7 +66,7 @@ research:
 
 ## Định nghĩa
 
-**Biểu đồ nến Nhật** (candlestick chart) là cách vẽ giá trong đó mỗi phiên (một ngày, một giờ, năm phút…) là một "cây nến" thể hiện bốn mức giá. Giá mở cửa và đóng cửa tạo thành **thân nến**, giá cao nhất và thấp nhất là hai đầu **bóng nến** (còn gọi là râu nến) (Nguồn [1]). Ưu điểm của nến so với biểu đồ đường là cho thấy ngay **bên mua hay bên bán đã thắng phiên đó**, và thắng áp đảo hay sít sao (Nguồn [1][2]).
+**Biểu đồ nến Nhật** (candlestick chart) là cách vẽ giá trong đó mỗi phiên (một ngày, một giờ, năm phút…) là một "cây nến" thể hiện bốn mức giá. Giá mở cửa và đóng cửa tạo thành **thân nến**, giá cao nhất và thấp nhất là hai đầu **bóng nến** (còn gọi là râu nến) (Nguồn [6], chương 3). Ưu điểm của nến so với biểu đồ đường là cho thấy ngay **bên mua hay bên bán đã thắng phiên đó**, và thắng áp đảo hay sít sao (Nguồn [1][2]).
 
 ## Mục tiêu bài học
 
@@ -64,20 +74,22 @@ Sau bài này bạn sẽ:
 
 - đọc được bốn mức giá (mở cửa, đóng cửa, cao nhất, thấp nhất) trên một cây nến;
 - giải thích được thân nến và bóng nến cho biết gì về bên mua và bên bán;
+- giải thích được vì sao giá mở cửa và giá đóng cửa là hai mốc tâm lý của phiên;
 - giải thích được vì sao một cây nến phải đọc trong bối cảnh, và nến không cho biết điều gì.
 
 ## Giải thích
 
 ### Cấu tạo một cây nến
 
-- **Thân nến** (real body): khoảng giữa giá mở cửa và giá đóng cửa. Đóng cửa cao hơn mở cửa thì thân rỗng hoặc xanh (lực mua); đóng cửa thấp hơn thì thân đặc hoặc đỏ (lực bán). Phần mềm cho đổi màu tuỳ ý, nên cần xem quy ước của từng nền tảng (Nguồn [1][3]).
-- **Bóng trên, bóng dưới** (shadow, wick): phần giá vượt lên trên hoặc xuống dưới thân. Đỉnh bóng trên là giá cao nhất, đáy bóng dưới là giá thấp nhất phiên (Nguồn [1]).
+- **Thân nến** (real body): phần dày nhất của cây nến, khoảng giữa giá mở cửa và giá đóng cửa. Đóng cửa cao hơn mở cửa thì thân rỗng (trắng); đóng cửa thấp hơn thì thân tô kín (đen). Người dùng đổi được màu (Nguồn [6], chương 3); phần mềm ngày nay hay dùng xanh cho nến tăng, đỏ cho nến giảm, nên cần xem quy ước của từng nền tảng (Nguồn [1][3]).
+- **Bóng trên, bóng dưới** (shadow, wick): những đường mảnh phía trên và phía dưới thân, thể hiện các mức giá cực trị của phiên. Đỉnh bóng trên là giá cao nhất, đáy bóng dưới là giá thấp nhất phiên (Nguồn [6], chương 3).
+- **Thân quan trọng hơn bóng.** Với người Nhật, thân nến là chuyển động giá chính của phiên; bóng nến thường được xem là những dao động bên ngoài (Nguồn [6], chương 3).
 - Nến **không cho biết thứ tự** giao dịch giữa lúc mở và lúc đóng cửa (Nguồn [1]). Muốn biết giá đi lên trước hay xuống trước thì phải xem khung thời gian nhỏ hơn (Nguồn [2]).
 
 ### Đọc thân nến: ai thắng, thắng mạnh hay yếu
 
 - **Thân dài** = lực mua (hoặc bán) mạnh; **thân ngắn** = giá đi ngang, hai bên giằng co (Nguồn [1]).
-- **Nến tăng dài**: bên mua kiểm soát. **Nến giảm dài**: bên bán kiểm soát (Nguồn [1]).
+- **Nến giảm dài**: phiên mở cửa gần giá cao nhất và đóng cửa gần giá thấp nhất, bên bán kiểm soát. **Nến tăng dài** thì ngược lại: biên độ rộng, mở gần giá thấp nhất, đóng gần giá cao nhất. Nến thân nhỏ thể hiện cuộc giằng co giữa bên mua và bên bán (Nguồn [6], chương 3).
 - Vị trí đổi ý nghĩa: một nến giảm dài sau đợt tăng dài có thể đánh dấu bước ngoặt hoặc kháng cự. Sau đợt giảm dài, nó có thể là dấu hiệu bán tháo hoảng loạn (Nguồn [1]).
 - **Marubozu** (nến không bóng): tăng thì mở ở giá thấp nhất và đóng ở giá cao nhất; một bên thắng tuyệt đối suốt phiên (Nguồn [1]).
 - Mọi thanh chia thành hai loại: **thanh [[xu-huong-gia|xu hướng]]** (có thân rõ, một bên kiểm soát) và **thanh cân bằng** (thân nhỏ, như một vùng đi ngang thu nhỏ). Trong xu hướng mạnh, thanh xu hướng không có bóng ở phía đóng cửa cho thấy sức mạnh kéo dài tới tận cuối phiên (Nguồn [2]).
@@ -88,6 +100,14 @@ Sau bài này bạn sẽ:
 - **Bóng dưới dài, bóng trên ngắn:** bên bán đã đẩy giá xuống sâu nhưng bên mua kéo lên lại (Nguồn [1]). Bóng dưới dài là dấu hiệu lực bán đã bị từ chối và bên mua kiểm soát thanh (Nguồn [2]).
 - **Thân nhỏ, hai bóng dài** (con quay, spinning top): lưỡng lự. Sau đợt tăng dài, nó cho thấy bên mua đang yếu đi (Nguồn [1]).
 - **Doji** (giá mở ≈ giá đóng): đứng một mình thì trung tính; ý nghĩa đến từ bối cảnh trước và xác nhận sau. Doji chuồn chuồn (bóng dưới dài) và doji bia mộ (bóng trên dài) mang ý nghĩa đảo chiều tuỳ vị trí (Nguồn [1]).
+
+### Giá mở cửa và giá đóng cửa: hai mốc tâm lý của phiên
+
+Người Nhật đặc biệt chú ý tới quan hệ giữa giá mở cửa và giá đóng cửa, vì hai mức này thể hiện "cảm giác" của cả phiên (Nguồn [6], chương 3).
+
+- **Giá mở cửa là hướng ban đầu của phiên.** Một câu nói của người Nhật ví giờ đầu tiên của buổi sáng như bánh lái của cả ngày. Lúc mở cửa, tin tức và tin đồn từ đêm trước được sàng lọc và phản ánh cùng một lúc; sau đó người mua, người bán có một mốc để chờ mua hay bán. Đôi khi các nhà buôn lớn cố lái thị trường ngay lúc mở cửa bằng lệnh mua hoặc bán lớn, người Nhật gọi là "cuộc tấn công buổi sáng" (Nguồn [6], chương 3).
+- **Giá đóng cửa là mốc xác nhận.** Người phân tích kỹ thuật thường chờ giá đóng cửa để xác nhận một lần vượt quan trọng, và nhiều hệ thống giao dịch trên máy tính, như đường trung bình, tính bằng giá đóng cửa. Lệnh lớn dồn vào gần lúc đóng cửa để tác động lên giá đóng cửa được gọi là "cuộc tấn công ban đêm" (Nguồn [6], chương 3).
+- **Tên gọi mang theo tâm lý.** Nison cho rằng phân tích kỹ thuật là cách duy nhất để đo cảm xúc của thị trường, và tên gọi các mô hình nến làm điều đó rõ hơn: nghe "người treo cổ" hay "mây đen che phủ" là biết thị trường đang yếu; "sao hôm" xuất hiện trước khi trời tối là mô hình giảm, "sao mai" xuất hiện trước bình minh là mô hình tăng (Nguồn [6], chương 3). Các mô hình này ở [[mau-hinh-nen]].
 
 ### Đọc nến trong bối cảnh
 
@@ -100,7 +120,7 @@ Một cây nến chỉ là một phần thông tin. Một thanh đảo chiều �
 ### Lịch sử (tóm tắt)
 
 - Câu chuyện thường được kể: thương nhân gạo Munehisa Homma (1724–1803) ở Sakata, Nhật Bản là "cha đẻ" của biểu đồ nến. Ngay Wikipedia cũng chỉ viết là ông "đôi khi được coi là" như vậy (Nguồn [3][4]).
-- Theo chính Nison, kỹ thuật nến được người Viễn Đông hoàn thiện qua nhiều thế hệ bằng kinh nghiệm, và đã bị che giấu với phương Tây hơn một trăm năm. Cuốn *Japanese Candlestick Charting Techniques* (1991) của ông lần đầu giới thiệu chi tiết nến Nhật cho phương Tây. Ông kể đã biết tới nến năm 1987 qua một nữ môi giới người Nhật, người dùng từ "cửa sổ" cho thứ mà phương Tây gọi là khoảng trống giá (Nguồn [5]). Trong cuốn *Beyond Candlesticks* (1994), chính ông viết rằng ít có khả năng Homma đã dùng biểu đồ nến, và nhiều khả năng nó ra đời đầu thời Minh Trị, cuối thế kỷ 19 (Nguồn [3]).
+- Theo chính Nison, kỹ thuật nến được người Viễn Đông hoàn thiện qua nhiều thế hệ bằng kinh nghiệm, và đã bị che giấu với phương Tây hơn một trăm năm. Cuốn *Japanese Candlestick Charting Techniques* (1991) của ông lần đầu giới thiệu chi tiết nến Nhật cho phương Tây. Trong cuốn đó, ông kể Homma đã phân tích giá gạo nhiều năm trước để hiểu tâm lý người buôn, và các nguyên tắc giao dịch của Homma về sau được phát triển thành phương pháp biểu đồ nến (Nguồn [6], chương 2). Ông kể đã biết tới nến năm 1987 qua một nữ môi giới người Nhật, người dùng từ "cửa sổ" cho thứ mà phương Tây gọi là khoảng trống giá (Nguồn [5]). Trong cuốn *Beyond Candlesticks* (1994), chính ông viết rằng ít có khả năng Homma đã dùng biểu đồ nến, và nhiều khả năng nó ra đời đầu thời Minh Trị, cuối thế kỷ 19 (Nguồn [3]).
 
 ## Ví dụ
 
@@ -153,7 +173,13 @@ Một nến giảm dài xuất hiện (a) ngay sau một đợt tăng dài, (b) 
 
 **Đáp án:** (a) Sau đợt tăng dài, nến giảm dài có thể đánh dấu bước ngoặt hoặc kháng cự. (b) Sau đợt giảm dài, nó có thể là dấu hiệu bán tháo hoảng loạn. Cùng một hình dạng, vị trí làm đổi ý nghĩa.
 
-### Câu 5: Ai phát minh ra biểu đồ nến?
+### Câu 5: Vượt trong phiên hay vượt khi đóng cửa?
+
+Giá vàng có kháng cự ở 4.000 USD. Phiên thứ nhất giá lên tới 4.030 nhưng đóng cửa ở 3.990. Vài phiên sau, một phiên đóng cửa ở 4.020. Phiên nào cho thấy giá đã vượt kháng cự? Vì sao?
+
+**Đáp án:** **Phiên thứ hai.** Người phân tích kỹ thuật thường chờ giá đóng cửa để xác nhận một lần vượt quan trọng. Phiên thứ nhất chỉ vượt trong phiên rồi bị ép xuống, đóng cửa vẫn dưới 4.000, nên chưa xác nhận; bóng trên dài của nó còn cho thấy giá đã bị từ chối ở trên 4.000.
+
+### Câu 6: Ai phát minh ra biểu đồ nến?
 
 Nhiều trang viết "Homma phát minh ra biểu đồ nến ở thế kỷ 18". Câu này có chắc chắn đúng không?
 
@@ -176,6 +202,10 @@ Doji là nến có giá mở và giá đóng gần bằng nhau, thể hiện hai
 ### Ai phát minh ra biểu đồ nến?
 
 Câu trả lời phổ biến là thương nhân gạo Munehisa Homma ở thế kỷ 18 (Nguồn [4]). Tuy vậy, Steve Nison, người đưa biểu đồ nến sang phương Tây, cho rằng nhiều khả năng nó ra đời cuối thế kỷ 19 (Nguồn [3]).
+
+## Câu hỏi còn mở
+
+- Cấu tạo nến và ý nghĩa giá mở, giá đóng đọc qua bản lược dịch tiếng Việt sách của Nison (chương 2–3), chưa đối chiếu bản gốc tiếng Anh.
 
 ## Liên quan
 
