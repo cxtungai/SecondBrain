@@ -4,9 +4,9 @@
     {
       "id": "secondbrain",
       "path": ".",
-      "instructions": ["AGENTS.md", "CLAUDE.md", ".claude/skills/project-harness/SKILL.md"],
+      "instructions": ["AGENTS.md", "CLAUDE.md", "KE-HOACH.md", ".claude/skills/project-harness/SKILL.md"],
       "required_files": [".harness/WORKFLOW.md", "sb", "cau-hinh.yml", "Cargo.toml"],
-      "inputs": ["CLAUDE.md", "README.md", "cau-hinh.yml", "Cargo.toml", "Cargo.lock", "sb", "Mo-Second-Brain.bat", "Mo-Second-Brain.command", "src", "templates", "assets", "knowledge", "articles", ".claude/skills", ".github", ".harness/checks", ".harness/tests"],
+      "inputs": ["CLAUDE.md", "README.md", "cau-hinh.yml", "Cargo.toml", "Cargo.lock", "sb", "Mo-Second-Brain.bat", "Mo-Second-Brain.command", "src", "templates", "assets", "knowledge", "articles", ".claude/skills", ".github", ".harness/checks", ".harness/tests", "KE-HOACH.md"],
       "checks": [
         {"name": "Second Brain: ./sb check (liên kết, nguồn, frontmatter, bài viết)", "argv": ["{node}", "{workspace}/.harness/checks/check_secondbrain.mjs", "check"], "timeout_ms": 600000},
         {"name": "Second Brain: ./sb build (dựng toàn bộ trang web, bắt lỗi giao diện/template)", "argv": ["{node}", "{workspace}/.harness/checks/check_secondbrain.mjs", "build"], "timeout_ms": 600000},

@@ -2,6 +2,8 @@
 
 Second Brain là kho tri thức chuyên môn **đã được người dùng đọc, hiểu và duyệt**, đăng thành website và xuất thành dữ liệu cho AI agent viết content. Mọi tri thức nằm trong `knowledge/` dưới dạng Markdown, liên kết với nhau bằng `[[wikilink]]`.
 
+**Kế hoạch dự án: [`KE-HOACH.md`](KE-HOACH.md)** ghi mục tiêu của dự án, mục tiêu giai đoạn hiện tại (tiêu chí "xong"), các ý đã chốt, việc không làm và bước tiếp theo. Mọi agent đọc file này trước khi làm và bám theo nó; việc ngoài kế hoạch thì hỏi người dùng trước (người dùng dặn 2026-12-04).
+
 Nguyên tắc cốt lõi: **AI nghiên cứu và đề xuất, người dùng duyệt, chỉ tri thức đã duyệt mới lên web.** Không bao giờ tự đăng hay tự đổi `status` thành `verified` khi người dùng chưa duyệt. Bản nháp chỉ hiện ở **Khu duyệt bài** (`/duyet/` trên web): `noindex`, chặn trong `robots.txt`, không vào sitemap, `llms.txt`, `knowledge.json`, tìm kiếm hay đồ thị công khai.
 
 **Người dùng không rành kỹ thuật.** Họ làm việc qua: nói chuyện với bạn (Claude) bằng tiếng Việt, và duyệt bài ở một trong hai nơi:
@@ -242,6 +244,21 @@ Người dùng dặn (2026-11-26): bài cấp **Hiểu** và **Vận dụng** ph
 - Hình cho một câu: `minh-hoa/<slug>.md`, mục `## Câu 1: …` (cùng tên tiêu đề câu). Hình nằm sau đề, trước đáp án ẩn.
 - `./sb check` cảnh báo bản nháp cấp Hiểu / Vận dụng thiếu một trong hai mục, và câu bài tập thiếu đáp án. Trang bài hiện "📝 N bài tập tự kiểm tra"; `knowledge.json` có `exercises` (số câu).
 
+### Cấu trúc bài viết chuẩn (mẫu: chủ đề Price action)
+
+Người dùng dặn (2026-12-04): giai đoạn này mục tiêu là dựng được **một cấu trúc bài viết dùng lại được**, lấy chủ đề Price action làm mẫu. Viết chủ đề mới thì theo đúng khung dưới đây, mở bài Price action cùng loại ra làm mẫu. Các quy tắc chi tiết đã nằm ở các mục trên ("Ghi chú", "Lộ trình học", "Mục tiêu bài học và bài tập") và mục "Hình minh hoạ"; bảng này gom chúng thành thứ tự mục của từng loại bài và chỗ đặt hình.
+
+| Loại bài (cấp) | Thứ tự mục | Hình đặt ở đâu | Bài mẫu |
+| --- | --- | --- | --- |
+| `topic` (Biết, rồi bản đồ lộ trình) | Câu định nghĩa (tài liệu gốc) → Tổng quan: nguồn gốc, nguyên lý cốt lõi, các thành phần, cách dùng tóm tắt → Lộ trình học (các chặng Hiểu → Vận dụng → Phân tích, đánh giá → Sáng tạo; mỗi chặng dẫn bài con) → Tài liệu gốc → Câu hỏi còn mở → FAQ → Liên quan | Nguyên lý cốt lõi, các thành phần, cách dùng; điểm yếu nào "nhìn thấy được" (vd. cùng một vùng đi ngang, hai kết cục) | `price-action`, `phan-tich-ky-thuat` |
+| `concept` (Hiểu) | Định nghĩa → Mục tiêu bài học → Giải thích (mỗi mục: ý chính, tâm lý người mua bán đứng sau) → Ví dụ có số → Hiểu sai thường gặp → Ý chính cần nhớ → Bài tập → FAQ → Câu hỏi còn mở → Liên quan | Định nghĩa (nếu nhìn mới hiểu), mỗi mục Giải thích có cấu trúc trên biểu đồ, Ví dụ (đúng số), câu bài tập đọc biểu đồ | `xu-huong-gia`, `ho-tro-va-khang-cu`, `bieu-do-nen-nhat`, `cau-truc-wyckoff` |
+| `framework` (Vận dụng) | Mục đích → Mục tiêu bài học → Các bước / thành phần → Ví dụ áp dụng → Lưu ý & giới hạn → Ý chính cần nhớ → Bài tập → FAQ → Câu hỏi còn mở → Liên quan | Mỗi bước có thao tác trên biểu đồ, mỗi mô hình; Ví dụ áp dụng vẽ đủ mức vào lệnh, dừng lỗ, mục tiêu; câu bài tập có số | `mau-hinh-nen`, `mau-hinh-gia-co-dien`, `quy-trinh-giao-dich-price-action`, `quan-ly-rui-ro-giao-dich`, `cac-loai-lenh-giao-dich` |
+| Phân tích, đánh giá (`concept`, `framework`, `fact`) | Bảng so sánh theo tiêu chí, điểm chung, khác nhau; hay các bước tự kiểm chứng; hay dữ kiện có nguồn | Một hình đặt các hiện tượng cạnh nhau; bước chia dữ liệu trong mẫu, ngoài mẫu. Ghi chú `fact` là số liệu nghiên cứu: không cần hình nến | `so-sanh-cac-truong-phai-price-action`, `kiem-chung-phuong-phap-giao-dich`, `nghien-cuu-hieu-qua-phan-tich-ky-thuat` |
+| `framework` (Sáng tạo) | Mỗi cách ghép: phương pháp kia nhìn thị trường ra sao, dấu hiệu từng giai đoạn, các bước, ví dụ có số, khi nào hỏng | Chu kỳ, giai đoạn (dải `pha`), dấu hiệu khối lượng, ví dụ ghép có số | `ket-hop-price-action-voi-phuong-phap-khac` |
+| `source` | Bản đồ một cuốn sách | Chỉ khi tác giả có ví dụ bằng số | `wyckoff-how-i-trade-and-invest` |
+
+Không cần hình: mục chỉ có chữ hay phép tính (lịch sử, tên lệnh dạng bảng, toán học thua lỗ, quy tắc 2%), FAQ, Câu hỏi còn mở. Viết xong một chủ đề, chạy `node .claude/skills/research/scripts/kiem-hinh.mjs --chu-de <slug>` để thấy mục nào còn thiếu hình, rồi tự quyết mục đó có cần hình không.
+
 ## Bài viết SEO/GEO
 
 Mục đích chính của site là tri thức. Bài viết là **bài con** kéo traffic từ Google / AI search về tri thức — không thay thế, không làm sai lệch tri thức.
@@ -317,7 +334,7 @@ Người dùng dặn (2026-11-29): trọng tâm của kho trading là **phân t�
 Git giữ mọi phiên bản mãi mãi, nên file lớn đã commit thì không thu nhỏ lại được.
 
 - `knowledge/` và `articles/` **chỉ chứa Markdown**. Không lưu PDF, ảnh hay bản lưu trang web; ghi link trong `sources`.
-- Mỗi ghi chú một ý, dưới ~25 KB (tối đa 40 KB). Dài hơn thì tách thành chủ đề + ghi chú con.
+- **Độ dài bài linh hoạt, không có giới hạn cố định** (người dùng dặn 2026-12-04: "cần linh hoạt để giữ bài viết thành một mạch đủ ý"). Ưu tiên một bài liền mạch, đủ ý; không cắt bài hay bỏ ý chỉ vì dung lượng. Tách thành bài con khi một phần là một chủ đề tự đứng được mà người đọc có thể tìm riêng (vd. cấu trúc Wyckoff tách khỏi bài kết hợp), hoặc khi bài đã lạc mạch. Bài trên 40 KB, `check_repo_size.mjs` chỉ nhắc đọc lại mạch bài.
 - Không chép lại nội dung đã có ở ghi chú khác: tóm một câu rồi `[[liên kết]]` sang. Một tài liệu được nhiều ghi chú dùng và cần mô tả dài thì tạo ghi chú `source` cho nó.
 - Bước `verify` của harness chạy `.harness/checks/check_repo_size.mjs` để kiểm các quy tắc này. Thư mục `bin/`, `target/`, `dist/` đã bỏ khỏi git; web được dựng lại trên GitHub Actions mỗi lần đưa lên.
 
@@ -328,10 +345,16 @@ Kho tri thức chỉ có chữ. Hình minh hoạ nằm riêng ở `minh-hoa/<slu
 - Mỗi mục `## <tiêu đề một mục trong bài>` trong file hình được chèn vào **cuối mục đó** trên trang. Sửa tên mục trong bài thì sửa cả ở đây; `./sb check` cảnh báo mục không khớp.
 - Hình nến viết bằng khối ```nen, mỗi dòng một lệnh (chi tiết đầu file `src/nen.rs`):
   - `ten: Tiêu đề hình`: chú thích dưới hình;
-  - `mở cao thấp đóng`, vd. `100 108 97 105`; thêm `| Nhãn` để tô nổi một cây nến;
+  - `mở cao thấp đóng`, vd. `100 108 97 105`; thêm số thứ 5 là **khối lượng** (`100 108 97 105 250`): hiện dải cột khối lượng dưới hình;
+  - thêm `| Nhãn` để tô nổi một cây nến; `| ^Nhãn` buộc nhãn nằm trên nến, `| _Nhãn` buộc nằm dưới;
   - `ngang 98 Hỗ trợ`: đường ngang; `vung 50 60 Gom hàng @1-6`: vùng giá (tuỳ chọn chỉ từ nến 1 tới 6);
+  - `pha 5-12 Pha A`: dải dọc đánh dấu một pha, giai đoạn hay con sóng, nhãn ở mép trên (vd. năm pha Wyckoff, bốn giai đoạn gom – đẩy – xả – đạp);
   - `giai-phau`: ghi tên thân, bóng, giá mở/đóng/cao/thấp; `-`: chỗ trống.
-- Hình phải **đúng định nghĩa trong bài** (vd. búa: bóng dưới ít nhất gấp đôi thân, sau đà giảm). Số liệu ví dụ lấy đúng số trong bài. Không lưu file ảnh, không chép hình trong sách.
+  - Hình trên 22 nến tự thu hẹp nến và cao hơn để vừa trang; nên giữ dưới khoảng 35 nến.
+- **Bài học cần hình trực quan** (người dùng dặn 2026-12-04: "để học hiệu quả cần có cả hình ảnh trực quan"). Bài trading ở chặng Hiểu và Vận dụng có hình nến cho mỗi cấu trúc, mô hình, khái niệm chính mà người đọc cần "thấy" mới hiểu (vd. sơ đồ Wyckoff với các pha, hỗ trợ và kháng cự; định nghĩa xu hướng tăng, giảm; từng mô hình giá), cho ví dụ có số, và cho câu bài tập đọc biểu đồ. Viết bài mới hay thêm mục mới thì vẽ hình luôn trong cùng lần làm. Phương pháp đọc khối lượng (Wyckoff, VSA) thì vẽ kèm cột khối lượng.
+- Hình phải **đúng định nghĩa trong bài** (vd. búa: bóng dưới ít nhất gấp đôi thân, sau đà giảm). Số liệu ví dụ lấy đúng số trong bài; nhãn sự kiện trên hình chỉ dùng tên đã có trong bài. Không lưu file ảnh, không chép hình trong sách.
+- **Mục nào cần hình:** xem bảng ở mục "Cấu trúc bài viết chuẩn"; liệt kê mục còn thiếu hình bằng `node .claude/skills/research/scripts/kiem-hinh.mjs --chu-de <slug>` (hoặc `kiem-hinh.mjs <slug> …`). Bài có hai trường hợp so sánh (a/b, X/Y, có/không) thì vẽ hai hình riêng trong cùng mục, mỗi hình một tiêu đề.
+- **Xem tận mắt trước khi đẩy:** mở bản xem trước (`./sb mo`, hoặc cấu hình `ban-lam-viec` trong `.claude/launch.json`) và nhìn từng hình. Nhãn đặt dưới một nến trong đoạn giá đang giảm hay bị nến kế tiếp che, nhãn đặt sát đường ngang hay bị gạch ngang qua: chuyển nhãn sang nến khác, rút ngắn, hoặc dùng `^`/`_`. Nhãn ở cây nến cuối dễ tràn sang chữ của đường ngang bên phải: thêm một cây nến sau nó hoặc rút ngắn nhãn. Nhiều hình thì dò tự động trước bằng `.claude/skills/research/scripts/do-nhan-de.js` (dán vào trình duyệt trên bản xem trước), rồi mới nhìn tận mắt.
 - Trong `articles/` có thể viết khối ```nen ngay trong bài, vì bài viết đã là lớp web.
 
 ## Lệnh

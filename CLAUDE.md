@@ -2,12 +2,14 @@
 
 ## Riêng cho Claude Code
 
+- **Bám theo kế hoạch `KE-HOACH.md`** (người dùng dặn 2026-12-04: "cứ bám theo plan mà làm, tránh đi lệch hướng"). Đầu mỗi phiên, đọc mục tiêu dự án và mục tiêu giai đoạn hiện tại trong file đó. Trước mỗi việc, xem việc đó phục vụ mục tiêu nào; việc nằm ngoài kế hoạch hay trong mục "Không làm" thì nói với người dùng và hỏi trước. Người dùng đổi hướng thì sửa kế hoạch trước rồi mới làm; xong hạng mục nào thì đánh dấu và ghi nhật ký trong file ngay lần đó. Danh sách việc hiện trong app (task list) chỉ là các bước của một lượt; mục tiêu lâu dài nằm ở `KE-HOACH.md`.
 - Trả lời người dùng bằng tiếng Việt, ngắn gọn, bằng lời thường — người dùng **không rành kỹ thuật**. Đừng bắt họ gõ lệnh hay sửa YAML; bạn chạy `./sb …` thay họ. Khi cần họ đọc/duyệt: đưa link **Khu duyệt bài** trên web (https://cxtungai.github.io/SecondBrain/duyet/, cập nhật 2–3 phút sau khi bản nháp lên nhánh mặc định). Họ thường dùng web trên trình duyệt (cloud), không chạy chương trình trên máy; Bàn làm việc (bấm đúp `Mo-Second-Brain`) chỉ là lựa chọn phụ.
 - Skill của dự án nằm trong `.claude/skills/`: `/research <từ khoá>`, `/publish <file>`, `/connect`, `/seo-article <từ khoá>`, `/write-content <đề bài>`, `/quy-trinh-seo-geo [kiem-tra|trang-moi|ten-mien|do-luong]`. Người dùng thường nói bằng lời ("nghiên cứu Price action", "viết bài SEO về …", "đăng bài X") — hãy dùng skill tương ứng.
 - **Có cập nhật mới thì cập nhật workflow ngay, trong cùng lần làm** (người dùng dặn 2026-11-29, để không bị sót). Cập nhật mới là: quy tắc người dùng vừa dặn, cách làm mới vừa tìm ra, script mới, hướng nghiên cứu mới. Ghi vào đúng chỗ để phiên sau (trên máy, trên cloud, agent khác) cũng làm theo:
 
   | Loại cập nhật | Ghi vào |
   | --- | --- |
+  | Mục tiêu dự án, mục tiêu giai đoạn, tiêu chí "xong", bước tiếp theo, việc không làm | `KE-HOACH.md` |
   | Quy tắc viết bài, nguồn, cấu trúc ghi chú, hướng nghiên cứu | `AGENTS.md` (mục liên quan, và mục "Quy trình" nếu đổi các bước); `knowledge/_templates/` nếu đổi khung bài |
   | Cách tìm, đọc, chấm nguồn; script đọc nguồn | `.claude/skills/research/` (`SKILL.md`, `references/`, `scripts/`) |
   | SEO/GEO, từ khoá, câu hỏi người đọc | `.claude/skills/quy-trinh-seo-geo/` (`SKILL.md`, `NHAT-KY.md`, `trang-thai.md`, `tu-khoa/`) |
