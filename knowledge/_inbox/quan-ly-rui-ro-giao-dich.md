@@ -75,7 +75,7 @@ sources:
     credibility_note: Tài liệu gốc, đọc toàn văn chương 1; tác giả bán khoá học.
     accessed: 2026-11-25
 created: 2026-11-26
-updated: 2026-11-30
+updated: 2026-12-04
 research:
   keyword: Price action
   date: 2026-11-26
@@ -135,11 +135,11 @@ Quản lý rủi ro đi cùng việc chọn lệnh có lợi nhuận dự kiến
 
 ## Ví dụ áp dụng
 
-Tài khoản giao dịch 200 triệu đồng (số giả định).
+Tài khoản giao dịch 50.000 USD (số giả định).
 
-1. **Rủi ro tối đa mỗi lệnh (2%):** 200 triệu × 2% = 4 triệu đồng.
-2. **Lệnh dự định:** mua ở 25.400 đồng, dừng lỗ 24.400 đồng, tức rủi ro 1.000 đồng mỗi cổ phiếu.
-3. **Khối lượng tối đa:** 4.000.000 ÷ 1.000 = 4.000 cổ phiếu. Giá trị lệnh khoảng 101,6 triệu đồng, tức gần một nửa tài khoản, dù số tiền có thể mất chỉ là 2%.
+1. **Rủi ro tối đa mỗi lệnh (2%):** 50.000 × 2% = 1.000 USD.
+2. **Lệnh dự định:** mua Bitcoin ở 100.000 USD, dừng lỗ 96.000 USD, tức rủi ro 4.000 USD mỗi Bitcoin.
+3. **Khối lượng tối đa:** 1.000 ÷ 4.000 = 0,25 Bitcoin. Giá trị lệnh khoảng 25.000 USD, tức một nửa tài khoản, dù số tiền có thể mất chỉ là 2%.
 4. **Sau ba lệnh thua liên tiếp,** mỗi lệnh khoảng 2%, tài khoản đã mất khoảng 6%. Theo tinh thần quy tắc 6%, đây là lúc lùi lại, không vào thêm lệnh (Nguồn [2]).
 
 Ví dụ chỉ minh hoạ cách tính, **không phải khuyến nghị**.
@@ -165,11 +165,11 @@ Tự làm trước, rồi mới mở đáp án. Mọi con số là **giả đị
 
 ### Câu 1: Tính khối lượng lệnh
 
-Tài khoản giao dịch 150 triệu đồng, bạn theo quy tắc 2%. Bạn định mua ở 40.000 đồng, dừng lỗ ở 38.500 đồng. Được mua tối đa bao nhiêu cổ phiếu?
+Tài khoản giao dịch 30.000 USD, bạn theo quy tắc 2%. Bạn định mua vàng ở 4.000 USD/ounce, dừng lỗ ở 3.970. Được mua tối đa bao nhiêu ounce?
 
-**Gợi ý:** Tính số tiền tối đa được mất trước, rồi chia cho rủi ro mỗi cổ phiếu.
+**Gợi ý:** Tính số tiền tối đa được mất trước, rồi chia cho rủi ro mỗi ounce.
 
-**Đáp án:** Rủi ro tối đa: 150 triệu × 2% = **3 triệu đồng**. Rủi ro mỗi cổ phiếu: 40.000 − 38.500 = 1.500 đồng. Khối lượng tối đa: 3.000.000 ÷ 1.500 = **2.000 cổ phiếu**.
+**Đáp án:** Rủi ro tối đa: 30.000 × 2% = **600 USD**. Rủi ro mỗi ounce: 4.000 − 3.970 = 30 USD. Khối lượng tối đa: 600 ÷ 30 = **20 ounce**.
 
 ### Câu 2: Gỡ lại một khoản lỗ
 
@@ -185,7 +185,7 @@ Bạn vừa thua ba lệnh liên tiếp, mỗi lệnh khoảng 2% tài khoản, 
 
 ### Câu 4: Kéo dừng lỗ để mua được nhiều hơn
 
-Ở câu 1, bạn muốn mua 6.000 cổ phiếu nên dời dừng lỗ từ 38.500 lên 39.500 (rủi ro chỉ còn 500 đồng mỗi cổ phiếu). Cách làm này có ổn không?
+Ở câu 1, bạn muốn mua 60 ounce nên dời dừng lỗ từ 3.970 lên 3.990 (rủi ro chỉ còn 10 USD mỗi ounce). Cách làm này có ổn không?
 
 **Đáp án:** **Không.** Mức dừng lỗ phải đặt ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai, rồi mới tính khối lượng từ đó. Dời dừng lỗ sát lại chỉ để mua nhiều hơn dễ bị quét ra trước khi giá chạy đúng hướng.
 

@@ -16,7 +16,8 @@ updated: {{date}}
 
 ## Tổng quan
 <!-- X là gì, bắt nguồn từ đâu, nguyên lý cốt lõi, gồm những phần nào. Câu định nghĩa dẫn tài liệu gốc.
-     Đây là cấp Biết. Lộ trình học bên dưới KHÔNG lặp lại phần này thành một chặng "X là gì". -->
+     Đây là cấp Biết. Lộ trình học bên dưới KHÔNG lặp lại phần này thành một chặng "X là gì".
+     Khung bài và chỗ đặt hình (nguyên lý cốt lõi, cách dùng tóm tắt…): AGENTS.md, mục "Cấu trúc bài viết chuẩn" (mẫu: price-action). -->
 
 ## Lộ trình học
 <!-- Năm cấp (người dùng dặn 2026-11-29): Biết = tổng quan · Hiểu = đi chi tiết để hiểu rõ · Vận dụng = dùng cái biết, cái hiểu

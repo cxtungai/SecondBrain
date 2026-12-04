@@ -299,6 +299,7 @@ Cách đọc biểu đồ là một. Nguyên lý price action dùng được cho
 Mỗi [[#Điểm yếu|điểm yếu]] ở chặng trước gợi ra một thứ cần ghép thêm. Bảng dưới đây ghép từng điểm yếu với cách bù; bài đi kèm phân tích sâu từng cách: phương pháp kia nhìn thị trường ra sao, nhận ra từng giai đoạn bằng dấu hiệu gì, làm từng bước, ví dụ và lúc nào cách ghép hỏng.
 
 - [[ket-hop-price-action-voi-phuong-phap-khac]]: ghép price action với chu kỳ Wyckoff (đọc qua khối lượng, tin tức, bối cảnh kinh tế), với ba cấp xu thế của lý thuyết Dow, với sóng Elliott, với nền tảng doanh nghiệp và chỉ báo dao động.
+- [[cau-truc-wyckoff]]: bên trong một vùng gom hàng hay xả hàng — các sự kiện, năm pha A–E, hỗ trợ và kháng cự của vùng.
 
 | Điểm yếu của price action | Ghép thêm | Bù được gì |
 | --- | --- | --- |

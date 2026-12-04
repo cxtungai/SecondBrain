@@ -99,3 +99,26 @@ Mỗi mục: lỗi gặp phải → nguyên nhân gốc → cách sửa → bằ
 - **Script sửa nhiều chỗ:** viết script ra tệp trong scratchpad bằng công cụ Write rồi chạy `node <tệp>`; heredoc dài chứa backtick và ngoặc kép trong Git Bash từng bị lỗi "unexpected EOF". Mỗi lần thay phải kiểm chuỗi cũ có trong tệp (ném lỗi nếu không), và bỏ `\r` trước khi so (tệp CRLF).
 - **Đổi ví dụ cổ phiếu sang vàng, Bitcoin** (quy tắc ở AGENTS.md, mục Hướng nghiên cứu): ví dụ và bài tập cũ của `mau-hinh-nen`, `ho-tro-va-khang-cu` còn dùng giá cổ phiếu tính bằng đồng; đã chia 10 thành USD/ounce và vẽ lại khối `nen` tương ứng trong `minh-hoa/`. Bài khác còn ví dụ cổ phiếu thì sửa khi đụng tới.
 - **Bằng chứng:** task `secondbrain-20261201000227-ccc95aaf`; `./sb check --inbox` 0 lỗi; `verify` qua cả 5 bước (check, build, cargo test, kích thước, test harness).
+
+## 2026-12-04 — Hình minh hoạ nến cho bài trading (pha, khối lượng, Wyckoff)
+
+- **Việc:** người dùng dặn "để học hiệu quả cần có cả hình ảnh trực quan". Đã thêm vào khối `nen` (`src/nen.rs`): dải `pha i-j Nhãn`, số thứ 5 là khối lượng, nhãn `^`/`_`, tự thu hẹp hình trên 22 nến. Viết bài mới `cau-truc-wyckoff`; thêm khoảng 25 hình cho 6 bài.
+- **(Quy tắc 40 KB đã bỏ cùng ngày, xem mục dưới.) Bài chạm 40 KB thì tách, đừng nhồi:** `ket-hop-price-action-voi-phuong-phap-khac` đã ở 40,8 KB nên không thêm được chữ cho các sự kiện Wyckoff mà hình cần. Đã chuyển bảng sự kiện và năm pha sang bài riêng, để lại một đoạn tóm tắt kèm liên kết, rồi sửa các liên kết `[[…#Đọc giai đoạn bằng khối lượng]]` ở bài khác. Hình chỉ được dùng tên sự kiện đã có trong bài, nên phải có chữ trước rồi mới vẽ.
+- **`sed` thay một dòng nến theo nội dung có thể trúng hình khác** có cùng 4 con số (đã gắn nhầm nhãn "Phá vỡ thất bại" vào hình "Cách xác định"). Khi sửa một cây nến, thay theo số dòng sau khi `grep -n`, hoặc kiểm `grep -n` ngay sau khi thay.
+- **Nhãn bị che:** nhãn dưới một nến trong đoạn đang giảm bị thân nến kế tiếp đè; nhãn sát đường `ngang` bị gạch qua. Phải xem tận mắt trên bản xem trước (`preview_start` cấu hình `ban-lam-viec`, rồi `zoom` từng hình) mới thấy; `./sb check` không bắt được.
+- **Bằng chứng:** task `secondbrain-20261204000814-c00eebc1`; `cargo test` (test `nen`), `./sb check --inbox` 0 lỗi, 31 hình trên 6 trang không có khung lỗi.
+
+## 2026-12-04 — Cấu trúc bài viết chuẩn, hình cho cả chủ đề Price action
+
+- **Việc:** người dùng dặn "đang làm về price action… làm hết đi. Mục tiêu hiện giờ là build được 1 cấu trúc bài viết và lấy price action là chủ đề mẫu". Đã thêm khoảng 65 hình cho mọi bài trong lộ trình Price action (trừ ghi chú `fact`, `source` chỉ có số liệu, chữ), ghi bảng "Cấu trúc bài viết chuẩn" vào AGENTS.md, thêm chỗ đặt hình và mục "Ý chính cần nhớ", "Câu hỏi còn mở" vào template `concept`, `framework`.
+- **Dò mục thiếu hình bằng script, không đọc tay:** `.claude/skills/research/scripts/kiem-hinh.mjs --chu-de price-action` liệt kê từng mục và số hình; mục nào chỉ có chữ hay phép tính thì để trống có chủ ý.
+- **Dò nhãn bị đè bằng `getBBox()` trong trình duyệt** (`.claude/skills/research/scripts/do-nhan-de.js`): lần đầu bắt được 19 hình lỗi, kể cả hình cũ từ các phiên trước mà mắt không thấy. Lỗi hay gặp: nhãn dưới nến trong đoạn giảm bị nến sau đè; nhãn ở nến cuối tràn sang chữ của đường `ngang`; nhãn trên cây nến cao nhất đè tên pha (đã nới khoảng trên dải pha trong `src/nen.rs`: lề trên 50, tên pha ở `top - 14`).
+- **Sửa nhãn trong đúng một khối hình:** tìm khối theo dòng `ten:` rồi mới thay bên trong (`sua-nhan.js` trong scratchpad); thay theo chuỗi trên cả tệp đã từng trúng hình khác.
+- **Đổi ví dụ còn dùng cổ phiếu, tiền đồng khi đụng tới:** `quan-ly-rui-ro-giao-dich` (ví dụ áp dụng, câu 1, câu 4) đổi sang Bitcoin, vàng; ví dụ của chính tác giả (Elder: cổ phiếu 40 USD) giữ nguyên.
+- **Bằng chứng:** 134 hình trên 15 trang, 0 khung lỗi, bộ dò không còn báo nhãn đè; `./sb check --inbox` 0 lỗi; `verify` của harness.
+
+## 2026-12-04 — Bỏ giới hạn 40 KB mỗi bài
+
+- **Việc:** người dùng hỏi giới hạn 40 KB là của GitHub hay do agent đặt. Thực ra đây là quy tắc một phiên Claude tự đặt ngày 2026-11-25 (commit 9d1534d), không phải giới hạn của GitHub (GitHub cảnh báo ở 50 MB, chặn ở 100 MB mỗi file). Người dùng dặn: "không giữ cố định, cần linh hoạt để giữ bài viết thành một mạch đủ ý".
+- **Đã đổi:** `check_repo_size.mjs` không còn báo lỗi hay cảnh báo theo độ dài bài; bài trên 40 KB chỉ được nhắc (ℹ) đọc lại mạch bài. Giữ mức 300 KB mỗi file để chặn nhầm lẫn kiểu dán dữ liệu thô. Sửa theo: `AGENTS.md` ("Giữ kho nhẹ"), skill research, `KE-HOACH.md`.
+- **Bài học:** con số do agent tự đặt thì ghi rõ là đề xuất của agent, để người dùng biết mà chỉnh; đừng trình bày như giới hạn kỹ thuật. Lý do tách bài phải là mạch nội dung (phần tự đứng được), không phải dung lượng.

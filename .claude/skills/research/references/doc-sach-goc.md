@@ -48,7 +48,7 @@ Lý do: tóm tắt sách bằng AI hay bỏ sót ý quan trọng, và AI tự ki
 ## Liên quan
 ```
 
-Giữ dưới khoảng 25 KB. Viết bằng lời của mình. Với sách còn bản quyền, chỉ tóm ý và trích rất ngắn (dưới 15 chữ mỗi câu, vài câu cho cả cuốn), không chép lại ví dụ dài.
+Viết gọn: bản đồ sách để tra cứu, không chép lại sách. Viết bằng lời của mình. Với sách còn bản quyền, chỉ tóm ý và trích rất ngắn (dưới 15 chữ mỗi câu, vài câu cho cả cuốn), không chép lại ví dụ dài.
 
 ## Nguồn ý tưởng
 

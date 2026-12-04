@@ -136,20 +136,7 @@ Wyckoff đọc thị trường bằng ba quy luật (Nguồn [3]):
 
 Một đợt tăng khoẻ có khối lượng tăng khi giá lên, nhỏ lại khi giá điều chỉnh, và đỉnh sau cao hơn đỉnh trước; đó là cách để vào từ đầu đợt và ra khi đợt lên tới đỉnh điểm. Khối lượng lớn bất thường trong một khoảng giá hẹp lại là dấu hiệu đáng ngờ (Nguồn [2], chương X). Con số khối lượng không quan trọng bằng lượng hàng đang được hấp thụ (Nguồn [8], tr. 136, 177).
 
-Trong một vùng đi ngang, các sự kiện sau giúp gọi tên giai đoạn (Nguồn [3]):
-
-| Sự kiện | Trên biểu đồ | Đọc ra điều gì |
-| --- | --- | --- |
-| **Bán tháo** (selling climax, SC) | Giá giảm mạnh, biên độ và khối lượng phình to | Đám đông bán hoảng loạn, bên lớn hấp thụ |
-| **Kiểm tra lại** (secondary test, ST) | Giá về gần đáy với khối lượng và biên độ nhỏ hẳn | Cung đang cạn |
-| **Cú rũ** (spring) | Giá thủng đáy vùng rồi quay lại đóng cửa trong vùng | Bẫy người bán cuối cùng (Nguồn [4]); cú rũ khối lượng thấp cho thấy giá sắp sẵn sàng tăng |
-| **Dấu hiệu mạnh** (sign of strength, SOS) | Giá tăng, biên độ rộng, khối lượng tương đối cao | Bên mua đã thắng |
-| **Đỉnh mua** (buying climax, BC) | Đợt tăng bùng nổ, thường trùng một báo cáo lợi nhuận rất tốt hay tin tốt khác | Đám đông mua hăng nhất |
-| **Vượt đỉnh giả** (upthrust after distribution, UTAD) | Giá vượt cạnh trên rồi rơi lại vào vùng; bản ngược của cú rũ | Bẫy người mua cuối cùng |
-| **Dấu hiệu yếu** (sign of weakness, SOW) | Giá giảm, biên độ và khối lượng tăng | Bên bán đã thắng |
-| **Nhịp hồi cuối** (last point of supply, LPSY) | Nhịp hồi yếu ớt, biên độ hẹp | Giá rất khó đi lên |
-
-Các sự kiện xếp thành năm pha (Nguồn [3]): pha A chặn xu hướng cũ; pha B xây "nguyên nhân"; pha C là phép thử quyết định (cú rũ hoặc vượt đỉnh giả); pha D bên thắng lộ diện (dấu hiệu mạnh hoặc yếu, rồi nhịp lùi cuối); pha E giá rời vùng. Lúc nên vào lệnh mua là gần cuối giai đoạn chuẩn bị cho đẩy giá (Nguồn [3]).
+Trong một vùng đi ngang, các sự kiện có tên giúp gọi tên giai đoạn: ở vùng gom hàng là **bán tháo** (SC), **kiểm tra lại** (ST), **cú rũ** (spring), **dấu hiệu mạnh** (SOS), **điểm hỗ trợ cuối** (LPS); ở vùng xả hàng là **đỉnh mua** (BC), **vượt đỉnh giả** (UTAD), **dấu hiệu yếu** (SOW), **nhịp hồi cuối** (LPSY). Chúng xếp thành năm pha: pha A chặn xu hướng cũ; pha B xây "nguyên nhân"; pha C là phép thử quyết định (cú rũ hoặc vượt đỉnh giả); pha D bên thắng lộ diện; pha E giá rời vùng (Nguồn [3]). Từng sự kiện, năm pha, và cách vẽ hỗ trợ, kháng cự của vùng, có hình minh hoạ, ở bài [[cau-truc-wyckoff]]. Lúc nên vào lệnh mua là gần cuối giai đoạn chuẩn bị cho đẩy giá (Nguồn [3]).
 
 ### Tin tức và bối cảnh kinh tế: điều giá phản ứng mới đáng tin
 
@@ -198,7 +185,7 @@ Chính lý thuyết Dow đã nối nhịp cấp 2 với tích luỹ và phân ph
 Ghép lại (tổng hợp của kho): **xu thế cấp 2 thường kết thúc bằng một vùng tích luỹ hoặc phân phối, và đọc được vùng đó là gom hay xả thì biết xu thế cấp 1 sẽ chạy tiếp hay đổi chiều.** Về tâm lý, nhịp cấp 2 thường bắt đầu khi phía mua đã quá đông người ([[xu-huong-gia#Xu thế cấp 2 cản đà, rồi xu thế cấp 1 chạy tiếp|tâm lý đứng sau nhịp cấp 2]]); vùng đi ngang sau đó là nơi lượng hàng của những người mua muộn đổi tay, và khối lượng cho biết nó đổi tay theo hướng nào (tổng hợp của kho).
 ### Bốn kết cục của một nhịp cấp 2
 
-Bảng dưới là tổng hợp của kho: dấu hiệu theo [[#Đọc giai đoạn bằng khối lượng|bảng sự kiện Wyckoff]] (Nguồn [3]), kết quả theo định nghĩa thị trường tăng, giảm của Dow (Nguồn [8], tr. 32).
+Bảng dưới là tổng hợp của kho: dấu hiệu theo [[cau-truc-wyckoff|các sự kiện Wyckoff]] (Nguồn [3]), kết quả theo định nghĩa thị trường tăng, giảm của Dow (Nguồn [8], tr. 32).
 
 | Xu thế cấp 1 | Nhịp cấp 2 | Vùng đi ngang cuối nhịp | Dấu hiệu (Wyckoff) | Kết quả (lý thuyết Dow) |
 | --- | --- | --- | --- | --- |
@@ -350,13 +337,14 @@ Là cách chia một đợt giá thành năm sóng theo xu hướng và ba sóng
 ## Câu hỏi còn mở
 
 - Chưa đọc sách gốc của Elliott (1938) hay bản đầy đủ của Frost và Prechter; cấu trúc 5–3, ba quy tắc, sóng 5 cụt lấy qua StockCharts.
-- Chưa đọc khoá học Wyckoff 1931; giai đoạn và pha A–E lấy qua Nguồn [3][4].
+- Chưa đọc khoá học Wyckoff 1931; giai đoạn và pha A–E lấy qua Nguồn [3][4] (chi tiết ở [[cau-truc-wyckoff]]).
 - Hai cách ghép Wyckoff với Elliott và Dow với Wyckoff là ý của chủ kho (tổng hợp của kho). Ngày 30/11/2026 chỉ thấy ý kiến trên TradingView; phần Dow có trong Hamilton (tr. 143). Chưa đọc Rhea, *The Dow Theory* (1932).
 - Chưa có bài riêng về đọc khối lượng và [[chi-bao-ky-thuat|chỉ báo kỹ thuật]]; tài liệu đã có trên máy người dùng (`.claude/skills/research/references/thu-vien-ptkt.md`).
 - Bài đã gần 40 KB: nên tách phần Wyckoff, Elliott thành bài con.
 
 ## Liên quan
 
+- [[cau-truc-wyckoff]]: các sự kiện, năm pha A–E, hỗ trợ và kháng cự của vùng gom hàng, xả hàng.
 - [[price-action]]
 - [[phan-tich-ky-thuat]]
 - [[xu-huong-gia]]

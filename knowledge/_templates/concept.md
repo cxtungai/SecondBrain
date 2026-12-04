@@ -33,11 +33,16 @@ updated: {{date}}
 ## Giải thích
 <!-- Bản chất, vì sao quan trọng, cách hoạt động. Ghi nguồn sau khẳng định quan trọng: (Nguồn [1]) — số thứ tự theo danh sách sources; các câu liền nhau cùng nguồn chỉ dẫn một lần, ở cuối câu cuối.
      Viết bằng giọng của người đã học, không "Theo X, …", không trích nguyên văn; trỏ tới mục khác bằng [[#Tên mục]]. -->
+<!-- Hình (minh-hoa/<slug>.md, mục "## <tên mục>"): khung bài và chỗ đặt hình theo AGENTS.md, mục "Cấu trúc bài viết chuẩn" (mẫu: chủ đề Price action). Mỗi mục có cấu trúc nhìn thấy trên biểu đồ: một hình; câu bài tập đọc biểu đồ: hình trước đáp án. -->
 
 ## Ví dụ
+<!-- Ví dụ có số (giả định; trading dùng vàng hoặc Bitcoin), kèm hình vẽ đúng các số đó. -->
 
 ## Hiểu sai thường gặp
 <!-- Những điểm AI/người viết hay nhầm, cần tránh. -->
+
+## Ý chính cần nhớ
+<!-- Bài dài (từ khoảng 1.500 từ): 3–5 ý cốt lõi, mỗi dòng một câu tự đứng được, chỉ gói lại điều thân bài đã nói. -->
 
 ## Bài tập
 <!-- Bài cấp Hiểu / Vận dụng bắt buộc có mục này. Số câu tuỳ độ dài bài (bài ngắn 1–2, bài dài tới 5); mỗi câu một tiêu đề "### Câu 1: …", đề bài ngay dưới,
@@ -53,6 +58,9 @@ updated: {{date}}
 ## Câu hỏi thường gặp
 <!-- Mỗi câu hỏi là một heading cấp 3 (### Câu hỏi?), trả lời 2–4 câu ngay bên dưới.
      Site tự sinh dữ liệu FAQ cho Google/AI từ mục này. -->
+
+## Câu hỏi còn mở
+<!-- Cho người biên tập và AI agent: sách chưa đọc được, chỗ chưa chắc. Trang công khai tự ẩn mục này. -->
 
 ## Liên quan
 <!-- Liên kết tới ghi chú khác bằng [[ten-file]] hoặc [[ten-file|nhãn]]. -->

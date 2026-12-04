@@ -1557,6 +1557,10 @@ mark {
 .nen-chu { font-size: 11px; fill: var(--muted); }
 .nen-gia { font-weight: 600; fill: var(--text); }
 .nen-nhan { font-size: 11px; font-weight: 700; fill: var(--accent); }
+.nen-pha { fill: var(--muted); fill-opacity: 0.09; }
+.nen-pha-ranh { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 2 4; opacity: 0.6; }
+.nen-pha-chu { font-size: 11px; font-weight: 700; fill: var(--muted); }
+.nen-kl { fill-opacity: 0.45; stroke-width: 0; }
 
 /* ---------- Số nguồn trong bài: "[2]" nhỏ trên dòng, bấm xem nguồn tại chỗ ---------- */
 .prose sup.cite {

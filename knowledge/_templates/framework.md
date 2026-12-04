@@ -30,13 +30,18 @@ updated: {{date}}
 - 
 
 ## Các bước / thành phần
+<!-- Hình (minh-hoa/<slug>.md, mục "## <tên mục>"): khung bài và chỗ đặt hình theo AGENTS.md, mục "Cấu trúc bài viết chuẩn" (mẫu: chủ đề Price action). Mỗi bước có thao tác trên biểu đồ, mỗi mô hình: một hình. -->
 1.
 2.
 3.
 
 ## Ví dụ áp dụng
+<!-- Ví dụ có số (giả định; trading dùng vàng hoặc Bitcoin). Có hình vẽ đúng các số đó: mức vào, dừng lỗ, mục tiêu. -->
 
 ## Lưu ý & giới hạn
+
+## Ý chính cần nhớ
+<!-- Bài dài (từ khoảng 1.500 từ): 3–5 ý cốt lõi, mỗi dòng một câu tự đứng được, chỉ gói lại điều thân bài đã nói. -->
 
 ## Bài tập
 <!-- Bài cấp Hiểu / Vận dụng bắt buộc có mục này. Số câu tuỳ độ dài bài (bài ngắn 1–2, bài dài tới 5); mỗi câu một tiêu đề "### Câu 1: …", đề bài ngay dưới,
@@ -52,5 +57,8 @@ updated: {{date}}
 ## Câu hỏi thường gặp
 <!-- Mỗi câu hỏi là một heading cấp 3 (### Câu hỏi?), trả lời 2–4 câu ngay bên dưới.
      Site tự sinh dữ liệu FAQ cho Google/AI từ mục này. -->
+
+## Câu hỏi còn mở
+<!-- Cho người biên tập và AI agent: sách chưa đọc được, chỗ chưa chắc. Trang công khai tự ẩn mục này. -->
 
 ## Liên quan

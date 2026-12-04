@@ -155,7 +155,7 @@ Lý do ông đặt xu hướng lên đầu: thị trường phản ánh trước
 - **Đơn vị khác.** "2–3 điểm" hay "10–20 điểm" là đô la trên giá cổ phiếu Mỹ thời đó, không phải phần trăm.
 - **Không có thống kê** về tỷ lệ thắng. Mọi ví dụ đều là trường hợp tác giả chọn kể.
 - **Số liệu đầu tư đã cũ:** trái phiếu đường sắt năm 1919, dầu mỏ, cổ phiếu ngân hàng.
-- **Chưa phải toàn bộ phương pháp Wyckoff.** Sách chỉ mô tả ba giai đoạn gom – đẩy – xả bằng lời. Các sơ đồ tích luỹ, phân phối nhiều pha thường thấy ngày nay không có trong cuốn này; đó là cách hệ thống hoá về sau ([[ket-hop-price-action-voi-phuong-phap-khac#Đọc giai đoạn bằng khối lượng|các pha A–E]]).
+- **Chưa phải toàn bộ phương pháp Wyckoff.** Sách chỉ mô tả ba giai đoạn gom – đẩy – xả bằng lời. Các sơ đồ tích luỹ, phân phối nhiều pha thường thấy ngày nay không có trong cuốn này; đó là cách hệ thống hoá về sau ([[cau-truc-wyckoff|các pha A–E]]).
 
 ## Ghi chú dùng nguồn này
 

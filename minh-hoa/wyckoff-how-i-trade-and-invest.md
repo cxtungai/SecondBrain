@@ -6,6 +6,9 @@ Chỉ dùng trên trang web; không thuộc kho tri thức. Mỗi mục "## …"
 
 ```nen
 ten: Ví dụ của Wyckoff (tr. 39–40): gom hàng trong vùng 50–60, đẩy giá lên 100, rồi xả dần trên đường xuống tới 70 — bán bình quân khoảng 80
+pha 1-6 Gom hàng
+pha 7-12 Đẩy giá
+pha 13-18 Xả hàng
 55 58 52 53
 53 57 50.5 56
 56 60 55 58
@@ -13,7 +16,7 @@ ten: Ví dụ của Wyckoff (tr. 39–40): gom hàng trong vùng 50–60, đẩy
 54 58 51 57.5
 57.5 60 56 59.5
 59.5 66 59 65.5
-65.5 73 65 72 | Đẩy giá
+65.5 73 65 72
 72 80 71 79
 79 88 78 87
 87 96 86 95
@@ -24,8 +27,8 @@ ten: Ví dụ của Wyckoff (tr. 39–40): gom hàng trong vùng 50–60, đẩy
 86 89 78 79
 79 82 72 73
 73 76 70 71
-vung 50 60 Gom hàng @1-6
-vung 70 100 Xả hàng @13-18
+vung 50 60 @1-6
+vung 70 100 @13-18
 ngang 80 Bán bình quân
 ```
 

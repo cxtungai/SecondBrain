@@ -118,7 +118,7 @@ Mức **Sâu**: nói ngắn kế hoạch cho người dùng trước khi làm ti
 Git giữ mọi phiên bản mãi mãi, nên mỗi byte thừa sẽ nằm trong kho vĩnh viễn.
 
 - **Chỉ Markdown** trong `knowledge/` và `articles/`. Không lưu PDF, ảnh, bản lưu trang web hay bảng khẳng định vào repo; chỉ ghi link trong `sources`. File tạm để trong thư mục nháp (scratchpad).
-- **Mỗi ghi chú một ý, dưới ~25 KB.** Dài hơn thì tách thành chủ đề + ghi chú con. `./sb check` và bước kiểm tra dung lượng của harness sẽ cảnh báo.
+- **Mỗi ghi chú một ý, độ dài linh hoạt** (người dùng dặn 2026-12-04): giữ bài thành một mạch đủ ý, không cắt chỉ vì dung lượng; tách khi một phần là chủ đề tự đứng được. Bài trên 40 KB, bước kiểm tra dung lượng của harness chỉ nhắc đọc lại mạch bài (xem `AGENTS.md`, "Giữ kho nhẹ").
 - **Không chép lại nội dung đã có** ở ghi chú khác. Tóm một câu rồi `[[liên kết]]` sang.
 - `credibility_note` một câu. Mỗi nguồn chỉ ghi các trường cần thiết.
 - Một tài liệu được nhiều ghi chú dùng và cần mô tả dài → tạo ghi chú `source` riêng cho nó, các ghi chú khác chỉ ghi nguồn ngắn và liên kết sang.
