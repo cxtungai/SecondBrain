@@ -55,7 +55,7 @@
       <div class="container">
         <a class="brand" href="{{ url('') }}"><span class="brand-mark" aria-hidden="true"></span>{{ site.name }}</a>
         <nav class="site-nav" aria-label="Điều hướng chính">
-          {% for key, href, label in [('hub', 'kien-thuc/', 'Kiến thức'), ('articles', 'bai-viet/', 'Bài viết'), ('glossary', 'tu-dien/', 'Từ điển'), ('graph', 'graph/', 'Đồ thị'), ('search', 'search/', 'Tìm kiếm'), ('ai', 'ai/', 'Cho AI')] %}
+          {% for key, href, label in [('hub', 'kien-thuc/', 'Tri thức nền'), ('trending', 'tin-tuc/', 'Tin tức'), ('articles', 'bai-viet/', 'Bài viết'), ('glossary', 'tu-dien/', 'Từ điển'), ('graph', 'graph/', 'Đồ thị'), ('search', 'search/', 'Tìm kiếm'), ('ai', 'ai/', 'Cho AI')] %}
           <a href="{{ url(href) }}"{% if section == key %} aria-current="page"{% endif %}>{{ label }}</a>
           {% endfor %}
           {% if review_pending is defined and not dev %}<a class="nav-review" href="{{ url('duyet/') }}" data-reviewer-link{% if not review %} hidden{% endif %}{% if section == 'review' %} aria-current="page"{% endif %}>Chờ duyệt{% if review_pending %} <b>{{ review_pending }}</b>{% endif %}</a>{% endif %}

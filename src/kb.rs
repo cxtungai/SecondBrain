@@ -86,6 +86,17 @@ pub struct Note {
     pub learning_path: Vec<PathLevel>,
 }
 
+impl Note {
+    /// Ghi chú thời sự/xu hướng ngắn hạn (`research.mode: trending`); mặc định là tri thức nền (`evergreen`).
+    pub fn is_trending(&self) -> bool {
+        self.research
+            .as_ref()
+            .and_then(|v| v.get("mode"))
+            .and_then(|v| v.as_str())
+            .is_some_and(|m| m.eq_ignore_ascii_case("trending"))
+    }
+}
+
 /// Năm cấp của lộ trình học (người dùng dặn 2026-11-29, gộp "Phân tích" và "Đánh giá" của khung
 /// sáu cấp cũ): Biết (tổng quan) → Hiểu (chi tiết) → Vận dụng (ví dụ cụ thể) → Phân tích, đánh giá
 /// (điểm mạnh, điểm yếu, các yếu tố) → Sáng tạo (khai thác điểm mạnh, bù điểm yếu bằng cách kết hợp).

@@ -394,7 +394,7 @@ impl Site {
 
     pub fn routes(&self) -> Vec<String> {
         let mut r: Vec<String> = [
-            "", "kien-thuc/", "bai-viet/", "tu-dien/", "graph/", "search/", "ai/", "gioi-thieu/", "gaps/", "tags/", "llms.txt",
+            "", "kien-thuc/", "tin-tuc/", "bai-viet/", "tu-dien/", "graph/", "search/", "ai/", "gioi-thieu/", "gaps/", "tags/", "llms.txt",
             "llms-full.txt", "knowledge.json", "search-index.json", "sitemap.xml", "robots.txt", "feed.xml", "404.html",
         ]
         .iter()
@@ -452,6 +452,7 @@ impl Site {
         let page = match route {
             "" => Page::html(self.home()),
             "kien-thuc/" => Page::html(self.hub()),
+            "tin-tuc/" => Page::html(self.trending_index()),
             "bai-viet/" => Page::html(self.articles_index()),
             "tu-dien/" => Page::html(self.glossary()),
             "graph/" => Page::html(self.graph_page()),
@@ -545,7 +546,14 @@ impl Site {
         self.render_template("home.html", json!({
             "section": "home",
             "json_ld": if self.dev { Json::Null } else { json!(json_ld(&ld)) },
-            "stats": {"notes": kb.published.len(), "verified": kb.notes().iter().filter(|n| n.status == "verified").count(), "articles": self.data.articles.published().len(), "gaps": kb.gaps.len()},
+            "stats": {
+                "notes": kb.published.len(),
+                "evergreen": kb.notes().iter().filter(|n| !n.is_trending()).count(),
+                "trending": kb.notes().iter().filter(|n| n.is_trending()).count(),
+                "verified": kb.notes().iter().filter(|n| n.status == "verified").count(),
+                "articles": self.data.articles.published().len(),
+                "gaps": kb.gaps.len(),
+            },
             "issues": if self.dev { issues.iter().take(8).cloned().collect::<Vec<_>>() } else { vec![] },
             "issues_total": issues.len(), "errors": errors,
             "types": types,
@@ -864,13 +872,13 @@ impl Site {
     fn hub(&self) -> String {
         let kb = self.kb();
         let editor = self.dev || self.review.is_some();
-        let mut topics = kb.by_type("topic");
+        let mut topics: Vec<&Note> = kb.by_type("topic").into_iter().filter(|n| !n.is_trending()).collect();
         topics.sort_by(|a, b| vi_cmp(&a.title, &b.title));
         let pillars: Vec<Json> = topics
             .iter()
             .enumerate()
             .map(|(i, t)| {
-                let children: Vec<&Note> = t.links.iter().filter_map(|s| kb.get(s)).filter(|n| !n.inbox).collect();
+                let children: Vec<&Note> = t.links.iter().filter_map(|s| kb.get(s)).filter(|n| !n.inbox && !n.is_trending()).collect();
                 let groups: Vec<Json> = NOTE_TYPES
                     .iter()
                     .map(|ty| (ty, children.iter().filter(|n| n.kind == ty.key).map(|n| self.link(n)).collect::<Vec<_>>()))
@@ -886,16 +894,33 @@ impl Site {
         let unassigned: Vec<Json> = kb
             .notes()
             .into_iter()
-            .filter(|n| !covered.contains(n.slug.as_str()))
+            .filter(|n| !n.is_trending() && !covered.contains(n.slug.as_str()))
             .map(|n| json!({"title": n.title, "url": self.note_url(&n.slug), "type_label": type_label(&n.kind)}))
             .collect();
         self.render_template("hub.html", json!({
-            "title": "Trung tâm kiến thức", "section": "hub",
-            "description": "Toàn bộ tri thức được tổ chức theo các chủ đề trụ cột, mỗi chủ đề dẫn tới cụm ghi chú liên quan.",
+            "title": "Tri thức nền", "section": "hub",
+            "description": "Tri thức dài hạn (Evergreen) để học và tra cứu lâu dài — tách riêng khỏi mục Tin tức & Trending.",
             "pillars": pillars, "unassigned": unassigned,
-            "types": NOTE_TYPES.iter().map(|t| json!({"key": t.key, "label": t.label, "count": kb.by_type(t.key).len(), "url": self.url(&format!("types/{}/", t.key))})).collect::<Vec<_>>(),
+            "types": NOTE_TYPES.iter().map(|t| json!({"key": t.key, "label": t.label, "count": kb.by_type(t.key).into_iter().filter(|n| !n.is_trending()).count(), "url": self.url(&format!("types/{}/", t.key))})).collect::<Vec<_>>(),
             "tags": kb.tags.iter().map(|t| json!({"name": t.name, "url": self.tag_url(&t.name), "count": t.notes.len()})).collect::<Vec<_>>(),
             "gaps": kb.gaps.len(),
+        }))
+    }
+
+    fn trending_index(&self) -> String {
+        let kb = self.kb();
+        let mut items: Vec<&Note> = kb.notes().into_iter().filter(|n| n.is_trending()).collect();
+        items.sort_by(|a, b| b.updated.cmp(&a.updated).then_with(|| vi_cmp(&a.title, &b.title)));
+        let notes: Vec<Json> = items.iter().map(|n| self.note_card(n)).collect();
+        self.render_template("list.html", json!({
+            "title": "Tin tức & Trending",
+            "description": "Tổng hợp tin tức, biến động và xu hướng ngắn hạn theo khung thời gian — tách riêng khỏi Tri thức nền dài hạn.",
+            "section": "trending",
+            "badge": format!("{} tin", notes.len()),
+            "lead": "Các chủ đề thời sự, biến động ngắn hạn (3 ngày qua, tuần này…) để cập nhật nhanh và sản xuất content — tách riêng khỏi mục Tri thức nền.",
+            "notes": notes,
+            "show_type": true,
+            "empty": "Chưa có bản tin Trending nào được duyệt. Dùng /ingest kèm khung thời gian (vd. \"tài chính Việt Nam 3 ngày qua\") để tạo bản nháp.",
         }))
     }
 
@@ -1228,6 +1253,7 @@ impl Site {
         let mut entries: Vec<(String, Option<String>)> = vec![
             (self.url(""), kb.notes().first().map(|n| n.updated.clone()).or_else(|| Some(self.today.clone()))),
             (self.url("kien-thuc/"), None),
+            (self.url("tin-tuc/"), None),
             (self.url("bai-viet/"), self.data.articles.published().first().map(|a| a.updated.clone())),
             (self.url("tu-dien/"), None),
             (self.url("graph/"), None),
