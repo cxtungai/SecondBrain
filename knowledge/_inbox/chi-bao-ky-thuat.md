@@ -74,7 +74,7 @@ research:
 
 **Chỉ báo kỹ thuật** (technical indicator) là phép tính toán học trên dữ liệu giao dịch, giá và có khi cả khối lượng, vẽ thành đường hay cột trên biểu đồ để đọc xu hướng, đà của giá, hay mức giá đã đi quá đà. Việc nhận ra mô hình giá, kể cả mô hình nến, mang tính chủ quan; chỉ báo dựa trên công thức nên cho một cách phân tích khách quan hơn (Nguồn [1], chương 14). Các chỉ báo hay gặp là đường trung bình động, MACD, RSI, stochastic và dải Bollinger (Nguồn [3], tr. 235–262).
 
-Vì tính từ giá, chỉ báo thường đi sau giá (Nguồn [3], tr. 253). Đó là lý do nhiều người theo price action bỏ hẳn chỉ báo ([[price-action#Vì sao bỏ chỉ báo]]), trong khi Nison ghép nến với chúng (Nguồn [1], chương 13–14).
+Vì tính từ giá, chỉ báo thường đi sau giá (Nguồn [3], tr. 253). Đó là lý do nhiều người theo price action bỏ hẳn chỉ báo ([[price-action#K01 · Giá là dữ liệu gốc, còn chỉ báo luôn là dữ liệu phái sinh đi sau]]), trong khi Nison ghép nến với chúng (Nguồn [1], chương 13–14).
 
 ## 2. Tri thức chính
 
@@ -111,7 +111,7 @@ Dải Bollinger gồm đường trung bình ở giữa và hai dải trên, dư�
 - **Chỉ báo dao động hợp với thị trường đi ngang.** Dùng mức quá mua, quá bán khi một xu hướng chính vừa bắt đầu dễ dẫn tới sai lầm: giá vừa phá lên khỏi vùng đi ngang thì chỉ báo đã ở vùng quá mua, trong khi giá còn lên tiếp (Nguồn [1], chương 14).
 - **Chạm dải Bollinger cũng chỉ là chạm.** Giá chạm dải trên không tự nó là tín hiệu bán, chạm dải dưới không tự nó là tín hiệu mua. Trong xu hướng, giá có thể "đi dọc" theo dải trên hay dải dưới, và giá đóng cửa ra ngoài dải thường là tín hiệu chạy tiếp chứ chưa phải đảo chiều (Nguồn [2], quy tắc 6–8).
 
-Tâm lý ở đây là quán tính của đám đông: khi số đông đang hăng hái mua, giá có thể "quá mua" rất lâu trước khi người mua cạn ([[xu-huong-gia#Giao dịch thuận xu hướng|xu hướng có quán tính]]) (tổng hợp của kho).
+Tâm lý ở đây là quán tính của đám đông: khi số đông đang hăng hái mua, giá có thể "quá mua" rất lâu trước khi người mua cạn ([[xu-huong-gia#K05 · Quán tính xu hướng rất lớn — đi thuận xu hướng có xác suất thắng cao gấp 3–4 lần|xu hướng có quán tính]]) (tổng hợp của kho).
 
 ### Phân kỳ
 

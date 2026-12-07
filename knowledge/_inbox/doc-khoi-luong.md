@@ -72,7 +72,7 @@ research:
 
 **Khối lượng** (volume) là số đơn vị một tài sản (cổ phiếu, hợp đồng, Bitcoin…) được trao tay giữa người mua và người bán trong một khoảng thời gian, thường là một phiên (Nguồn [2], tr. 33). **Đọc khối lượng** là đọc giá cùng với khối lượng để biết lực cầu, lực cung mạnh hay yếu, và một chuyển động giá có được nhiều người tham gia xác nhận hay không. Cách đọc này có từ những người đọc băng giá đầu thế kỷ 20: Wyckoff đọc giá và khối lượng của từng cổ phiếu trên băng giá để biết bên lớn đang gom hay xả hàng (Nguồn [1]).
 
-Price action thuần chỉ đọc giá; nhiều người theo cách đọc này bỏ hẳn khối lượng (Nguồn [3], tr. 11). Bài này là phần bù cho chỗ đó ([[price-action#Nên kết hợp price action với gì]]).
+Price action thuần chỉ đọc giá; nhiều người theo cách đọc này bỏ hẳn khối lượng (Nguồn [3], tr. 11). Bài này là phần bù cho chỗ đó ([[price-action#K05 · Price Action thuần có 4 điểm mù cố hữu — cần ghép bổ sung]]).
 
 ## 2. Tri thức chính
 

@@ -96,7 +96,7 @@ research:
 
 ## 1. Tóm tắt cốt lõi
 
-**Kết hợp price action với phương pháp khác** là dùng thêm một cách nhìn thị trường để bù đúng chỗ price action yếu. Ví dụ, nến báo tín hiệu nhưng không cho biết giá có thể đi tới đâu, nên cần công cụ khác để đặt mục tiêu (Nguồn [9], tr. 26). Bài này đi qua từng cách ghép theo điểm yếu mà nó bù ([[price-action#Nên kết hợp price action với gì|bảng ghép trong bài Price action]]): mỗi phương pháp nhìn thị trường ra sao, nhận ra từng giai đoạn bằng dấu hiệu gì, làm từng bước thế nào, và khi nào cách ghép hỏng.
+**Kết hợp price action với phương pháp khác** là dùng thêm một cách nhìn thị trường để bù đúng chỗ price action yếu. Ví dụ, nến báo tín hiệu nhưng không cho biết giá có thể đi tới đâu, nên cần công cụ khác để đặt mục tiêu (Nguồn [9], tr. 26). Bài này đi qua từng cách ghép theo điểm yếu mà nó bù ([[price-action#K05 · Price Action thuần có 4 điểm mù cố hữu — cần ghép bổ sung|bảng ghép trong bài Price action]]): mỗi phương pháp nhìn thị trường ra sao, nhận ra từng giai đoạn bằng dấu hiệu gì, làm từng bước thế nào, và khi nào cách ghép hỏng.
 
 > Ghi chú này chỉ cung cấp kiến thức, **không phải khuyến nghị đầu tư**. Các con số trong ví dụ đều là giả định.
 
@@ -171,13 +171,13 @@ Ghép ba nguồn tín hiệu lại thì gọi tên giai đoạn chắc hơn (t�
 
 ### Ghép Wyckoff với lý thuyết Dow: xu thế cấp 2 là tích luỹ hay phân phối
 
-Chỗ khó nhất khi đọc xu hướng là phân biệt một nhịp điều chỉnh với một lần đảo chiều thật: nhịp điều chỉnh mạnh có thể trông giống hệt khởi đầu một xu thế chính mới (Nguồn [8], tr. 32). Ghép lý thuyết Dow với Wyckoff bù đúng chỗ này. Lý thuyết Dow chia chuyển động giá thành ba cấp: **xu thế cấp 1** là xu thế chính; **xu thế cấp 2** là nhịp điều chỉnh trong thị trường tăng, nhịp hồi trong thị trường giảm, đi ngược và cản đà xu thế cấp 1; còn dao động hằng ngày thì gần như không đáng để ý (Nguồn [8], tr. 142) ([[xu-huong-gia#Ba cấp chuyển động diễn ra cùng lúc|chi tiết ba cấp]]). Dow trả lời câu "xu thế cấp 1 còn chạy không"; Wyckoff trả lời câu "vùng đi ngang cuối nhịp cấp 2 là gom hay xả".
+Chỗ khó nhất khi đọc xu hướng là phân biệt một nhịp điều chỉnh với một lần đảo chiều thật: nhịp điều chỉnh mạnh có thể trông giống hệt khởi đầu một xu thế chính mới (Nguồn [8], tr. 32). Ghép lý thuyết Dow với Wyckoff bù đúng chỗ này. Lý thuyết Dow chia chuyển động giá thành ba cấp: **xu thế cấp 1** là xu thế chính; **xu thế cấp 2** là nhịp điều chỉnh trong thị trường tăng, nhịp hồi trong thị trường giảm, đi ngược và cản đà xu thế cấp 1; còn dao động hằng ngày thì gần như không đáng để ý (Nguồn [8], tr. 142) ([[xu-huong-gia#K01 · Giá vận động đồng thời theo 3 cấp xu thế chồng lên nhau|chi tiết ba cấp]]). Dow trả lời câu "xu thế cấp 1 còn chạy không"; Wyckoff trả lời câu "vùng đi ngang cuối nhịp cấp 2 là gom hay xả".
 
 #### Chỗ hai phương pháp gặp nhau
 
 Chính lý thuyết Dow đã nối nhịp cấp 2 với tích luỹ và phân phối: thị trường quay lại xu thế cấp 1 chậm hơn lúc rời nó, và việc quay lại thường được báo trước bằng một đường tích luỹ trong thị trường tăng, hay một đường phân phối trong thị trường giảm (Nguồn [8], tr. 143). Wyckoff cũng nhìn thị trường theo ba cấp và coi cấp giữa là đáng giao dịch nhất: tiền thật nằm ở các sóng 30–60 ngày, vì ở đó việc gom hay xả hàng lộ rõ ngay từ lúc chuẩn bị (Nguồn [1], tr. 30, 38). Vùng đi ngang giữa một đợt tăng được gọi là tái tích luỹ, giữa một đợt giảm là tái phân phối (Nguồn [3]).
 
-Ghép lại (tổng hợp của kho): **xu thế cấp 2 thường kết thúc bằng một vùng tích luỹ hoặc phân phối, và đọc được vùng đó là gom hay xả thì biết xu thế cấp 1 sẽ chạy tiếp hay đổi chiều.** Về tâm lý, nhịp cấp 2 thường bắt đầu khi phía mua đã quá đông người ([[xu-huong-gia#Xu thế cấp 2 cản đà, rồi xu thế cấp 1 chạy tiếp|tâm lý đứng sau nhịp cấp 2]]); vùng đi ngang sau đó là nơi lượng hàng của những người mua muộn đổi tay, và khối lượng cho biết nó đổi tay theo hướng nào (tổng hợp của kho).
+Ghép lại (tổng hợp của kho): **xu thế cấp 2 thường kết thúc bằng một vùng tích luỹ hoặc phân phối, và đọc được vùng đó là gom hay xả thì biết xu thế cấp 1 sẽ chạy tiếp hay đổi chiều.** Về tâm lý, nhịp cấp 2 thường bắt đầu khi phía mua đã quá đông người ([[xu-huong-gia#K02 · Nhịp điều chỉnh (cấp 2) vào đột ngột nhưng quay lại xu thế chính rất chậm|tâm lý đứng sau nhịp cấp 2]]); vùng đi ngang sau đó là nơi lượng hàng của những người mua muộn đổi tay, và khối lượng cho biết nó đổi tay theo hướng nào (tổng hợp của kho).
 #### Bốn kết cục của một nhịp cấp 2
 
 Bảng dưới là tổng hợp của kho: dấu hiệu theo [[cau-truc-wyckoff|các sự kiện Wyckoff]] (Nguồn [3]), kết quả theo định nghĩa thị trường tăng, giảm của Dow (Nguồn [8], tr. 32).
@@ -192,7 +192,7 @@ Bảng dưới là tổng hợp của kho: dấu hiệu theo [[cau-truc-wyckoff|
 #### Các bước ghép Dow với Wyckoff
 
 1. **Xác định xu thế cấp 1** ở khung lớn bằng đỉnh và đáy ([[xu-huong-gia]]), như chiếc la bàn (Nguồn [1], tr. 90–92).
-2. **Giá đi ngược xu thế cấp 1 thì coi là nhịp cấp 2** cho tới khi có bằng chứng khác. Nhịp cấp 2 thường lấy lại ít nhất ba phần tám đợt chạy chính ([[xu-huong-gia#Ba cấp chuyển động diễn ra cùng lúc|độ sâu thường gặp]]). Đừng vội gọi là đảo chiều, người giao dịch lâu năm cũng hay nhầm (Nguồn [8], tr. 143).
+2. **Giá đi ngược xu thế cấp 1 thì coi là nhịp cấp 2** cho tới khi có bằng chứng khác. Nhịp cấp 2 thường lấy lại ít nhất ba phần tám đợt chạy chính ([[xu-huong-gia#K01 · Giá vận động đồng thời theo 3 cấp xu thế chồng lên nhau|độ sâu thường gặp]]). Đừng vội gọi là đảo chiều, người giao dịch lâu năm cũng hay nhầm (Nguồn [8], tr. 143).
 3. **Khi nhịp cấp 2 chậm lại thành vùng đi ngang**, đánh dấu cạnh trên, cạnh dưới ([[ho-tro-va-khang-cu]]) và đọc khối lượng ở từng lần giá chạm cạnh ([[#Đọc giai đoạn bằng khối lượng]]).
 4. **Gọi tên vùng theo bảng trên.** Tái tích luỹ thì tìm nến tín hiệu mua ở nhịp lùi sau dấu hiệu mạnh, dừng lỗ dưới đáy vùng hay đáy cú rũ ([[quy-trinh-giao-dich-price-action]]). Xả hàng thì không mua thêm.
 5. **Chọn vào sớm hay chờ xác nhận.** Vào lệnh ở cuối vùng tái tích luỹ thì giá vào tốt hơn nhưng chưa có xác nhận; chờ giá vượt đỉnh cũ, đúng tín hiệu của lý thuyết Dow, thì chắc hơn nhưng giá vào xa hơn (tổng hợp của kho).
@@ -246,7 +246,7 @@ Có lúc sóng 5 không vượt được đỉnh sóng 3 trước khi giá quay 
 #### Các bước ghép Elliott với price action
 
 1. Dùng price action vẽ các đỉnh, đáy ([[xu-huong-gia]]), rồi đánh số sóng sao cho không phạm ba quy tắc.
-2. Nhịp điều chỉnh của sóng 2 và sóng 4 chính là "nhịp điều chỉnh trong xu hướng" mà price action vẫn chờ để vào lệnh thuận chiều ([[price-action#Cách dùng tóm tắt]]). Đếm sóng cho biết nhịp đó còn ở giữa đợt hay đã là đoạn cuối (tổng hợp của kho).
+2. Nhịp điều chỉnh của sóng 2 và sóng 4 chính là "nhịp điều chỉnh trong xu hướng" mà price action vẫn chờ để vào lệnh thuận chiều ([[price-action#K04 · Chọn khung thời gian và kiểu giao dịch quyết định trực tiếp xác suất sống sót]]). Đếm sóng cho biết nhịp đó còn ở giữa đợt hay đã là đoạn cuối (tổng hợp của kho).
 3. Ba quy tắc cho chỗ biết mình đếm sai: giá thủng điểm bắt đầu sóng 1 khi đang chờ sóng 2 kết thúc, hay sóng 4 lấn vào vùng giá của sóng 1, thì cách đếm hỏng, nên đặt dừng lỗ ở đó là hợp lý (tổng hợp của kho).
 4. Ở sóng 5: lạc quan cao mà khối lượng kém là lúc nên chốt lời dần hơn là mua thêm (tổng hợp của kho). Sóng 5 cụt là dấu hiệu kiệt sức.
 
@@ -279,7 +279,7 @@ Vàng và Bitcoin không có báo cáo doanh nghiệp; phần "nền tảng" khi
 
 ### Chỉ báo dao động: biết đâu là đỉnh, đáy
 
-Nhiều [[mau-hinh-nen|mô hình nến]] chỉ quan trọng khi xuất hiện quanh đỉnh hoặc đáy, mà đỉnh, đáy ở đâu thì tuỳ cách hiểu. Một chỉ báo dao động giúp xem thị trường đã mua quá đà hay bán quá đà chưa (Nguồn [9], tr. 25). Không phải trường phái nào cũng đồng ý: price action kiểu đọc từng thanh giá bỏ hẳn chỉ báo ([[price-action#Vì sao bỏ chỉ báo]]).
+Nhiều [[mau-hinh-nen|mô hình nến]] chỉ quan trọng khi xuất hiện quanh đỉnh hoặc đáy, mà đỉnh, đáy ở đâu thì tuỳ cách hiểu. Một chỉ báo dao động giúp xem thị trường đã mua quá đà hay bán quá đà chưa (Nguồn [9], tr. 25). Không phải trường phái nào cũng đồng ý: price action kiểu đọc từng thanh giá bỏ hẳn chỉ báo ([[price-action#K01 · Giá là dữ liệu gốc, còn chỉ báo luôn là dữ liệu phái sinh đi sau]]).
 
 ## 4. Liên quan
 

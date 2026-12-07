@@ -65,7 +65,7 @@ Hai cuốn do Light Tower Publishing phát hành. Bản đọc thử không nói
 
 - **Brooks và Volman bất đồng về scalping.** Brooks viết rằng scalp ở cạnh vùng đi ngang phải giao dịch nhiều năm mới làm tốt, và swing nên là nền tảng của mọi người giao dịch (xem [[price-action]], mục "Hợp với kiểu giao dịch nào"). Volman cho rằng không nhất thiết mất nhiều năm (Nguồn [1], tr. 5). Hai bên đều là ý kiến của người thực hành, chưa có nghiên cứu nào trong kho kiểm chứng bên nào đúng.
 - **Cùng ý "nguyên lý dùng được ở mọi khung"** với nguyên lý 3 trong [[price-action]] (Brooks: xu hướng và vùng đi ngang lồng vào nhau ở mọi khung).
-- Volman dùng đường trung bình (20ema, 25ema) làm mốc trên biểu đồ; Brooks cho rằng chỉ báo làm khó thấy giá ([[price-action#Vì sao bỏ chỉ báo]]).
+- Volman dùng đường trung bình (20ema, 25ema) làm mốc trên biểu đồ; Brooks cho rằng chỉ báo làm khó thấy giá ([[price-action#K01 · Giá là dữ liệu gốc, còn chỉ báo luôn là dữ liệu phái sinh đi sau]]).
 
 ### Ý đáng chú ý
 

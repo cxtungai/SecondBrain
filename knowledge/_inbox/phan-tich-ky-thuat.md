@@ -124,7 +124,7 @@ Hai cách không loại trừ nhau. Wyckoff có lúc coi đọc băng giá quan 
 Ba ý dưới đây gom lại từ các tài liệu gốc (tổng hợp của kho):
 
 1. **Giá đã phản ánh những gì thị trường biết và kỳ vọng.** Đọc giá là đọc kỳ vọng đó ([[#Đọc biểu đồ là đọc tâm lý đám đông]]).
-2. **Giá đi theo xu hướng.** Chuyển động giá có ba cấp diễn ra cùng lúc: xu thế cấp 1 (xu thế chính), xu thế cấp 2 (nhịp điều chỉnh đi ngược xu thế cấp 1) và dao động hằng ngày (Nguồn [3]). Chi tiết ở [[xu-huong-gia#Ba cấp chuyển động diễn ra cùng lúc|ba cấp xu thế]].
+2. **Giá đi theo xu hướng.** Chuyển động giá có ba cấp diễn ra cùng lúc: xu thế cấp 1 (xu thế chính), xu thế cấp 2 (nhịp điều chỉnh đi ngược xu thế cấp 1) và dao động hằng ngày (Nguồn [3]). Chi tiết ở [[xu-huong-gia#K01 · Giá vận động đồng thời theo 3 cấp xu thế chồng lên nhau|ba cấp xu thế]].
 3. **Hành vi của thị trường lặp lại.** Dù có thêm nhiều quy định và thuế mới, khuôn mẫu cơ bản của thị trường hầu như không đổi: thị trường cứ lặp lại những chuyển động cũ theo nếp cũ (Nguồn [1], lời nói đầu). Giá hôm nay có ảnh hưởng tới giá hôm sau, trái với thuyết bước ngẫu nhiên: con người nhớ giá từ ngày này qua ngày khác và hành động theo đó, nên phản ứng của họ tác động lên giá, rồi giá lại tác động lên phản ứng của họ (Nguồn [2], tr. 29).
 
 ### Vì sao người dùng thấy nó có ích
@@ -169,7 +169,7 @@ Ví dụ giả định: giá vàng đang ở 4.000 USD/ounce. Người phân tí
 - **"Phân tích kỹ thuật dự đoán chắc chắn giá sẽ đi đâu."** Không có cách nào chắc chắn để thắng thị trường (Nguồn [1], lời nói đầu); thứ được dự báo chỉ là diễn biến "có thể xảy ra" (Nguồn [5]).
 - **"Giá tăng vì có tin tốt."** Giá thường đã chạy trước khi tin ra, vì thị trường giao dịch kỳ vọng; khi tin ra đúng như mong đợi, giá có khi chẳng tăng thêm ([[#Đọc biểu đồ là đọc tâm lý đám đông]]).
 - **"Phân tích kỹ thuật và phân tích cơ bản loại trừ nhau."** Cả người theo phân tích cơ bản cũng theo dõi giá (Nguồn [1], chương 1), và có thể dùng cả hai ([[#Khác phân tích cơ bản ở đâu]]).
-- **"Phân tích kỹ thuật là dùng chỉ báo."** Chỉ báo chỉ là một nhánh. Price action đọc chính giá, gần như không dùng chỉ báo ([[price-action#Vì sao bỏ chỉ báo]]).
+- **"Phân tích kỹ thuật là dùng chỉ báo."** Chỉ báo chỉ là một nhánh. Price action đọc chính giá, gần như không dùng chỉ báo ([[price-action#K01 · Giá là dữ liệu gốc, còn chỉ báo luôn là dữ liệu phái sinh đi sau]]).
 
 ## 4. Liên quan
 
