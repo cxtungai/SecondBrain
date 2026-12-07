@@ -28,12 +28,15 @@ YT_URL_RE = re.compile(
 )
 
 TIME_PATTERNS: list[tuple[re.Pattern[str], Any]] = [
-    (re.compile(r"\b(\d+)\s*(?:ngày|ngay|day|days|d)\s*(?:qua|gần nhất|gan nhat|trở lại|tro lai|ago|last)?\b", re.I), lambda m: int(m.group(1))),
-    (re.compile(r"\b(?:trong|last|past)\s*(\d+)\s*(?:ngày|ngay|day|days|d)\b", re.I), lambda m: int(m.group(1))),
-    (re.compile(r"\b(\d+)\s*(?:giờ|gio|tiếng|tieng|hour|hours|h)\s*(?:qua|gần nhất|ago)?\b", re.I), lambda m: max(1, (int(m.group(1)) + 23) // 24)),
-    (re.compile(r"\b(\d+)\s*(?:tuần|tuan|week|weeks|w)\s*(?:qua|gần nhất|ago)?\b", re.I), lambda m: int(m.group(1)) * 7),
-    (re.compile(r"\b(\d+)\s*(?:tháng|thang|month|months)\s*(?:qua|gần nhất|ago)?\b", re.I), lambda m: int(m.group(1)) * 30),
-    (re.compile(r"\b(hôm nay|hom nay|today|24h)\b", re.I), lambda _: 1),
+    (re.compile(r"\b(\d+)\s*(?:ngày|ngay|day|days|d)\s+(?:vừa qua|vua qua|qua|gần nhất|gan nhat|trở lại|tro lai|ago)\b", re.I), lambda m: int(m.group(1))),
+    (re.compile(r"\b(?:trong|last|past)\s+(\d+)\s*(?:ngày|ngay|day|days|d)(?:\s+(?:vừa qua|vua qua|qua|gần nhất|gan nhat))?\b", re.I), lambda m: int(m.group(1))),
+    (re.compile(r"\b(\d+)\s*(?:giờ|gio|tiếng|tieng|hour|hours|h)\s+(?:vừa qua|vua qua|qua|gần nhất|gan nhat|ago)\b", re.I), lambda m: max(1, (int(m.group(1)) + 23) // 24)),
+    (re.compile(r"\b(?:trong|last|past)\s+(\d+)\s*(?:giờ|gio|tiếng|tieng|hour|hours|h)\b", re.I), lambda m: max(1, (int(m.group(1)) + 23) // 24)),
+    (re.compile(r"\b(\d+)\s*(?:tuần|tuan|week|weeks|w)\s+(?:vừa qua|vua qua|qua|gần nhất|gan nhat|ago)\b", re.I), lambda m: int(m.group(1)) * 7),
+    (re.compile(r"\b(?:trong|last|past)\s+(\d+)\s*(?:tuần|tuan|week|weeks|w)\b", re.I), lambda m: int(m.group(1)) * 7),
+    (re.compile(r"\b(\d+)\s*(?:tháng|thang|month|months)\s+(?:vừa qua|vua qua|qua|gần nhất|gan nhat|ago)\b", re.I), lambda m: int(m.group(1)) * 30),
+    (re.compile(r"\b(?:trong|last|past)\s+(\d+)\s*(?:tháng|thang|month|months)\b", re.I), lambda m: int(m.group(1)) * 30),
+    (re.compile(r"\b(hôm nay|hom nay|today|24h\s*qua)\b", re.I), lambda _: 1),
     (re.compile(r"\b(hôm qua|hom qua|yesterday)\b", re.I), lambda _: 2),
     (re.compile(r"\b(tuần này|tuan nay|tuần qua|tuan qua|this week|past week)\b", re.I), lambda _: 7),
     (re.compile(r"\b(tháng này|thang nay|tháng qua|thang qua|this month|past month)\b", re.I), lambda _: 30),
@@ -175,18 +178,21 @@ def _search_youtube(topic: str, mode: str, days: int | None, limit: int = 5) -> 
 
         pub_label = entry.get("upload_date") or ""
         if mode == "trending" and days is not None:
+            verified_date = False
             if pub_label and len(pub_label) == 8 and pub_label.isdigit():
                 try:
                     pub_date = dt.date(int(pub_label[:4]), int(pub_label[4:6]), int(pub_label[6:8]))
                     if cutoff and pub_date < cutoff:
                         continue
                     pub_label = pub_date.isoformat()
+                    verified_date = True
                 except ValueError:
                     pass
-            else:
+            if not verified_date:
                 age = _parse_relative_age_days(str(entry.get("description") or ""))
-                if age is not None and age > days:
+                if age is None or age > days:
                     continue
+                pub_label = (dt.date.today() - dt.timedelta(days=age)).isoformat()
 
         transcript, lang = _fetch_transcript(vid)
         results.append(
@@ -197,7 +203,7 @@ def _search_youtube(topic: str, mode: str, days: int | None, limit: int = 5) -> 
                 "channel": entry.get("channel") or entry.get("uploader") or "",
                 "views": entry.get("view_count") or 0,
                 "duration_sec": entry.get("duration") or 0,
-                "published": pub_label or (f"trong {days} ngày qua" if mode == "trending" else "all-time"),
+                "published": pub_label or "all-time",
                 "transcript_lang": lang,
                 "transcript_excerpt": transcript[:8000],
             }
@@ -238,13 +244,15 @@ def _fetch_google_news(topic: str, mode: str, days: int | None, limit: int = 6) 
                     continue
                 pub_iso = parsed.date().isoformat()
             except Exception:
-                pass
+                pub_iso = ""
+        if mode == "trending" and not pub_iso:
+            continue
         articles.append(
             {
                 "title": title,
                 "url": link,
                 "publisher": src or "Google News",
-                "published": pub_iso or ("recent" if mode == "trending" else "all-time"),
+                "published": pub_iso or "all-time",
             }
         )
         if len(articles) >= limit:
