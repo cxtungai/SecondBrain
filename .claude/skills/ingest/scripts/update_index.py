@@ -29,9 +29,15 @@ def _parse_frontmatter(text: str) -> dict[str, Any]:
         if re.match(r"^[a-zA-Z0-9_-]+:", line):
             in_research = line.startswith("research:")
             k, _, v = line.partition(":")
-            v = v.strip().split(" #", 1)[0].strip().strip('"').strip("'")
-            if k != "research":
-                fm[k.strip()] = v
+            v = v.strip().split(" #", 1)[0].strip()
+            if k == "research" and v.startswith("{") and v.endswith("}"):
+                in_research = False
+                for pair in v[1:-1].split(","):
+                    if ":" in pair:
+                        rk, _, rv = pair.partition(":")
+                        fm[f"research.{rk.strip()}"] = rv.strip().strip('"').strip("'")
+            elif k != "research":
+                fm[k.strip()] = v.strip('"').strip("'")
         elif in_research and re.match(r"^\s+[a-zA-Z0-9_-]+:", line):
             k, _, v = line.strip().partition(":")
             v = v.strip().split(" #", 1)[0].strip().strip('"').strip("'")
