@@ -3,7 +3,7 @@ title: Price Action
 type: topic
 summary: Price action (hành động giá) là phương pháp đọc và giao dịch dựa trên chính diễn biến giá — xu hướng, vùng giá và từng thanh nến — thay vì phụ thuộc chỉ báo đi sau giá; kế thừa từ Dow, Wyckoff, nến Nhật và hệ thống hoá bởi Al Brooks.
 tags: [trading, phan-tich-ky-thuat, price-action]
-status: draft
+status: verified
 aliases: [Hành động giá, Price action trading, Giao dịch price action, PA]
 sources:
   - title: "Reading Price Charts Bar by Bar — Chapter 1: Price Action"
@@ -95,6 +95,7 @@ research:
   valid_until: null
   date: 2026-12-07
   agent: ingest
+reviewed: 2026-12-07
 ---
 
 ## 1. Tóm tắt cốt lõi
