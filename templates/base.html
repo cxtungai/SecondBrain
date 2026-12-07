@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="{{ url('assets/style.css') }}" />
+    <link rel="stylesheet" href="{{ url('assets/style.css') }}?v=20261207" />
     <link rel="icon" href="{{ url('assets/favicon.svg') }}" type="image/svg+xml" />
     <link rel="sitemap" href="{{ url('sitemap.xml') }}" />
     <link rel="alternate" type="text/plain" title="llms.txt" href="{{ url('llms.txt') }}" />
@@ -55,7 +55,7 @@
       <div class="container">
         <a class="brand" href="{{ url('') }}"><span class="brand-mark" aria-hidden="true"></span>{{ site.name }}</a>
         <nav class="site-nav" aria-label="Điều hướng chính">
-          {% for key, href, label in [('hub', 'kien-thuc/', 'Tri thức nền'), ('trending', 'tin-tuc/', 'Tin tức'), ('articles', 'bai-viet/', 'Bài viết'), ('glossary', 'tu-dien/', 'Từ điển'), ('graph', 'graph/', 'Đồ thị'), ('search', 'search/', 'Tìm kiếm'), ('ai', 'ai/', 'Cho AI')] %}
+          {% for key, href, label in [('hub', 'kien-thuc/', 'Tri thức nền'), ('trending', 'tin-tuc/', 'Tin tức'), ('articles', 'bai-viet/', 'Bài viết'), ('glossary', 'tu-dien/', 'Từ điển')] %}
           <a href="{{ url(href) }}"{% if section == key %} aria-current="page"{% endif %}>{{ label }}</a>
           {% endfor %}
           {% if review_pending is defined and not dev %}<a class="nav-review" href="{{ url('duyet/') }}" data-reviewer-link{% if not review %} hidden{% endif %}{% if section == 'review' %} aria-current="page"{% endif %}>Chờ duyệt{% if review_pending %} <b>{{ review_pending }}</b>{% endif %}</a>{% endif %}
@@ -73,7 +73,7 @@
     <footer class="site-footer">
       <div class="container">
         <span>{{ site.name }} — kho tri thức cho người và AI agent. <a href="{{ url('gioi-thieu/') }}">Giới thiệu & quy trình biên tập</a></span>
-        <span><a href="{{ url('llms.txt') }}">llms.txt</a> · <a href="{{ url('knowledge.json') }}">knowledge.json</a>{% if review_pending is defined and not dev %} · <a href="{{ url('duyet/') }}" rel="nofollow">Khu duyệt bài</a>{% endif %}</span>
+        <span><a href="{{ url('graph/') }}">Đồ thị</a> · <a href="{{ url('ai/') }}">Cho AI</a> · <a href="{{ url('llms.txt') }}">llms.txt</a> · <a href="{{ url('knowledge.json') }}">knowledge.json</a>{% if review_pending is defined and not dev %} · <a href="{{ url('duyet/') }}" rel="nofollow">Khu duyệt bài</a>{% endif %}</span>
         {% if site.disclaimer %}<small class="footer-disclaimer">{{ site.disclaimer }}</small>{% endif %}
       </div>
     </footer>
