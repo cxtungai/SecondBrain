@@ -50,16 +50,20 @@ sources:
     credibility_note: Tài liệu chính thức về sitemap và trường lastmod; đọc phần lastmod.
     accessed: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-07
 research:
   keyword: "SEO và GEO cho trang tri thức"
   date: 2026-11-26
   agent: claude
 ---
 
+## 1. Tóm tắt cốt lõi
+
 **IndexNow** là giao thức mở cho phép web **báo ngay** cho công cụ tìm kiếm khi một trang được **thêm, sửa hoặc xoá**, thay vì chờ bot tự ghé lại (Nguồn [1]). Các công cụ đang hỗ trợ gồm **Microsoft Bing, Naver, Seznam.cz, Yandex, Yep**. Công cụ nào nhận được thông báo cũng phải chia sẻ cho các công cụ tham gia khác (Nguồn [2]). **Google không có trong danh sách**. Google tự đọc lại [[sitemap-xml|sitemap]], và chỉ cho đẩy trang trực tiếp qua Indexing API với tin tuyển dụng hoặc livestream (Nguồn [2][3]).
 
-## Cách hoạt động
+## 2. Tri thức chính
+
+### Cách hoạt động
 
 1. **Tạo khoá:** 8–128 ký tự, chỉ gồm chữ thường, chữ hoa, số và dấu "-" (Nguồn [1]).
 2. **Đặt file khoá trên web** để chứng minh mình là chủ web. Công cụ tìm kiếm sẽ tải file này về kiểm tra. Có hai cách (Nguồn [1]):
@@ -81,7 +85,7 @@ research:
 
 Tài liệu khuyên **tự động hoá**: gửi ngay khi nội dung được thêm, sửa hoặc xoá (Nguồn [1]).
 
-## Vì sao Google không cần IndexNow
+### Vì sao Google không cần IndexNow
 
 - Google **đã bỏ cách "ping" sitemap** từ năm 2023: gọi tới địa chỉ ping cũ nay trả lỗi 404 (Nguồn [4]).
 - Google dựa vào trường `<lastmod>` trong sitemap, **với điều kiện** ngày đó đúng một cách nhất quán và kiểm chứng được (vd. khớp với lần sửa thật của trang) (Nguồn [5]).
@@ -89,7 +93,9 @@ Tài liệu khuyên **tự động hoá**: gửi ngay khi nội dung được th
 
 Với web thường, cách báo Google là **sitemap có ngày sửa đúng**.
 
-## Ví dụ
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Trang tri thức [[second-brain|Second Brain]] dùng IndexNow trong quy trình đăng bài trên GitHub:
 
@@ -99,37 +105,19 @@ Trang tri thức [[second-brain|Second Brain]] dùng IndexNow trong quy trình �
 
 Web nằm trong thư mục con (`/SecondBrain/`) nên file khoá đặt ngay trong thư mục đó, kèm `keyLocation`. Lần gửi đầu cả 22 trang nhận mã 202 (đang xác minh khoá).
 
-## Hiểu sai thường gặp
+### Sai lầm thường gặp & Giới hạn
 
 - **"IndexNow giúp lên Google nhanh hơn."** Google không tham gia IndexNow (Nguồn [2]).
 - **"Gửi càng nhiều càng tốt."** Chỉ gửi trang thật sự mới, sửa hoặc xoá. Gửi dồn dập có thể nhận mã 429 và bị coi là spam (Nguồn [1]).
 - **"Mã 200 nghĩa là trang đã được lập chỉ mục."** Mã 200 chỉ nghĩa là công cụ đã nhận thông báo; việc có lập chỉ mục hay không là chuyện khác (Nguồn [1]).
 - **"Phải đăng ký tài khoản Bing mới dùng được."** Không cần: chỉ cần file khoá trên web (Nguồn [1]).
 
-## Câu hỏi còn mở
-
-- Chưa có số liệu công khai về việc IndexNow rút ngắn thời gian lập chỉ mục bao nhiêu với web nhỏ.
-
-## Câu hỏi thường gặp
-
-### IndexNow là gì, dùng để làm gì?
-
-IndexNow là giao thức để web báo ngay cho Bing, Yandex, Naver, Seznam, Yep khi có trang mới, sửa hoặc xoá, để các công cụ này cập nhật sớm thay vì chờ bot ghé lại (Nguồn [1][2]).
-
-### Google có dùng IndexNow không?
-
-Không. Google không có trong danh sách công cụ tham gia (Nguồn [2]). Với Google, giữ sitemap có `lastmod` đúng là đủ, vì Google đã bỏ cách ping sitemap từ 2023 (Nguồn [4][5]).
-
-### Web nằm trong thư mục con có dùng được IndexNow không?
-
-Được. Đặt file khoá trong thư mục đó và khai báo `keyLocation`, khi đó chỉ báo được các trang dưới thư mục ấy. Tài liệu vẫn khuyên đặt file ở gốc web khi có thể (Nguồn [1]).
-
-### Nhận mã 202 có phải lỗi không?
-
-Không. 202 nghĩa là đã nhận, đang chờ xác minh khoá, thường gặp ở lần gửi đầu (Nguồn [1]).
-
-## Liên quan
+## 4. Liên quan
 
 - [[seo-va-geo]]
 - [[quy-trinh-seo-geo-cho-trang-tri-thuc]]
 - [[generative-engine-optimization]]
+
+### Điểm còn mở
+
+- Chưa có số liệu công khai về việc IndexNow rút ngắn thời gian lập chỉ mục bao nhiêu với web nhỏ.

@@ -11,19 +11,20 @@ sources:
     date: 2022
     url: https://www.buildingasecondbrain.com/
 created: 2026-11-25
+updated: 2026-12-07
 ---
 
-## Thông tin chung
+## 1. Tóm tắt cốt lõi
 
 Sách của Tiago Forte, xuất bản năm 2022, đúc kết từ khoá học cùng tên.
 
-## Ý chính
+## 2. Tri thức chính
 
 - Khái niệm [[second-brain]]: hệ thống lưu trữ bên ngoài giúp giải phóng trí óc.
 - Quy trình [[code-method|CODE]]: Capture – Organize – Distill – Express.
 - Cách sắp xếp [[para-method|PARA]]: Projects – Areas – Resources – Archives.
 
-## Ghi chú được tạo từ nguồn này
+## 4. Liên quan
 
 - [[second-brain]]
 - [[code-method]]

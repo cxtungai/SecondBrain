@@ -63,29 +63,20 @@ sources:
     credibility_note: Bài của chính tác giả price action nhưng trên trang bán khoá học; chỉ dùng để nêu quan điểm của Brooks về chỉ báo.
     accessed: 2026-11-25
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 research:
   keyword: Chỉ báo kỹ thuật
   date: 2026-12-04
   agent: claude
 ---
 
-## Định nghĩa
+## 1. Tóm tắt cốt lõi
 
 **Chỉ báo kỹ thuật** (technical indicator) là phép tính toán học trên dữ liệu giao dịch, giá và có khi cả khối lượng, vẽ thành đường hay cột trên biểu đồ để đọc xu hướng, đà của giá, hay mức giá đã đi quá đà. Việc nhận ra mô hình giá, kể cả mô hình nến, mang tính chủ quan; chỉ báo dựa trên công thức nên cho một cách phân tích khách quan hơn (Nguồn [1], chương 14). Các chỉ báo hay gặp là đường trung bình động, MACD, RSI, stochastic và dải Bollinger (Nguồn [3], tr. 235–262).
 
-Vì tính từ giá, chỉ báo thường đi sau giá (Nguồn [3], tr. 253). Đó là lý do nhiều người theo price action bỏ hẳn chỉ báo ([[price-action#Vì sao bỏ chỉ báo]]), trong khi Nison ghép nến với chúng (Nguồn [1], chương 13–14).
+Vì tính từ giá, chỉ báo thường đi sau giá (Nguồn [3], tr. 253). Đó là lý do nhiều người theo price action bỏ hẳn chỉ báo ([[price-action#K01 · Giá là dữ liệu gốc, còn chỉ báo luôn là dữ liệu phái sinh đi sau]]), trong khi Nison ghép nến với chúng (Nguồn [1], chương 13–14).
 
-## Mục tiêu bài học
-
-Sau bài này bạn sẽ:
-
-- phân biệt được chỉ báo vẽ đè lên giá và chỉ báo dao động vẽ ở khung riêng;
-- giải thích được đường trung bình, MACD, RSI và dải Bollinger được tính ra sao và đọc thế nào;
-- giải thích được vì sao "quá mua" không phải tín hiệu bán, và thế nào mới là một phân kỳ;
-- dùng được chỉ báo như một tín hiệu phụ, để giá quyết định điểm vào lệnh, và tránh ghép hai chỉ báo cùng nói một điều.
-
-## Giải thích
+## 2. Tri thức chính
 
 ### Hai nhóm chỉ báo
 
@@ -120,7 +111,7 @@ Dải Bollinger gồm đường trung bình ở giữa và hai dải trên, dư�
 - **Chỉ báo dao động hợp với thị trường đi ngang.** Dùng mức quá mua, quá bán khi một xu hướng chính vừa bắt đầu dễ dẫn tới sai lầm: giá vừa phá lên khỏi vùng đi ngang thì chỉ báo đã ở vùng quá mua, trong khi giá còn lên tiếp (Nguồn [1], chương 14).
 - **Chạm dải Bollinger cũng chỉ là chạm.** Giá chạm dải trên không tự nó là tín hiệu bán, chạm dải dưới không tự nó là tín hiệu mua. Trong xu hướng, giá có thể "đi dọc" theo dải trên hay dải dưới, và giá đóng cửa ra ngoài dải thường là tín hiệu chạy tiếp chứ chưa phải đảo chiều (Nguồn [2], quy tắc 6–8).
 
-Tâm lý ở đây là quán tính của đám đông: khi số đông đang hăng hái mua, giá có thể "quá mua" rất lâu trước khi người mua cạn ([[xu-huong-gia#Giao dịch thuận xu hướng|xu hướng có quán tính]]) (tổng hợp của kho).
+Tâm lý ở đây là quán tính của đám đông: khi số đông đang hăng hái mua, giá có thể "quá mua" rất lâu trước khi người mua cạn ([[xu-huong-gia#K05 · Quán tính xu hướng rất lớn — đi thuận xu hướng có xác suất thắng cao gấp 3–4 lần|xu hướng có quán tính]]) (tổng hợp của kho).
 
 ### Phân kỳ
 
@@ -141,7 +132,9 @@ Tâm lý ở đây là quán tính của đám đông: khi số đông đang hă
 - **Không có bộ số thần kỳ.** Mặc định 14, 12–26–9, 20 và 2 chỉ là điểm bắt đầu (Nguồn [2], quy tắc 9) (Nguồn [4], tr. 7). Chọn tham số "đẹp nhất" trên dữ liệu cũ dễ thành khớp quá mức với quá khứ ([[kiem-chung-phuong-phap-giao-dich]]).
 - **Chỉ báo không phải lời khuyên liên tục.** Nó chỉ giúp nhận ra những lúc xác suất có thể nghiêng về phía mình (Nguồn [2], quy tắc 22). Bằng chứng nghiên cứu về hiệu quả của phân tích kỹ thuật còn trái chiều ([[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]).
 
-## Ví dụ
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Ví dụ giả định với giá vàng (USD/ounce), RSI 9 phiên:
 
@@ -149,73 +142,23 @@ Ví dụ giả định với giá vàng (USD/ounce), RSI 9 phiên:
 2. **Phân kỳ giảm.** Giá điều chỉnh về 3.925, rồi lên đỉnh mới 4.020, cao hơn đỉnh 4.000, nhưng RSI ở đỉnh mới chỉ khoảng 71, thấp hơn hẳn mức 81 ở đỉnh trước: đà mua đã yếu đi.
 3. **Giá xác nhận.** Chỉ khi giá thủng đáy của nhịp điều chỉnh vừa rồi, quanh 3.920, thì người dùng chỉ báo theo cách trên mới coi là tín hiệu thoát lệnh mua hay chốt lời; trong xu hướng tăng, đó chưa phải tín hiệu bán khống (tổng hợp của kho, dựa trên Nguồn [1][3]).
 
-## Hiểu sai thường gặp
+### Sai lầm thường gặp & Giới hạn
 
 - **"RSI trên 70 là phải bán."** Quá mua trước hết là dấu hiệu xu hướng tăng mạnh, và có thể kéo dài ([[#Quá mua, quá bán không phải tín hiệu đảo chiều]]).
 - **"Giá chạm dải Bollinger trên là đỉnh."** Chạm dải chỉ là chạm; trong xu hướng giá đi dọc theo dải (Nguồn [2], quy tắc 6–7).
 - **"Càng nhiều chỉ báo càng chắc."** Các chỉ báo cùng loại cùng tính từ một dữ liệu, nên chúng thường cùng nói một điều (Nguồn [2], quy tắc 4).
 - **"Cứ chỉ báo đi ngược giá là phân kỳ."** Phân kỳ thật cần đủ điều kiện; giá trượt dần mà chỉ báo nông dần chưa phải phân kỳ (Nguồn [4], tr. 11–12).
 
-## Ý chính cần nhớ
-
-- Chỉ báo kỹ thuật là phép tính từ giá (có khi cả khối lượng); nó khách quan hơn việc nhận mô hình bằng mắt, nhưng thường đi sau giá.
-- Có hai nhóm: chỉ báo vẽ đè lên giá (đường trung bình, dải Bollinger) và chỉ báo dao động ở khung riêng (RSI, stochastic, MACD).
-- Quá mua, quá bán trước hết là dấu hiệu xu hướng mạnh; chỉ báo dao động hợp với thị trường đi ngang, và chạm dải Bollinger không tự nó là tín hiệu.
-- Phân kỳ là chỗ chỉ báo không đi theo giá; theo Elder, phân kỳ thật cần đủ điều kiện, và kể cả khi đủ vẫn có lúc hỏng.
-- Chỉ báo cho tín hiệu, giá cho điểm kích hoạt; dùng theo xu hướng lớn, và không ghép hai chỉ báo cùng loại.
-
-## Bài tập
-
-Tự làm trước, rồi mới mở đáp án. Mọi con số là **giả định** để luyện tập.
-
-### Câu 1: RSI trên 70 trong xu hướng tăng
-
-Bitcoin vừa phá lên khỏi vùng đi ngang 93.000–95.000 và tăng tiếp lên 101.500; RSI 14 đã ở khoảng 79. Bạn đang giữ lệnh mua từ 95.600. Có nên bán ngay vì RSI "quá mua" không?
-
-**Đáp án:** Chưa. Quá mua trước hết cho thấy xu hướng tăng đang mạnh, và RSI có thể nằm trên 70 rất lâu; ngay sau khi giá phá lên khỏi vùng đi ngang, dùng mức quá mua càng dễ sai. Chỉ báo cho tín hiệu, giá mới cho điểm kích hoạt: chờ giá cho dấu hiệu, như thủng đáy của nhịp điều chỉnh gần nhất, rồi mới thoát hay chốt lời.
-
-### Câu 2: Có phải phân kỳ không?
-
-Giá vàng lần lượt tạo đáy 3.700, hồi lên 3.780, rồi xuống đáy 3.680. Cột MACD ở đáy thứ hai nông hơn đáy thứ nhất, nhưng giữa hai đáy, cột MACD chưa lần nào lên trên 0. Theo cách định nghĩa của Elder, đây có phải phân kỳ tăng không?
-
-**Đáp án:** Không. Phân kỳ tăng thật cần cột MACD vượt lên trên 0 giữa hai đáy ("bẻ gãy lưng con gấu"). Đáy sau nông hơn mà không có lần vượt 0 chỉ cho thấy xu hướng giảm yếu đi, bên bán vẫn đang kiểm soát.
-
-### Câu 3: Hai chỉ báo cùng báo quá mua
-
-Trên biểu đồ của bạn có RSI, stochastic và một chỉ báo đo đà khác, cả ba cùng báo quá mua. Bạn có ba lần xác nhận không? Nên ghép chỉ báo thế nào?
-
-**Đáp án:** Không hẳn. Ba chỉ báo đo đà cùng tính từ giá nên thường cùng nói một điều; hai chỉ báo đo đà không tốt hơn một. Nên ghép những thứ không liên quan trực tiếp, ví dụ một chỉ báo đo đà với khối lượng, và vẫn để giá quyết định điểm vào lệnh.
-
-### Câu 4: Giá trên đường trung bình
-
-Giá vàng đóng cửa trên đường trung bình 20 phiên, và đường đang dốc lên. Hai điều này cho biết gì về tâm lý đám đông? Đường trung bình có cho biết trước đỉnh không?
-
-**Đáp án:** Giá đóng cửa trên đường trung bình là tín hiệu tăng, và đường dốc lên cho thấy đồng thuận trung bình về giá trị đang tăng: đám đông lạc quan. Nhưng đường trung bình là công cụ đi theo xu hướng và có độ trễ, nên nó chỉ phản ánh xu hướng khi đã diễn ra, không báo trước đỉnh.
-
-## Câu hỏi thường gặp
-
-### RSI bao nhiêu là quá mua, quá bán?
-
-Mặc định là 70 và 30 (Nguồn [3], tr. 262); có người dùng 80 và 20 (Nguồn [1], chương 14). Quá mua không tự nó là tín hiệu bán, xem [[#Quá mua, quá bán không phải tín hiệu đảo chiều]].
-
-### Phân kỳ là gì?
-
-Phân kỳ là chỗ hình dạng của chỉ báo và của giá không đồng ý với nhau, ví dụ giá lên đỉnh cao hơn mà chỉ báo không lên theo (Nguồn [4], tr. 5). Xem [[#Phân kỳ]].
-
-### Price action có dùng chỉ báo không?
-
-Tuỳ người: Brooks cho rằng chỉ báo làm khó thấy giá hơn (Nguồn [6]), còn Nison ghép nến với chỉ báo (Nguồn [1], chương 14). Xem [[#Dùng chỉ báo cùng price action]].
-
-## Câu hỏi còn mở
-
-- Tài liệu gốc của từng chỉ báo chưa đọc: *New Concepts in Technical Trading Systems* (Wilder, 1978) cho RSI và ATR, sách của Gerald Appel cho MACD, của George Lane cho stochastic; cách tính và người tạo ra lấy qua sách của Lim.
-- Chương 9 (phân kỳ, 90 trang) và chương 11 (đường trung bình) sách của Lim, phần còn lại sách của Droke chưa đọc kỹ.
-- Chỉ báo dao động thường được ghép với price action ra sao đã có ở bài kết hợp; chưa có nghiên cứu kiểm chứng riêng cho từng chỉ báo trong kho.
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]]: chủ đề trụ cột; vì sao nhiều người theo price action bỏ chỉ báo.
 - [[doc-khoi-luong]]: chỉ báo đo đà nên ghép với khối lượng hơn là với chỉ báo đo đà khác.
 - [[mau-hinh-nen]], [[xu-huong-gia]], [[ho-tro-va-khang-cu]]
 - [[ket-hop-price-action-voi-phuong-phap-khac]]: ghép một chỉ báo dao động vào price action.
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]], [[kiem-chung-phuong-phap-giao-dich]]
+
+### Điểm còn mở
+
+- Tài liệu gốc của từng chỉ báo chưa đọc: *New Concepts in Technical Trading Systems* (Wilder, 1978) cho RSI và ATR, sách của Gerald Appel cho MACD, của George Lane cho stochastic; cách tính và người tạo ra lấy qua sách của Lim.
+- Chương 9 (phân kỳ, 90 trang) và chương 11 (đường trung bình) sách của Lim, phần còn lại sách của Droke chưa đọc kỹ.
+- Chỉ báo dao động thường được ghép với price action ra sao đã có ở bài kết hợp; chưa có nghiên cứu kiểm chứng riêng cho từng chỉ báo trong kho.

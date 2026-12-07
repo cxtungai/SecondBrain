@@ -2,7 +2,7 @@
 
 Chỉ dùng trên trang web; không thuộc kho tri thức. Mỗi mục "## …" trùng tên một mục trong bài, hình được chèn vào cuối mục đó. Cách viết khối nến: xem `src/nen.rs`.
 
-## "Đường đi ngang": tích luỹ hay phân phối
+## K03 · Vùng đi ngang ("tạo đường") là giai đoạn tích luỹ hoặc phân phối trước khi bứt phá
 
 ```nen
 ten: Giá đi ngang trong biên độ hẹp rồi vượt lên trên "đường"
@@ -17,7 +17,7 @@ ten: Giá đi ngang trong biên độ hẹp rồi vượt lên trên "đường"
 vung 98.5 102 Đường đi ngang @1-6
 ```
 
-## Thuật ngữ hay gặp khi đọc xu hướng
+## K05 · Quán tính xu hướng rất lớn — đi thuận xu hướng có xác suất thắng cao gấp 3–4 lần
 
 ```nen
 ten: High 1 và High 2 trong một nhịp điều chỉnh của xu hướng tăng
@@ -33,7 +33,7 @@ ten: High 1 và High 2 trong một nhịp điều chỉnh của xu hướng tăn
 107.6 111 107.4 110.6
 ```
 
-## Ví dụ
+## Ví dụ thực tế
 
 ```nen
 ten: Đáy 3.800 → đỉnh 3.900 → điều chỉnh về 3.860 (lấy lại 40/100) → vượt lên 3.950
@@ -49,7 +49,7 @@ ten: Đáy 3.800 → đỉnh 3.900 → điều chỉnh về 3.860 (lấy lại 4
 ngang 3900 Đỉnh trước
 ```
 
-## Định nghĩa
+## 1. Tóm tắt cốt lõi
 
 ```nen
 ten: Thị trường tăng: các đỉnh sau vượt lên trên các đỉnh trước (giá vàng giả định)
@@ -81,7 +81,7 @@ ten: Thị trường giảm: các đáy sau thủng xuống dưới các đáy t
 3580 3585 3520 3530 | _Đáy 3
 ```
 
-## Xu thế cấp 2 cản đà, rồi xu thế cấp 1 chạy tiếp
+## K02 · Nhịp điều chỉnh (cấp 2) vào đột ngột nhưng quay lại xu thế chính rất chậm
 
 ```nen
 ten: Xu thế cấp 1 tăng 3.400 → 3.800; nhịp cấp 2 giảm đột ngột về 3.650 (lấy lại 150/400, khoảng ba phần tám); đi ngang thành đường tích luỹ; rồi vượt đỉnh cũ — xu thế cấp 1 chạy tiếp. Nếu nhịp cấp 2 thủng đáy trước 3.400 thì phải coi chừng xu thế đã đổi (giá vàng giả định)
@@ -113,7 +113,7 @@ ngang 3800 Đỉnh cũ
 ngang 3400 Đáy trước
 ```
 
-## Ba cấp chuyển động diễn ra cùng lúc
+## K01 · Giá vận động đồng thời theo 3 cấp xu thế chồng lên nhau
 
 ```nen
 ten: Ba cấp cùng lúc (giá vàng giả định): cả hình là một xu thế cấp 1 tăng 3.400 → 4.200; hai nhịp cấp 2 đi ngược, mỗi nhịp lấy lại khoảng 40% đợt chạy trước nó; mỗi cây nến là một dao động hằng ngày
@@ -154,7 +154,7 @@ pha 24-30 Cấp 1
 4160 4210 4150 4200
 ```
 
-## Xu hướng và đi ngang là một dải liên tục
+## K04 · Xu hướng và đi ngang nằm trên cùng một dải liên tục giữa các khung thời gian
 
 ```nen
 ten: Một dải liên tục (giá vàng giả định): xu hướng mạnh — gần như thanh nào cũng cao hơn thanh trước, đóng cửa sát đỉnh; xu hướng yếu — thanh chồng chéo nhưng vẫn nhích lên; đi ngang — lên xuống quanh một khoảng
@@ -187,7 +187,7 @@ pha 17-24 Đi ngang
 3876 3905 3867 3898
 ```
 
-## Tâm lý đám đông qua một chu kỳ
+## K06 · Tâm lý đám đông lặp lại 4 trạng thái qua mỗi chu kỳ giá
 
 ```nen
 ten: Tâm lý qua một chu kỳ (giá vàng giả định): thờ ơ khi giá thấp; mua theo, và mua càng nhiều khi giá tăng càng nhanh; tới đỉnh, gần như ai cũng lạc quan và đã mua đầy; rồi hoảng loạn — đợt giảm nhanh và dữ xoá phần lớn đợt tăng
@@ -223,51 +223,4 @@ pha 23-28 Hoảng loạn
 3230 3260 3100 3120
 3120 3150 3020 3040
 3040 3080 3000 3060
-```
-
-## Câu 1: Thị trường đang tăng, giảm hay đi ngang?
-
-```nen
-ten: Bitcoin (giả định): đỉnh 120.000, đáy 112.000, đỉnh 117.000, rồi đáy 108.000
-114000 118000 113500 117500
-117500 120000 116500 118500 | ^Đỉnh 120.000
-118500 119000 114000 114500
-114500 115000 112000 113000 | _Đáy 112.000
-113000 116000 112500 115500
-115500 117000 114800 116000 | ^Đỉnh 117.000
-116000 116300 111000 111500
-111500 112000 108000 108500 | _Đáy 108.000
-```
-
-## Câu 2: Giá dao động trong một khoảng hẹp
-
-```nen
-ten: Giá vàng chạy qua lại giữa 3.950 và 4.000 nhiều tuần, không vượt 4.000, không thủng 3.950 (giả định)
-3975 3995 3955 3990
-3990 3998 3960 3965
-3965 3985 3952 3980
-3980 3997 3966 3970
-3970 3992 3954 3988
-3988 3999 3962 3968
-3968 3990 3951 3984
-3984 3996 3958 3962
-3962 3986 3953 3982
-3982 3998 3964 3972
-ngang 4000 Cạnh trên
-ngang 3950 Cạnh dưới
-```
-
-## Câu 3: Nhịp giảm này là điều chỉnh hay đảo chiều?
-
-```nen
-ten: Giá tăng từ 200 lên 240, rồi giảm về 225
-200 206 199 205
-205 213 204 212
-212 220 211 219
-219 228 218 227
-227 236 226 235
-235 240 233 238
-238 239 231 232
-232 233 226 227
-227 229 225 228
 ```

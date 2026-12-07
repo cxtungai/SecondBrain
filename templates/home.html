@@ -11,8 +11,9 @@
     {{ stats.notes }} ghi chú · {{ stats.verified }} đã kiểm chứng · {{ stats.articles }} bài viết ·{% if editor %} {{ stats.gaps }} mục còn thiếu ·{% endif %}
     <a href="{{ url('ai/') }}">Kết nối AI agent →</a>
   </p>
-  <nav class="pill-bar" aria-label="Lọc nhanh theo loại tri thức">
-    <a class="pill active" href="{{ url('kien-thuc/') }}">Tất cả <small>{{ stats.notes }}</small></a>
+  <nav class="pill-bar" aria-label="Lọc nhanh theo chuyên mục">
+    <a class="pill active" href="{{ url('kien-thuc/') }}">Tri thức nền <small>{{ stats.evergreen }}</small></a>
+    <a class="pill" href="{{ url('tin-tuc/') }}">Tin tức &amp; Trending <small>{{ stats.trending }}</small></a>
     <a class="pill" href="{{ url('bai-viet/') }}">Bài viết SEO <small>{{ stats.articles }}</small></a>
     {% for t in types %}
     <a class="pill" href="{{ t.url }}">{{ t.label }} <small>{{ t.count }}</small></a>

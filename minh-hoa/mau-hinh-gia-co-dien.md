@@ -2,7 +2,7 @@
 
 Chỉ dùng trên trang web; không thuộc kho tri thức. Mỗi mục "## …" trùng tên một mục trong bài, hình được chèn vào cuối mục đó. Cách viết khối nến: xem `src/nen.rs`.
 
-## Ví dụ áp dụng
+## Ví dụ thực tế
 
 ```nen
 ten: Ví dụ trong bài (giá vàng giả định): vai đầu vai đỉnh, vai phải khối lượng thấp hơn đầu; phiên đóng cửa 3.660 phá đường cổ 3.700 với khối lượng tăng; đo từ đỉnh đầu 4.000 tới đường cổ được 300, nên mục tiêu tối thiểu là 3.400; giá hồi về đường cổ là cơ hội bán thứ hai
@@ -24,24 +24,6 @@ ten: Ví dụ trong bài (giá vàng giả định): vai đầu vai đỉnh, vai
 3695 3700 3610 3620 130 | ^Bán lần hai
 ngang 3700 Đường cổ
 ngang 3400 Mục tiêu tối thiểu
-```
-
-## Câu 4: Đo mục tiêu của lá cờ
-
-```nen
-ten: Cán cờ 3.500 → 3.800 USD, lá cờ dốc xuống tới 3.720, rồi phá lên (giả định)
-3500 3520 3480 3510
-3510 3530 3490 3500
-3500 3580 3495 3570
-3570 3650 3565 3640
-3640 3720 3630 3710
-3710 3800 3700 3790 | Cán cờ
-3790 3795 3750 3760
-3760 3775 3740 3750
-3750 3760 3725 3735
-3735 3745 3720 3730
-3730 3790 3725 3785 | Phá vỡ
-vung 3720 3800 Lá cờ @7-10
 ```
 
 ## Hai đỉnh, hai đáy
@@ -197,89 +179,4 @@ ten: Ghép mô hình giá với nến (giá vàng giả định): đường cổ
 ngang 3720 Dừng lỗ
 ngang 3700 Đường cổ
 ngang 3550 Mục tiêu: hỗ trợ cũ
-```
-
-## Câu 1: Vai đầu vai giữa vùng đi ngang
-
-```nen
-ten: Giá vàng đi ngang 3.900–4.100 suốt bốn tháng; trong vùng có ba đỉnh, đỉnh giữa cao nhất (giả định)
-4000 4040 3960 3970
-3970 3990 3910 3920
-3920 3990 3905 3980
-3980 4050 3975 4040
-4040 4060 3990 4000
-4000 4010 3940 3950
-3950 4030 3945 4020
-4020 4095 4015 4085
-4085 4090 4000 4010
-4010 4020 3950 3960
-3960 4040 3955 4030
-4030 4060 4020 4035
-4035 4040 3960 3970
-3970 3980 3910 3920
-ngang 4100 Cạnh trên
-ngang 3900 Cạnh dưới
-```
-
-## Câu 2: Tính mục tiêu của vai đầu vai đáy
-
-```nen
-ten: Bitcoin (giả định): vai đầu vai đáy — đáy của đầu 80.000, đường cổ 92.000; giá đóng cửa vượt lên 93.500 với khối lượng tăng
-100000 100500 95000 95500 100
-95500 96000 90000 90500 110
-90500 91000 85500 86500 120 | _Vai trái
-86500 92000 86000 91500 100
-91500 92000 86000 86500 110
-86500 87000 80000 81500 130 | _Đầu
-81500 90000 81000 89500 110
-89500 92000 89000 91000 100
-91000 91500 86000 86500 90 | _Vai phải
-86500 90000 86200 89500 100
-89500 94000 89000 93500 180 | ^Phá đường cổ
-ngang 92000 Đường cổ
-```
-
-## Câu 3: Tam giác đang hình thành
-
-```nen
-ten: Sau một đợt tăng, giá vàng dao động hẹp dần, khối lượng giảm — tam giác cân đang hình thành (giả định). Giá sẽ phá lên hay phá xuống?
-3600 3680 3595 3675 140
-3675 3760 3670 3750 150
-3750 3800 3740 3790 160
-3790 3795 3700 3710 120
-3710 3720 3690 3715 100
-3715 3780 3710 3770 90
-3770 3775 3720 3730 80
-3730 3740 3715 3735 70
-3735 3765 3730 3758 60
-3758 3760 3735 3740 50
-3740 3752 3738 3748 40
-```
-
-## Câu 5: Phá vỡ thật hay giả?
-
-```nen
-ten: Lần A (giá vàng giả định): đóng cửa dưới cạnh dưới khoảng 2%, khối lượng gấp đôi trung bình
-
-3700 3760 3690 3750 120
-3750 3755 3700 3710 100
-3710 3745 3705 3740 90
-3740 3742 3712 3718 80
-3718 3738 3715 3732 70
-3732 3734 3720 3724 60
-3724 3726 3640 3645 180 | A
-ngang 3715 Cạnh dưới
-```
-
-```nen
-ten: Lần B (giá vàng giả định): trượt nhẹ dưới cạnh dưới, khối lượng thấp hơn trung bình
-
-3700 3760 3690 3750 120
-3750 3755 3700 3710 100
-3710 3745 3705 3740 90
-3740 3742 3712 3718 80
-3718 3738 3715 3732 70
-3732 3734 3720 3724 60
-3724 3728 3708 3712 50 | B
-ngang 3715 Cạnh dưới
 ```

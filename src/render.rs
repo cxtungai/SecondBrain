@@ -476,22 +476,33 @@ pub fn strip_citations(text: &str) -> String {
 }
 
 /// Mục chỉ dành cho người biên tập và AI agent, không hiện trên trang công khai.
-const EDITOR_SECTIONS: [&str; 1] = ["cau-hoi-con-mo"];
+const EDITOR_SECTIONS: [&str; 2] = ["cau-hoi-con-mo", "diem-con-mo"];
 
-/// Bỏ các mục `##` dành cho người biên tập ("Câu hỏi còn mở") khỏi bài, tới tiêu đề `#`/`##` kế tiếp.
+/// Bỏ các mục `##`/`###` dành cho người biên tập ("Câu hỏi còn mở", "Điểm còn mở") khỏi bài, tới tiêu đề cùng cấp hoặc cao hơn kế tiếp.
 pub fn strip_editor_sections(markdown: &str) -> String {
     let mut out = String::with_capacity(markdown.len());
-    let (mut skipping, mut fence) = (false, false);
+    let (mut skip_level, mut fence) = (None::<usize>, false);
     for line in markdown.split_inclusive('\n') {
         let t = line.trim_start();
         if t.starts_with("```") || t.starts_with("~~~") {
             fence = !fence;
         }
-        if !fence && (t.starts_with("# ") || t.starts_with("## ")) {
-            let text = markdown_to_plain(&HEADING_SUFFIX.replace(&HEADING_PREFIX.replace(t.trim_end(), ""), ""));
-            skipping = t.starts_with("## ") && EDITOR_SECTIONS.iter().any(|s| slugify(&text).starts_with(s));
+        if !fence {
+            if let Some((hashes, raw_text)) = atx_heading(t) {
+                if let Some(level) = skip_level {
+                    if hashes <= level {
+                        skip_level = None;
+                    }
+                }
+                if skip_level.is_none() && (hashes == 2 || hashes == 3) {
+                    let text = markdown_to_plain(raw_text);
+                    if EDITOR_SECTIONS.iter().any(|s| slugify(&text).starts_with(s)) {
+                        skip_level = Some(hashes);
+                    }
+                }
+            }
         }
-        if !skipping {
+        if skip_level.is_none() {
             out.push_str(line);
         }
     }

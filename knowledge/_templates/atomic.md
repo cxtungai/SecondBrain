@@ -22,15 +22,16 @@ research:
   keyword: "{{title}}"
   mode: evergreen # evergreen | trending
   time_window: all-time # all-time | 3d | 7d | 14d | 30d
+  valid_until: null # null với evergreen; YYYY-MM-DD với trending
   date: {{date}}
   agent: ingest
 ---
 
 ## 1. Tóm tắt cốt lõi
-<!-- 2-4 câu trả lời thẳng bản chất chủ đề. Đây là lớp tri thức sạch, KHÔNG nhồi từ khóa SEO hay FAQ dài dòng (phần SEO/GEO đẩy riêng sang articles/). -->
+<!-- 2-4 câu trả lời thẳng bản chất chủ đề kèm (Nguồn [n]). KHÔNG nhồi từ khóa SEO hay FAQ dài dòng (phần SEO/GEO đẩy riêng sang articles/). -->
 
 ## 2. Tri thức chính
-<!-- Chia thành các mục K01..Kn sâu, đầy đủ bối cảnh + số liệu + cơ chế, dẫn nguồn (Nguồn [1]) vừa đủ ở cuối mỗi cụm ý. -->
+<!-- Mỗi khối K01..Kn dùng tiêu đề là 1 nhận định/nguyên lý rõ ràng (Atomic Claim) để người đọc lướt nắm ngay ý chính và skill video/social bóc thẳng từng khối. -->
 
 ### K01 · 
 
@@ -38,8 +39,19 @@ research:
 
 ### K03 · 
 
-## 3. Ví dụ thực tế & Sai lầm thường gặp
-<!-- 1-2 ví dụ cụ thể có số liệu/bối cảnh rõ + những hiểu sai hoặc cái bẫy phổ biến cần tránh. -->
+## 3. Ví dụ thực tế & Lưu ý
+
+### Ví dụ thực tế
+<!-- 1-2 ví dụ cụ thể có số liệu/bối cảnh rõ. -->
+
+### Sai lầm thường gặp
+<!-- Những hiểu sai hoặc cái bẫy phổ biến cần tránh. -->
+
+### Khác biệt / Mâu thuẫn giữa các nguồn
+<!-- Ghi nhận nếu các nguồn uy tín bất đồng số liệu/quan điểm hoặc giữa kinh nghiệm thực chiến với nghiên cứu học thuật. -->
 
 ## 4. Liên quan
 <!-- Liên kết nội bộ trong kho: - [[slug]]: mô tả ngắn -->
+
+### Điểm còn mở
+<!-- Tự động ẩn khỏi web công khai — ghi nguồn chưa đọc được hoặc hướng nghiên cứu tiếp. -->

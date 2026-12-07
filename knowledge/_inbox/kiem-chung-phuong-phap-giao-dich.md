@@ -56,26 +56,18 @@ sources:
     credibility_note: Tài liệu gốc của Wyckoff, đọc trọn 14 chương (bản in lần thứ 5, 1925).
     accessed: 2026-11-25
 created: 2026-11-26
-updated: 2026-11-30
+updated: 2026-12-07
 research:
   keyword: Price action
   date: 2026-11-26
   agent: claude
 ---
 
-## Mục đích
+## 1. Tóm tắt cốt lõi
 
 **Kiểm chứng phương pháp giao dịch** là kiểm tra xem một cách giao dịch có lợi thế thật hay chỉ trông tốt nhờ may mắn, trước khi dùng tiền thật. Cách phổ biến nhất là **kiểm thử quá khứ** (backtest): mô phỏng xem cách đó đã cho kết quả ra sao trên dữ liệu cũ. Bailey và cộng sự chứng minh rằng chỉ cần thử một số không nhiều cấu hình khác nhau là đã dễ tìm được một cấu hình có kết quả quá khứ rất đẹp, hiện tượng họ gọi là **quá khớp khi kiểm thử** (backtest overfitting). Thử càng nhiều cấu hình, xác suất kết quả bị quá khớp càng cao (Nguồn [1]).
 
-## Mục tiêu bài học
-
-Sau bài này bạn sẽ:
-
-- giải thích được vì sao một kết quả kiểm thử quá khứ đẹp chưa chứng minh được gì;
-- nêu được các bước tự kiểm chứng: viết quy tắc rõ, đếm số lần thử, giữ dữ liệu chưa dùng, tính chi phí, ghi nhật ký;
-- đọc đúng một nghiên cứu thật về quy tắc kỹ thuật trước và sau khi tính tới việc đã thử nhiều quy tắc.
-
-## Các bước / thành phần
+## 2. Tri thức chính
 
 ### Bước 1 — Viết cách giao dịch thành quy tắc đủ rõ
 
@@ -106,7 +98,9 @@ Phí giao dịch và việc có bán khống được hay không có thể làm 
 - Ghi chép tốt biến trải nghiệm thoáng qua thành bài học có thể xem lại. Một lệnh hay vài lệnh thắng không làm bạn thành người thắng; cần một chuỗi lệnh có kết quả tốt trong thời gian dài (Nguồn [4]).
 - Kết quả giao dịch thử và nhật ký lệnh thật cũng là dữ liệu: đếm số lệnh, tỷ lệ thắng, lời và lỗ trung bình, rồi so với phương trình lời/lỗ ở [[quy-trinh-giao-dich-price-action]].
 
-## Ví dụ áp dụng
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Sullivan, Timmermann và White (1999) kiểm lại nghiên cứu của Brock, Lakonishok và LeBaron (1992), vốn thấy 26 quy tắc kỹ thuật đều thắng việc giữ tiền mặt trên dữ liệu Dow Jones (Nguồn [2]):
 
@@ -116,51 +110,21 @@ Sullivan, Timmermann và White (1999) kiểm lại nghiên cứu của Brock, La
 4. **Ảnh hưởng của việc đào dữ liệu:** với quy tắc tốt nhất theo lợi nhuận trung bình ở giai đoạn 1987–1996, nếu chỉ kiểm riêng quy tắc đó thì trông rất có ý nghĩa (p = 0,000); tính cả việc nó được chọn ra từ cả "vũ trụ" quy tắc thì p = 0,341, tức không có ý nghĩa (Nguồn [2], Bảng VI).
 5. **Hợp đồng tương lai S&P 500 (1984–1996):** không có bằng chứng các quy tắc thắng mốc chuẩn (Nguồn [2]).
 
-## Lưu ý & giới hạn
+### Sai lầm thường gặp & Giới hạn
 
 - Nghiên cứu của Sullivan và cộng sự là về các quy tắc kỹ thuật viết được thành công thức, trên chỉ số Mỹ; nó không kiểm trực tiếp cách đọc biểu đồ bằng mắt kiểu price action. Bằng chứng khác ở [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]].
 - Các con số của Bailey và cộng sự (45 cấu hình cho 5 năm…) dựa trên giả định toán học và tỷ số Sharpe; chúng minh hoạ mức độ, không phải ngưỡng cho mọi trường hợp (Nguồn [1]).
 - Lời khuyên giao dịch thử, ghi nhật ký là kinh nghiệm của người thực hành (Wyckoff, Elder), không phải kết quả nghiên cứu.
 
-## Bài tập
-
-Tự làm trước, rồi mới mở đáp án. Các tình huống là **giả định**.
-
-### Câu 1: Bộ tham số tốt nhất trong 200 lần thử
-
-Bạn thử 200 bộ tham số khác nhau cho một cách giao dịch trên 3 năm dữ liệu, rồi chọn bộ có kết quả tốt nhất. Có nên tin kết quả của bộ đó không? Cần làm gì thêm?
-
-**Đáp án:** **Chưa nên tin.** Thử càng nhiều cấu hình, kết quả tốt nhất càng dễ là quá khớp; theo ví dụ của Bailey và cộng sự, 5 năm dữ liệu chỉ nên thử tối đa khoảng 45 cấu hình độc lập, mà ở đây là 200 lần trên 3 năm. Cần ghi rõ đã thử 200 lần, đòi kết quả trong mẫu cao hơn, và kiểm lại trên phần dữ liệu chưa dùng.
-
-### Câu 2: Năm lệnh thắng liên tiếp
-
-Bạn vừa thắng 5 lệnh liên tiếp với một cách giao dịch mới. Đã đủ để kết luận cách này có hiệu quả chưa?
-
-**Đáp án:** **Chưa.** Một lệnh hay vài lệnh thắng không làm bạn thành người thắng; cần một chuỗi lệnh có kết quả tốt trong thời gian dài, và chỉ ghi chép đầy đủ mới cho thấy điều đó. Nên tập trên giấy hai, ba năm trước khi giao dịch thật.
-
-## Câu hỏi còn mở
-
-- Chưa có nghiên cứu nào trong kho kiểm chứng trực tiếp price action kiểu Brooks (đọc từng thanh bằng mắt).
-- Chưa đọc tài liệu gốc về cách kiểm thử "đi tới" (walk-forward) hay kiểm định thống kê cho người giao dịch cá nhân.
-
-## Câu hỏi thường gặp
-
-### Backtest là gì?
-
-Backtest (kiểm thử quá khứ) là mô phỏng xem một cách giao dịch đã cho kết quả ra sao nếu áp dụng trên dữ liệu giá trong quá khứ (Nguồn [1]).
-
-### Quá khớp khi kiểm thử (backtest overfitting) là gì?
-
-Là khi một cách giao dịch có kết quả quá khứ đẹp chỉ vì đã thử rất nhiều cấu hình rồi chọn cấu hình may mắn nhất. Bailey và cộng sự chứng minh thử càng nhiều cấu hình thì xác suất quá khớp càng cao, và cách quá khớp thường cho kết quả kém khi dùng thật (Nguồn [1]).
-
-### Làm sao biết một phương pháp giao dịch có hiệu quả thật?
-
-Viết quy tắc rõ, ghi lại số lần đã thử, kiểm trên dữ liệu chưa dùng, tính đủ chi phí, rồi giao dịch thử và ghi nhật ký đủ lâu (Nguồn [1][2][4][5]). Một nghiên cứu lớn trên 100 năm dữ liệu Dow Jones cho thấy quy tắc kỹ thuật tốt nhất không còn bằng chứng hiệu quả ở giai đoạn ngoài mẫu (Nguồn [2]).
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]] — chủ đề trụ cột
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]
 - [[ty-le-nha-giao-dich-ca-nhan-thua-lo]]
 - [[quy-trinh-giao-dich-price-action]]
 - [[quan-ly-rui-ro-giao-dich]]
+
+### Điểm còn mở
+
+- Chưa có nghiên cứu nào trong kho kiểm chứng trực tiếp price action kiểu Brooks (đọc từng thanh bằng mắt).
+- Chưa đọc tài liệu gốc về cách kiểm thử "đi tới" (walk-forward) hay kiểm định thống kê cho người giao dịch cá nhân.

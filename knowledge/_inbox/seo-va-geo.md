@@ -34,16 +34,16 @@ sources:
     credibility_note: Bài gốc đặt ra khái niệm GEO, đã bình duyệt; đọc toàn văn.
     accessed: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-07
 research:
   keyword: "SEO và GEO cho trang tri thức"
   date: 2026-11-26
   agent: claude
 ---
 
-**SEO** (Search Engine Optimization) là làm cho công cụ tìm kiếm như Google, Bing **tìm thấy, hiểu đúng và xếp hạng** trang. **GEO** (Generative Engine Optimization) là làm cho **trợ lý AI** (ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, Copilot) chọn trang làm nguồn và trích đúng khi trả lời (Nguồn [3]). Hai việc này chồng lên nhau: AI của Google lấy nguồn từ chính chỉ mục tìm kiếm, và Google xem tối ưu cho AI của mình "vẫn là SEO" (Nguồn [1]).
+## 1. Tóm tắt cốt lõi
 
-## Tổng quan
+**SEO** (Search Engine Optimization) là làm cho công cụ tìm kiếm như Google, Bing **tìm thấy, hiểu đúng và xếp hạng** trang. **GEO** (Generative Engine Optimization) là làm cho **trợ lý AI** (ChatGPT, Perplexity, Claude, Gemini, Google AI Overviews, Copilot) chọn trang làm nguồn và trích đúng khi trả lời (Nguồn [3]). Hai việc này chồng lên nhau: AI của Google lấy nguồn từ chính chỉ mục tìm kiếm, và Google xem tối ưu cho AI của mình "vẫn là SEO" (Nguồn [1]).
 
 - **Công cụ tìm kiếm cũ** trả về danh sách link.
 - **Công cụ tạo sinh** đọc nhiều trang rồi viết câu trả lời kèm vài nguồn. Bài GEO gốc đo "được nhìn thấy" bằng việc được trích và chiếm bao nhiêu phần trong câu trả lời (Nguồn [3]).
@@ -62,7 +62,9 @@ Với một trang tri thức, SEO/GEO có thể chia thành 5 lớp:
 
 Google nói **nội dung độc đáo, hữu ích, không đại trà** ảnh hưởng lâu dài tới việc xuất hiện trong AI nhiều hơn mọi gợi ý kỹ thuật khác (Nguồn [1]).
 
-## Khái niệm
+## 2. Tri thức chính
+
+### Khái niệm
 
 - [[generative-engine-optimization|GEO (Generative Engine Optimization)]]: định nghĩa, bằng chứng từ nghiên cứu, giới hạn và phản biện.
 - [[du-lieu-co-cau-truc|Dữ liệu có cấu trúc]]: JSON-LD theo schema.org, các kiểu dùng cho trang tri thức.
@@ -71,30 +73,16 @@ Google nói **nội dung độc đáo, hữu ích, không đại trà** ảnh h�
 - [[robots-txt|robots.txt]]: cho bot biết được đọc đường dẫn nào; không chặn được trang hiện trên Google.
 - [[sitemap-xml|Sitemap]]: danh sách trang gửi cho công cụ tìm kiếm; Google dùng ngày sửa nếu đúng, bỏ qua mức ưu tiên.
 
-## Mô hình & phương pháp
+### Mô hình & phương pháp
 
 - [[quy-trinh-seo-geo-cho-trang-tri-thuc]]: 7 bước từ nền kỹ thuật tới đo lường.
 
-## Câu hỏi còn mở
-
-- Chưa có nghiên cứu GEO cho nội dung tiếng Việt.
-
-## Câu hỏi thường gặp
-
-### SEO còn cần khi đã có AI tìm kiếm không?
-
-Còn. AI của Google lấy nguồn từ chỉ mục tìm kiếm, nên trang chưa được lập chỉ mục thì không thể được trích (Nguồn [1][2]).
-
-### GEO có phải là SEO kiểu mới không?
-
-Phần lớn là vậy. Google coi tối ưu cho AI của mình vẫn là SEO (Nguồn [1]). GEO nhấn mạnh thêm việc **được trích đúng**: dẫn nguồn, câu trích, chi tiết cụ thể (Nguồn [3]).
-
-### Trang tri thức nên bắt đầu từ đâu?
-
-Từ nền kỹ thuật và đăng ký Search Console, rồi dồn sức vào nội dung đã kiểm chứng. Xem [[quy-trinh-seo-geo-cho-trang-tri-thuc]].
-
-## Liên quan
+## 4. Liên quan
 
 - [[generative-engine-optimization]]
 - [[quy-trinh-seo-geo-cho-trang-tri-thuc]]
 - [[du-lieu-co-cau-truc]], [[llms-txt]], [[indexnow]], [[robots-txt]], [[sitemap-xml]]
+
+### Điểm còn mở
+
+- Chưa có nghiên cứu GEO cho nội dung tiếng Việt.

@@ -60,22 +60,22 @@ sources:
     credibility_note: Thông báo chính thức về báo cáo trích dẫn AI của Bing; đọc toàn văn.
     accessed: 2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-07
 research:
   keyword: "SEO và GEO cho trang tri thức"
   date: 2026-11-26
   agent: claude
 ---
 
-**Quy trình SEO/GEO cho trang tri thức** là 7 bước để một web tri thức được Google, Bing và các trợ lý AI **tìm thấy, hiểu đúng và trích dẫn**. Ba bước đầu là **nền**: kỹ thuật, đăng ký, tự động. Bốn bước sau mới **quyết định thứ hạng và việc được trích**: nội dung, uy tín, đo lường, đổi tên miền khi cần. Quy trình dựa trên tài liệu chính thức của Google và Bing (Nguồn [1][2][6]) và bằng chứng nghiên cứu về [[generative-engine-optimization|GEO]]. Nguyên tắc xuyên suốt: **chất lượng tri thức đứng trên mọi mẹo tối ưu**.
+## 1. Tóm tắt cốt lõi
 
-## Mục đích
+**Quy trình SEO/GEO cho trang tri thức** là 7 bước để một web tri thức được Google, Bing và các trợ lý AI **tìm thấy, hiểu đúng và trích dẫn**. Ba bước đầu là **nền**: kỹ thuật, đăng ký, tự động. Bốn bước sau mới **quyết định thứ hạng và việc được trích**: nội dung, uy tín, đo lường, đổi tên miền khi cần. Quy trình dựa trên tài liệu chính thức của Google và Bing (Nguồn [1][2][6]) và bằng chứng nghiên cứu về [[generative-engine-optimization|GEO]]. Nguyên tắc xuyên suốt: **chất lượng tri thức đứng trên mọi mẹo tối ưu**.
 
 - Với Google, AI Overviews và AI Mode lấy nguồn từ chính chỉ mục tìm kiếm. Trang phải được lập chỉ mục và hiện được đoạn trích thì mới được AI trích (Nguồn [1]). Vì vậy quy trình bắt đầu từ việc **được tìm thấy**, rồi mới tới **được chọn**.
 - Google nói yếu tố có ảnh hưởng lâu dài nhất tới việc xuất hiện trong AI là **nội dung độc đáo, hữu ích, không đại trà**, lớn hơn mọi gợi ý kỹ thuật khác (Nguồn [1]).
 - Với trang tri thức, điều này có lợi: nội dung đã kiểm chứng, có nguồn, có quan điểm tổng hợp riêng chính là thứ AI cần.
 
-## Các bước
+## 2. Tri thức chính
 
 ### 1. Nền kỹ thuật: để máy đọc được và hiểu đúng
 
@@ -136,7 +136,9 @@ AI của Google có thể cho thấy người khác nói gì trên blog, video, 
 
 Dùng **chuyển hướng** từ địa chỉ cũ sang địa chỉ mới: đây là tín hiệu mạnh để Google chuyển địa chỉ chính thức (Nguồn [4]). Đăng ký lại địa chỉ mới với Search Console, Bing, Brave.
 
-## Ví dụ áp dụng
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Trang [[second-brain|Second Brain]] (2026-11-26) làm theo đúng thứ tự trên:
 
@@ -145,38 +147,20 @@ Trang [[second-brain|Second Brain]] (2026-11-26) làm theo đúng thứ tự tr�
 - **Tự động:** sau mỗi lần đăng, GitHub tự kiểm tra web thật và gửi IndexNow. Lần đầu gửi tay 22 trang, nhận mã 202.
 - **Còn lại:** duyệt các ghi chú trụ cột, viết bài SEO, đo lường từ tháng sau.
 
-## Lưu ý & giới hạn
+### Sai lầm thường gặp & Giới hạn
 
 - **Không có gì bảo đảm.** Đáp ứng mọi yêu cầu không có nghĩa Google sẽ lập chỉ mục hay hiển thị trang (Nguồn [1]).
 - **Bằng chứng GEO còn hẹp.** Phần lớn đo trong thí nghiệm, với trang đã được lấy vào câu trả lời. Xem phần phản biện ở [[generative-engine-optimization]].
 - **Tài liệu Google chỉ nói về Google.** ChatGPT, Perplexity, Claude chưa công bố cách chọn nguồn chi tiết như vậy.
 - **Mất thời gian.** Số liệu trong Search Console có sau vài ngày tới vài tuần; thứ hạng thường cần nhiều tháng.
 
-## Câu hỏi còn mở
-
-- Chưa có số liệu đo trên chính trang này (lần đo đầu dự kiến 2–4 tuần sau khi đăng ký).
-- Chưa có nghiên cứu GEO cho nội dung tiếng Việt.
-
-## Câu hỏi thường gặp
-
-### Trang tri thức mới nên làm bước nào trước?
-
-Làm nền kỹ thuật và đăng ký Search Console trước, vì trang chưa được lập chỉ mục thì không thể xuất hiện, kể cả trong AI Overviews. Sau đó dồn sức vào nội dung đã kiểm chứng: Google xem đây là yếu tố ảnh hưởng lâu dài nhất (Nguồn [1]).
-
-### Có cần làm gì riêng để xuất hiện trong AI Overviews không?
-
-Không có yêu cầu kỹ thuật riêng, chỉ cần trang được lập chỉ mục và hiện được đoạn trích (Nguồn [1]). Cần kiểm tra nút Search generative AI trong Search Console đang ở Include, mặc định là vậy (Nguồn [2]).
-
-### Web nằm trong thư mục con của GitHub Pages có vấn đề gì?
-
-robots.txt của web không có tác dụng, vì chuẩn yêu cầu file ở gốc tên miền (Nguồn [3]). Vẫn chặn được bản nháp bằng thẻ `noindex` trên từng trang, và phải gửi sitemap qua Search Console. Có tên miền riêng thì hết vấn đề này.
-
-### Đo việc AI trích web mình bằng gì?
-
-Bing có báo cáo AI Performance cho Copilot và câu trả lời AI của Bing (Nguồn [6]). Google có báo cáo hiệu suất AI tạo sinh trong Search Console (Nguồn [1]). Với các AI khác, hỏi một bộ câu hỏi cố định mỗi tháng và ghi lại kết quả.
-
-## Liên quan
+## 4. Liên quan
 
 - [[seo-va-geo]]: bản đồ chủ đề
 - [[generative-engine-optimization]], [[du-lieu-co-cau-truc]], [[llms-txt]], [[indexnow]]
 - [[sitemap-xml]], [[robots-txt]]
+
+### Điểm còn mở
+
+- Chưa có số liệu đo trên chính trang này (lần đo đầu dự kiến 2–4 tuần sau khi đăng ký).
+- Chưa có nghiên cứu GEO cho nội dung tiếng Việt.

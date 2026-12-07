@@ -27,7 +27,7 @@ pha 13-17 Nghi ngờ: thôi mua, bán ra
 79000 80500 76000 77000
 ```
 
-## Ví dụ
+## Ví dụ thực tế
 
 ```nen
 ten: Ví dụ trong bài (giá vàng giả định): đỉnh sau cao hơn đỉnh trước — bên mua còn sẵn sàng trả giá cao hơn; giá lùi về vùng người mua từng ra tay; cây nến gần nhất đóng cửa gần đỉnh — bên mua đang thắng
@@ -43,18 +43,4 @@ ten: Ví dụ trong bài (giá vàng giả định): đỉnh sau cao hơn đỉn
 3990 3995 3920 3930
 3930 4005 3912 4000 | Nến gần nhất
 ngang 3910 Vùng người mua từng ra tay
-```
-
-## Câu 3: Tin tốt mà giá giảm
-
-```nen
-ten: Giá vàng tăng dần trong lúc số đông chờ một tin tốt; tin ra đúng như kỳ vọng nhưng giá quay đầu giảm (giả định)
-3800 3830 3795 3825
-3825 3860 3820 3855
-3855 3890 3850 3885
-3885 3920 3880 3915
-3915 3950 3910 3945
-3945 3990 3900 3910 | ^Tin ra
-3910 3915 3850 3860
-3860 3870 3810 3820
 ```

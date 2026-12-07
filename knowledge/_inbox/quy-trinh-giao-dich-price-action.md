@@ -75,27 +75,18 @@ sources:
     credibility_note: Tài liệu gốc; chỉ đọc được phần mở đầu chương.
     accessed: 2026-11-25
 created: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-07
 research:
   keyword: Price action
   date: 2026-11-25
   agent: claude
 ---
 
-## Mục đích
+## 1. Tóm tắt cốt lõi
 
 Quy trình này biến các nguyên lý của [[price-action]] thành các bước ra quyết định: **khi nào** vào lệnh, **ở đâu** dừng lỗ, **bao nhiêu** là mục tiêu. Gói gọn trong một câu: trước hết xác định thị trường đang có xu hướng hay đi ngang; nếu có xu hướng thì đó là pha bứt phá hay pha kênh giá; rồi mới cấu trúc lệnh với dừng lỗ và mục tiêu. **Quản lý lệnh quan trọng hơn chọn tín hiệu** (Nguồn [3]). Các bước dưới đây là nguyên tắc, không phải quy tắc cứng, vì giao dịch là chủ quan và lợi thế luôn nhỏ (Nguồn [7]).
 
-## Mục tiêu bài học
-
-Sau bài này bạn sẽ:
-
-- làm được sáu bước của quy trình, từ đọc bối cảnh tới quản lý lệnh;
-- chọn được setup hợp với bối cảnh: đang có xu hướng, đang đi ngang, hay vừa hết một xu hướng dài;
-- tính được rủi ro, mục tiêu và tỷ lệ lời/lỗ của một lệnh, và biết khi nào nên bỏ qua lệnh;
-- nêu được các quy tắc quản lý lệnh: bảo vệ lợi nhuận, chỉ thêm khi đang đúng, thoát lệnh không chạy.
-
-## Các bước / thành phần
+## 2. Tri thức chính
 
 ### Bước 1 — Đọc bối cảnh
 
@@ -149,7 +140,9 @@ Setup gồm bối cảnh (các thanh bên trái) và thanh tín hiệu (Nguồn 
 - **Dùng khối lượng nhỏ** để không bị chi phối bởi nỗi lo thua lỗ (Nguồn [3]).
 - **Không bình quân giá xuống với lệnh giao dịch.** Mua thêm khi lệnh đang lỗ là "mò mẫm tìm đỉnh hay đáy" (Nguồn [6]). Bình quân giá chỉ hợp với khoản **đầu tư** đã biết rõ vì sao giá giảm, và hai lỗi hay gặp là bắt đầu quá sớm và thiếu vốn (Nguồn [5], tr. 134–137).
 
-## Ví dụ áp dụng
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Ví dụ giả định: vàng (XAU/USD) đang tăng (đỉnh sau vượt đỉnh trước) trên biểu đồ ngày. Sau đỉnh 4.200 USD/ounce, giá điều chỉnh ba ngày về 4.080 USD.
 
@@ -162,7 +155,7 @@ Ví dụ giả định: vàng (XAU/USD) đang tăng (đỉnh sau vượt đỉnh
 
 Ví dụ chỉ để minh hoạ cách đặt các mức, **không phải khuyến nghị**.
 
-## Lưu ý & giới hạn
+### Sai lầm thường gặp & Giới hạn
 
 Các lỗi thường gặp:
 
@@ -181,73 +174,7 @@ Giới hạn chung:
 - Dừng lỗ "2–3 điểm" là cho cổ phiếu Mỹ những năm 1920; ngày nay cần đổi theo biến động của từng thị trường.
 - Khối lượng lệnh và giới hạn thua lỗ trên toàn tài khoản thuộc về [[quan-ly-rui-ro-giao-dich]].
 
-## Ý chính cần nhớ
-
-- Quy trình gồm sáu bước: đọc bối cảnh, đánh dấu vùng giá, chờ setup hợp bối cảnh, chờ thanh tín hiệu, đặt lệnh (vào lệnh, dừng lỗ, mục tiêu), rồi quản lý lệnh. Quản lý lệnh quan trọng hơn chọn tín hiệu.
-- Setup phải hợp bối cảnh: trong xu hướng thì vào thuận chiều ở nhịp điều chỉnh; trong vùng đi ngang thì mua gần cạnh dưới, bán gần cạnh trên. Chỉ giao dịch ngược xu hướng mạnh khi giá đã phá đường xu hướng rồi có thanh đảo chiều mạnh lúc quay lại kiểm tra đỉnh hoặc đáy cũ.
-- Đặt dừng lỗ ngay khi vào lệnh, và chỉ dời theo hướng có lợi; phần lớn khoản lỗ lớn đến từ việc chậm đặt dừng lỗ.
-- Mục tiêu phải đủ lớn so với rủi ro: Wyckoff đòi ít nhất gấp ba, bốn lần; Brooks nhắm ít nhất gấp đôi với lệnh theo sóng. Mục tiêu hợp lý không đạt tỷ lệ này thì bỏ qua lệnh.
-- Các tỷ lệ trong bài (40–60%, 70%, "ba bốn lần") là kinh nghiệm cá nhân, không phải số liệu đã kiểm chứng.
-
-## Bài tập
-
-Tự làm trước, rồi mới mở đáp án. Mọi con số giá là **giả định** để luyện cách tính, **không phải khuyến nghị**.
-
-### Câu 1: Tính rủi ro và mục tiêu
-
-Trong một xu hướng tăng của Bitcoin, thanh tín hiệu có giá cao nhất 95.300 và thấp nhất 94.500 USD. Bạn đặt mua dừng ở 95.400 (trên đỉnh thanh) và dừng lỗ ở 94.400 (dưới đáy thanh). (a) Rủi ro cho mỗi Bitcoin là bao nhiêu? Mục tiêu tối thiểu nếu nhắm gấp đôi và gấp ba rủi ro là bao nhiêu? (b) Đỉnh cũ gần nhất, nơi giá dễ bị chặn lại, là 96.500. Có nên vào lệnh không?
-
-**Gợi ý:** Rủi ro = giá vào − giá dừng lỗ.
-
-**Đáp án:** (a) Rủi ro là 95.400 − 94.400 = **1.000 USD cho mỗi Bitcoin**. Gấp đôi rủi ro thì mục tiêu từ **97.400** trở lên; gấp ba thì từ **98.400** trở lên. (b) Tới đỉnh cũ 96.500 chỉ lời được 1.100 USD, chưa tới gấp đôi rủi ro. Như [[#Ví dụ áp dụng]], mục tiêu hợp lý không đạt tỷ lệ thì **bỏ qua lệnh**.
-
-### Câu 2: Phương trình của người giao dịch
-
-Bạn định giao dịch kiểu lời bằng lỗ (mục tiêu bằng đúng mức rủi ro). Phải thắng bao nhiêu phần trăm số lệnh thì mới đáng? Điều đó nói gì, khi phần lớn lệnh chỉ có xác suất thắng khoảng 40–60%?
-
-**Đáp án:** Lời bằng lỗ thì phải thắng **trên 60%** số lệnh mới đáng giao dịch. Phần lớn lệnh chỉ có xác suất thắng khoảng 40–60%, nên kiểu lời bằng lỗ hiếm khi đáng làm; cần mục tiêu lớn hơn rủi ro. Các tỷ lệ này là ước tính từ kinh nghiệm, không phải số liệu kiểm chứng.
-
-### Câu 3: Chọn setup theo bối cảnh
-
-Với mỗi bối cảnh sau, setup nào phù hợp? (a) Xu hướng tăng rõ, giá vừa điều chỉnh vài thanh. (b) Giá đi ngang, các thanh chồng lên nhau, nhiều doji. (c) Sau một xu hướng giảm dài, giá vừa phá đường xu hướng giảm.
-
-**Đáp án:** (a) **Vào lệnh thuận chiều ở nhịp điều chỉnh**, đếm H1, H2 để tìm điểm vào. (b) Người mới nên **đứng ngoài** tới khi có phá vỡ rõ ràng. Nếu giao dịch thì mua gần cạnh dưới, bán gần cạnh trên, và không mua ở đỉnh vùng. (c) **Đảo chiều có kiểm tra**: chưa mua ngay, chờ thanh đảo chiều mạnh lúc giá quay lại kiểm tra đáy cũ.
-
-### Câu 4: Lệnh không chạy, lệnh đang lỗ
-
-(a) Bạn đã mua ba ngày mà lệnh vẫn chưa có lãi, và thấy mình đang *hy vọng* giá sẽ lên. Nên làm gì? (b) Lệnh đang lỗ, có nên mua thêm để bình quân giá xuống không?
-
-**Đáp án:** (a) **Thoát lệnh.** Sau hai ba ngày mà lệnh chưa có lãi thì phán đoán về diễn biến trước mắt đã sai; hễ thấy mình đang hy vọng là thoát. (b) **Không**, với lệnh giao dịch. Mua thêm khi lệnh đang lỗ là "mò mẫm tìm đỉnh hay đáy"; chỉ thêm khi đang đúng, như ví dụ U.S. Steel.
-
-### Câu 5: Thứ tự xét một cổ phiếu
-
-Sắp xếp lại theo thứ tự nên xét trước khi mua một cổ phiếu: tình hình công ty, vị trí của cổ phiếu trong sóng trung hạn, xu hướng dài hạn của thị trường, tài chính và lợi nhuận, ngành, ban lãnh đạo.
-
-**Đáp án:** Xu hướng dài hạn của thị trường → ngành → tình hình công ty → ban lãnh đạo → tài chính và lợi nhuận → **cuối cùng** mới là vị trí của cổ phiếu trong sóng trung hạn 30–60 ngày.
-
-## Câu hỏi thường gặp
-
-### Giao dịch price action gồm những bước nào?
-
-Sáu bước: đọc bối cảnh (xu hướng hay đi ngang), đánh dấu vùng giá, chờ setup hợp bối cảnh, chờ thanh tín hiệu, đặt lệnh kèm dừng lỗ và mục tiêu, rồi quản lý lệnh (Nguồn [3][4]).
-
-### Đặt dừng lỗ ở đâu?
-
-Ở chỗ mà nếu giá tới thì ý tưởng giao dịch đã sai: phía bên kia thanh tín hiệu, hoặc ngay sau "điểm kháng cự", tức mức giá thị trường quay đầu sau nhịp hồi gần nhất. Mức rủi ro quyết định từ đầu và chỉ thay đổi theo hướng có lợi (Nguồn [1][6]).
-
-### Tỷ lệ lời/lỗ bao nhiêu là hợp lý?
-
-Ít nhất gấp đôi rủi ro với lệnh theo sóng (Nguồn [3]); trường phái Wyckoff đòi gấp ba, bốn lần (Nguồn [5]). Nếu lời bằng lỗ thì phải thắng trên 60% số lệnh (Nguồn [2]).
-
-### Vì sao nên vào lệnh bằng lệnh dừng?
-
-Lệnh dừng chỉ khớp khi giá đã đi theo hướng bạn dự định, nên tránh được việc vào lệnh khi tín hiệu chưa được xác nhận (Nguồn [3]).
-
-### Khi nào nên thoát lệnh?
-
-Khi chạm dừng lỗ, khi đạt mục tiêu, hoặc khi lệnh không chạy: sau hai ba ngày mà chưa có lãi, hay ngay khi thấy mình chỉ còn hy vọng (Nguồn [5], tr. 118–119).
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]] — chủ đề trụ cột
 - [[xu-huong-gia]]

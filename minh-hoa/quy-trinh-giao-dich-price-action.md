@@ -36,7 +36,7 @@ ten: Đảo chiều có kiểm tra (giá vàng giả định): sau đợt giảm
 ngang 3800 Đáy cũ
 ```
 
-## Ví dụ áp dụng
+## Ví dụ thực tế
 
 ```nen
 ten: Ví dụ trong bài: vàng điều chỉnh về 4.080 USD, thanh tín hiệu đóng 4.115 — mua dừng 4.120 (khớp ở thanh kế tiếp), dừng lỗ 4.070, mục tiêu 2R và 3R
@@ -103,22 +103,6 @@ ten: Thanh tín hiệu là thanh cuối của setup, ngay trước thanh vào l�
 ngang 3986 Mua dừng
 ```
 
-## Câu 1: Tính rủi ro và mục tiêu
-
-```nen
-ten: Bitcoin trong xu hướng tăng (giả định): thanh tín hiệu cao 95.300, thấp 94.500; mua dừng 95.400, dừng lỗ 94.400; đỉnh cũ 96.500
-92000 93500 91800 93300
-93300 95500 93200 95300
-95300 96500 95100 96000
-96000 96100 94900 95000
-95000 95100 94550 94650
-94650 95300 94500 95200 | _Thanh tín hiệu
-95200 95600 95000 95500
-ngang 96500 Đỉnh cũ
-ngang 95400 Mua dừng
-ngang 94400 Dừng lỗ
-```
-
 ## Bước 2 — Đánh dấu vùng giá
 
 ```nen
@@ -149,41 +133,4 @@ ten: Điểm kháng cự (ví dụ của Wyckoff, đơn vị điểm): bán kh�
 128.8 129 128.1 128.3 | ^129
 128.3 128.4 126.5 126.8
 ngang 129.2 Dừng lỗ
-```
-
-## Câu 3: Chọn setup theo bối cảnh
-
-```nen
-ten: (a) Xu hướng tăng rõ, giá vừa điều chỉnh vài thanh (giá vàng giả định)
-3800 3850 3795 3845
-3845 3900 3840 3895
-3895 3950 3890 3945
-3945 3955 3920 3925
-3925 3935 3905 3910
-3910 3920 3895 3915
-```
-
-```nen
-ten: (b) Giá đi ngang, các thanh chồng lên nhau, nhiều doji (giá vàng giả định)
-3900 3930 3880 3910
-3910 3925 3885 3910
-3910 3935 3890 3900
-3900 3920 3882 3900
-3900 3928 3888 3912
-3912 3930 3890 3912
-3912 3922 3884 3895
-```
-
-```nen
-ten: (c) Sau một xu hướng giảm dài, giá vừa phá đường xu hướng giảm (giá vàng giả định)
-4200 4210 4140 4150
-4150 4160 4080 4090
-4090 4100 4020 4030
-4030 4040 3960 3970
-3970 3980 3900 3910
-3910 3920 3850 3860
-3860 3930 3855 3925
-3925 3985 3920 3980 | ^Phá đường xu hướng
-3980 3995 3960 3970
-3970 3990 3955 3985
 ```

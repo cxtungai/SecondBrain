@@ -2,7 +2,7 @@
 
 Chỉ dùng trên trang web; không thuộc kho tri thức. Mỗi mục "## …" trùng tên một mục trong bài, hình được chèn vào cuối mục đó. Cách viết khối nến: xem `src/nen.rs`.
 
-## Bốn thứ người giao dịch price action đọc
+## K03 · Khung 4 bước đọc biểu đồ: Bối cảnh trước, tín hiệu sau
 
 ```nen
 ten: Đọc theo thứ tự — bối cảnh (xu hướng tăng) → vùng giá (đỉnh cũ) → tín hiệu (thanh tăng đóng gần đỉnh) → kế hoạch lệnh
@@ -18,7 +18,7 @@ ngang 107.7 Vào lệnh
 ngang 104.2 Dừng lỗ
 ```
 
-## Nguyên lý cốt lõi
+## K02 · Năm nguyên lý nền tảng khi đọc biểu đồ giá
 
 ```nen
 ten: Xu hướng và đi ngang luân phiên nhau (giá vàng giả định). Ở khung nhỏ hơn, mỗi đoạn lại chứa những xu hướng và vùng đi ngang nhỏ hơn
@@ -54,7 +54,7 @@ pha 20-26 Đi ngang
 4050 4068 4025 4035
 ```
 
-## Cách dùng tóm tắt
+## K04 · Chọn khung thời gian và kiểu giao dịch quyết định trực tiếp xác suất sống sót
 
 ```nen
 ten: Hai setup chính (giá vàng giả định): trong xu hướng, mua ở nhịp điều chỉnh; trong vùng đi ngang, mua gần cạnh dưới, bán gần cạnh trên
@@ -86,7 +86,7 @@ ngang 3910 Cạnh trên
 ngang 3840 Cạnh dưới
 ```
 
-## Điểm yếu
+## K05 · Price Action thuần có 4 điểm mù cố hữu — cần ghép bổ sung
 
 ```nen
 ten: Cùng một vùng đi ngang sau đợt tăng (giá vàng giả định) — nếu giá thoát lên, vùng đó hoá ra là tích luỹ
