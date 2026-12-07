@@ -1,24 +1,48 @@
 {% extends "base.html" %}
 {% block content %}
 {% import "macros.html" as m %}
-<section class="hero">
-  <h1>{{ site.name }}</h1>
-  <p class="lead">{{ site.description }}</p>
-  <form class="hero-search" action="{{ url('search/') }}" method="get" role="search">
-    <input type="search" name="q" placeholder="Tìm khái niệm, số liệu, phương pháp… (gõ không dấu cũng được)" aria-label="Tìm trong kho tri thức" />
-  </form>
-  <p class="stat-line">
-    {{ stats.notes }} ghi chú · {{ stats.verified }} đã kiểm chứng · {{ stats.articles }} bài viết ·{% if editor %} {{ stats.gaps }} mục còn thiếu ·{% endif %}
-    <a href="{{ url('ai/') }}">Kết nối AI agent →</a>
-  </p>
-  <nav class="pill-bar" aria-label="Lọc nhanh theo chuyên mục">
-    <a class="pill active" href="{{ url('kien-thuc/') }}">Tri thức nền <small>{{ stats.evergreen }}</small></a>
-    <a class="pill" href="{{ url('tin-tuc/') }}">Tin tức &amp; Trending <small>{{ stats.trending }}</small></a>
-    <a class="pill" href="{{ url('bai-viet/') }}">Bài viết SEO <small>{{ stats.articles }}</small></a>
-    {% for t in types %}
-    <a class="pill" href="{{ t.url }}">{{ t.label }} <small>{{ t.count }}</small></a>
-    {% endfor %}
-  </nav>
+<section class="hero-banner">
+  <div class="hero-main">
+    <span class="hero-eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Kho tri thức &amp; Bản tin · Người đọc &amp; AI</span>
+    <h1>{{ site.name }}</h1>
+    <p class="lead">{{ site.description }}</p>
+    <form class="hero-search" action="{{ url('search/') }}" method="get" role="search">
+      <input type="search" name="q" placeholder="Tìm khái niệm, nguyên lý, số liệu, bản tin… (gõ không dấu cũng được)" aria-label="Tìm trong kho tri thức" />
+    </form>
+    <div class="hero-actions">
+      <a class="hero-btn hero-btn--primary" href="{{ url('kien-thuc/') }}">Đọc Tri thức nền <span aria-hidden="true">→</span></a>
+      <a class="hero-btn hero-btn--ghost" href="{{ url('tin-tuc/') }}">Xem Tin tức &amp; Trending</a>
+    </div>
+  </div>
+  <div class="hero-tracks" aria-label="Hai luồng nội dung chính">
+    <a class="track-card" href="{{ url('kien-thuc/') }}">
+      <span class="track-icon track-icon--evergreen" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+      <div class="track-body">
+        <span class="track-eyebrow">Học &amp; tra cứu dài hạn</span>
+        <strong>Tri thức nền (Evergreen)</strong>
+        <p>{{ stats.evergreen }} ghi chú cốt lõi · {{ stats.verified }} đã kiểm chứng</p>
+      </div>
+      <span class="track-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="track-card" href="{{ url('tin-tuc/') }}">
+      <span class="track-icon track-icon--trending" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+      <div class="track-body">
+        <span class="track-eyebrow">Cập nhật hằng ngày</span>
+        <strong>Tin tức &amp; Trending</strong>
+        <p>{{ stats.trending }} bản tin thời sự tách riêng khỏi tri thức nền</p>
+      </div>
+      <span class="track-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="track-card" href="{{ url('bai-viet/') }}">
+      <span class="track-icon track-icon--article" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+      <div class="track-body">
+        <span class="track-eyebrow">Chuyên đề phân tích</span>
+        <strong>Bài viết SEO / GEO</strong>
+        <p>{{ stats.articles }} bài viết tổng hợp từ tri thức đã duyệt</p>
+      </div>
+      <span class="track-arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
 </section>
 
 {% if issues %}
@@ -27,19 +51,6 @@
   <ul>{% for i in issues %}<li><code>{{ i.path }}</code> — {{ i.message }}</li>{% endfor %}</ul>
 </div>
 {% endif %}
-
-<section class="section">
-  <h2 class="section-title">Loại tri thức</h2>
-  <div class="grid">
-    {% for t in types %}
-    <a class="card type-card" data-type="{{ t.key }}" href="{{ t.url }}">
-      <div class="count">{{ t.count }}</div>
-      <div class="name">{{ t.label }}</div>
-      <div class="desc">{{ t.description }}</div>
-    </a>
-    {% endfor %}
-  </div>
-</section>
 
 {% if inbox %}
 <section class="section">
@@ -57,14 +68,17 @@
 
 {% if pillars %}
 <section class="section">
-  <h2 class="section-title">Trung tâm kiến thức <a href="{{ url('kien-thuc/') }}">Xem toàn bộ →</a></h2>
-  <div class="grid">
+  <h2 class="section-title">Chủ đề trụ cột <a href="{{ url('kien-thuc/') }}">Xem toàn bộ →</a></h2>
+  <div class="pillar-grid">
     {% for p in pillars %}
-    <a class="card type-card" data-type="topic" href="{{ p.url }}">
-      <div class="count">{{ p.index }}</div>
-      <div class="name">{{ p.title }}</div>
-      <div class="desc">{{ p.summary }}</div>
-      <div class="desc" style="margin-top:0.5rem;font-weight:600">{{ p.count }} ghi chú →</div>
+    <a class="pillar-card" href="{{ p.url }}">
+      <div class="pillar-top">
+        <span class="pillar-badge">{{ p.index }}</span>
+        <span class="track-arrow" aria-hidden="true">→</span>
+      </div>
+      <span class="track-eyebrow">Chủ đề trụ cột · {{ p.count }} ghi chú</span>
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.summary }}</p>
     </a>
     {% endfor %}
   </div>
@@ -73,8 +87,7 @@
 
 {% if foundations %}
 <section class="section">
-  <h2 class="section-title">Bắt đầu từ đây</h2>
-  <p class="stat-line" style="margin-top:-0.5rem">Những ghi chú nền tảng được nhiều ghi chú khác dẫn tới nhất.</p>
+  <h2 class="section-title">Bắt đầu từ đây <a href="{{ url('kien-thuc/') }}">Tri thức nền →</a></h2>
   {{ m.note_list(foundations) }}
 </section>
 {% endif %}
@@ -87,14 +100,19 @@
 {% endif %}
 
 <section class="section">
-  <h2 class="section-title">Mới cập nhật <a href="{{ url('search/') }}">Xem tất cả →</a></h2>
+  <h2 class="section-title">Mới cập nhật <a href="{{ url('search/') }}">Tìm trong kho →</a></h2>
   {{ m.note_list(recent, empty="Kho còn trống. Nhờ Claude nghiên cứu chủ đề đầu tiên, hoặc tạo ghi chú trên Bàn làm việc.") }}
 </section>
 
-{% if tags %}
 <section class="section">
-  <h2 class="section-title">Tag <a href="{{ url('tags/') }}">Tất cả →</a></h2>
-  <div class="tag-cloud">{% for t in tags %}<a class="tag" href="{{ t.url }}">#{{ t.name }}<small>{{ t.count }}</small></a>{% endfor %}</div>
+  <h2 class="section-title">Khám phá theo loại &amp; chủ đề <a href="{{ url('tags/') }}">Tất cả tag →</a></h2>
+  <nav class="pill-bar" aria-label="Lọc theo loại tri thức">
+    {% for t in types %}
+    <a class="pill" href="{{ t.url }}">{{ t.label }} <small>{{ t.count }}</small></a>
+    {% endfor %}
+  </nav>
+  {% if tags %}
+  <div class="tag-cloud" style="margin-top:0.85rem">{% for t in tags %}<a class="tag" href="{{ t.url }}">#{{ t.name }}<small>{{ t.count }}</small></a>{% endfor %}</div>
+  {% endif %}
 </section>
-{% endif %}
 {% endblock %}
