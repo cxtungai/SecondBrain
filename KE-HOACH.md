@@ -17,22 +17,24 @@ Cách dùng:
 4. **Kéo người đọc từ Google và AI search** bằng bài viết SEO/GEO dẫn xuất từ tri thức, không làm hại tri thức (`AGENTS.md`, "Bài viết SEO/GEO"; skill `quy-trinh-seo-geo`).
 5. **Lĩnh vực trọng tâm: trading, cụ thể là phân tích kỹ thuật**: đọc biểu đồ nến là đọc tâm lý đám đông, dùng chung cho vàng, crypto, cổ phiếu (`AGENTS.md`, "Hướng nghiên cứu: phân tích kỹ thuật").
 
-## 2. Mục tiêu giai đoạn hiện tại (từ 2026-12-04)
+## 2. Mục tiêu giai đoạn hiện tại (cập nhật 2026-12-07)
 
-**Dựng một cấu trúc bài viết dùng lại được, lấy chủ đề Price action làm mẫu.** Giai đoạn xong khi viết một chủ đề mới chỉ cần theo khung và mở bài Price action cùng loại ra làm mẫu.
+**Tối ưu kho tri thức gọn nhẹ, tách rạch ròi Tri thức vs SEO/GEO, nâng cấp giao diện kiểu `tnd.vn` và kết nối hệ thống đa nguồn + phân phối video/social song song.**
 
-Tiêu chí "xong":
+Tiêu chí "xong" (giai đoạn 2026-12-07):
 
-- [x] Khung từng loại bài và chỗ đặt hình: bảng "Cấu trúc bài viết chuẩn" trong `AGENTS.md`; template `topic`, `concept`, `framework` (2026-12-04).
-- [x] Lộ trình năm chặng cho Price action, mỗi chặng có bài con (`price-action`, mục "Lộ trình học").
-- [x] Nguồn theo cấp: câu định nghĩa dẫn tài liệu gốc; thư viện tài liệu phân tích kỹ thuật (`.claude/skills/research/references/thu-vien-ptkt.md`) (2026-12-01).
-- [x] Bài chặng Hiểu và Vận dụng có Mục tiêu bài học, Ý chính cần nhớ, Bài tập có đáp án (`./sb check` không còn nhắc).
-- [x] Mọi bài trong lộ trình có hình nến ở mục cần hình, không nhãn bị đè (`kiem-hinh.mjs`, `do-nhan-de.js`) (2026-12-04).
-- [ ] **Người dùng duyệt các bài mẫu** trên Khu duyệt bài và chốt khung, hoặc nói chỗ cần sửa khung.
-- [x] Hai bài còn thiếu để chủ đề Price action đủ: `doc-khoi-luong` (Dormeier, Coulling, Nison, Wyckoff) và `chi-bao-ky-thuat` (Lim, quy tắc của Bollinger, Nison, Elder, Droke), có hình và bài tập (2026-12-04).
-- [x] `bieu-do-nen-nhat`: bổ sung theo chương 2–3 sách Nison: định nghĩa dẫn sách gốc, giá mở cửa và giá đóng cửa là hai mốc tâm lý (2026-12-04).
-- [x] Xem các hình trên màn hình điện thoại: hình lớn giữ cỡ chữ đọc được, vuốt ngang để xem hết (2026-12-04).
-- [ ] Chốt khung vào workflow lần cuối sau khi người dùng duyệt: sửa bảng "Cấu trúc bài viết chuẩn" và template theo góp ý.
+- [x] **Tách rạch ròi 2 lớp nội dung (không còn mâu thuẫn Tri thức vs SEO/GEO):**
+  - **Lớp 1 — Tri thức nguyên tử (`knowledge/`):** Tinh gọn 4 mục cố định (Tóm tắt cốt lõi → Nguyên lý/dữ kiện có nguồn `[n]` → Ví dụ & Sai lầm thường gặp → Nguồn & `[[Liên kết]]`), không ép SEO/FAQ dài dòng vào từng ghi chú (`knowledge/_templates/atomic.md`).
+  - **Lớp 2 — Bài Web SEO/GEO (`articles/`):** Sinh từ ghi chú `verified`, tối ưu trọn vẹn từ khóa, đoạn trả lời thẳng, bảng so sánh, FAQ & JSON-LD cho Google và AI Search.
+- [x] **Tách rõ chế độ thu thập nguồn Evergreen vs Trending theo khung thời gian yêu cầu** (skill `.claude/skills/ingest/`):
+  - Không nêu khung thời gian (vd. *"nghiên cứu 7 nguyên lý cốt lõi của học tập"*) → **Evergreen** (tổng hợp toàn diện mọi thời điểm).
+  - Có nêu khung thời gian (vd. *"nghiên cứu tài chính Việt Nam 3 ngày qua"*, *"trending Bitcoin tuần này"*) → **Trending** (lọc chặt đúng số ngày người dùng yêu cầu).
+  - Hỗ trợ bóc tách **Video YouTube dài (Map-Reduce 100%)** → xuất thẳng bản nháp `.md` chuẩn vào `knowledge/_inbox/`.
+- [x] **Giao diện web tối giản, sáng thoáng giống `tnd.vn`** (`assets/style.css`, `templates/`): nền trắng sáng, 1 màu nhấn xanh dương đậm (`#1D4ED8`), thanh lọc pill ngang, lưới thẻ 3 cột bo tròn dễ đọc.
+- [x] **Kiến trúc 2 bộ skill tách biệt song song:** `SecondBrain` chuyên lưu tri thức `.md` + Web + SEO/GEO; bộ skill độc lập `content-studio-skill` đọc tri thức `verified` từ `SecondBrain` để dựng video ngắn/series và đăng social (dễ cắm thêm nhiều skill phân phối khác về sau).
+- [ ] **Người dùng duyệt các bài mẫu** trên Khu duyệt bài (`https://cxtungai.github.io/SecondBrain/duyet/`) và chốt giao diện/khung mới.
+
+*(Giai đoạn trước — 2026-12-04: dựng khung lộ trình 5 cấp cho chủ đề Price action, thư viện PTKT, hình nến, bài tập tự kiểm tra — đã hoàn tất các hạng mục kỹ thuật, chờ người dùng duyệt trên Khu duyệt bài.)*
 
 ## 3. Các ý đã chốt (phải giữ khi làm)
 
@@ -70,4 +72,5 @@ Muốn làm việc nào dưới đây thì hỏi người dùng trước.
 
 - 2026-11-25 → 11-30: dựng kho, Bàn làm việc, Khu duyệt bài, quy trình SEO/GEO; nghiên cứu Price action và lộ trình năm cấp; thư viện tài liệu phân tích kỹ thuật từ nhóm Telegram của người dùng.
 - 2026-12-01: lấp chỗ thiếu tài liệu gốc (Nison, Schabacker); bài mới mô hình giá cổ điển.
-- 2026-12-04: hình nến có dải pha, khối lượng; bài mới cấu trúc Wyckoff; hình cho cả lộ trình Price action; bảng "Cấu trúc bài viết chuẩn"; tạo file kế hoạch này; bỏ giới hạn 40 KB mỗi bài, độ dài linh hoạt theo mạch bài; hai bài mới đọc khối lượng và chỉ báo kỹ thuật; biểu đồ nến Nhật theo Nison chương 3; hình vẽ được đường trung bình, dải Bollinger, RSI; hình lớn đọc được trên điện thoại. Mọi việc giai đoạn này đã xong, chỉ còn chờ người dùng duyệt.
+- 2026-12-04: hình nến có dải pha, khối lượng; bài mới cấu trúc Wyckoff; hình cho cả lộ trình Price action; bảng "Cấu trúc bài viết chuẩn"; tạo file kế hoạch này; bỏ giới hạn 40 KB mỗi bài, độ dài linh hoạt theo mạch bài; hai bài mới đọc khối lượng và chỉ báo kỹ thuật; biểu đồ nến Nhật theo Nison chương 3; hình vẽ được đường trung bình, dải Bollinger, RSI; hình lớn đọc được trên điện thoại.
+- 2026-12-07: tối ưu kiến trúc 2 lớp tách rạch ròi Tri thức nguyên tử (`knowledge/_templates/atomic.md`) vs Bài SEO/GEO (`articles/`); thiết kế lại giao diện tối giản sáng thoáng giống `tnd.vn`; thêm skill `/ingest` phân biệt rõ **Evergreen** vs **Trending theo đúng số ngày người dùng yêu cầu** (vd. *3 ngày qua*, *7 ngày qua*) và bóc tách video dài; tách bộ skill dựng video & đăng social sang repo độc lập `content-studio-skill`.
