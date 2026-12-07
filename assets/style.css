@@ -1,29 +1,30 @@
 :root {
-  --bg: #fbfaf7;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f3f1ec;
-  --text: #1d1c1a;
-  --muted: #67635c;
-  --border: #e4e0d8;
-  --accent: #2f5fd0;
-  --accent-soft: #e8eefc;
-  --warn: #a15c00;
-  --warn-soft: #fdf1df;
-  --ok: #1f7a4d;
-  --ok-soft: #e3f4ea;
-  --bad: #b3261e;
-  --bad-soft: #fbe7e5;
+  --surface-2: #f8fafc;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+  --ok: #15803d;
+  --ok-soft: #dcfce7;
+  --bad: #b91c1c;
+  --bad-soft: #fee2e2;
 
-  --t-topic: #7b3fbf;
-  --t-concept: #2f5fd0;
-  --t-fact: #b3541e;
-  --t-framework: #1f7a4d;
-  --t-case-study: #a1306b;
-  --t-source: #5c6670;
-  --t-article: #0b7285;
+  --t-topic: #1d4ed8;
+  --t-concept: #1e40af;
+  --t-fact: #0f766e;
+  --t-framework: #15803d;
+  --t-case-study: #4338ca;
+  --t-source: #475569;
+  --t-article: #1d4ed8;
 
-  --radius: 10px;
-  --shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 2px 8px rgb(0 0 0 / 0.04);
+  --radius: 14px;
+  --shadow: 0 1px 2px rgb(15 23 42 / 0.04);
+  --shadow-hover: 0 8px 24px rgb(15 23 42 / 0.07);
   --font: 'Be Vietnam Pro', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
   color-scheme: light;
@@ -306,19 +307,31 @@ a.card:hover {
   padding: 0;
   margin: 0;
   display: grid;
-  gap: 0.75rem;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
 }
 
 .note-item {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 0.9rem 1.1rem;
+  padding: 1.3rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+
+.note-item:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
 }
 
 .note-item h3 {
-  margin: 0.35rem 0 0.25rem;
-  font-size: 1.05rem;
+  margin: 0.55rem 0 0.45rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.35;
 }
 
 .note-item h3 a {
@@ -333,7 +346,51 @@ a.card:hover {
 .note-item p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.93rem;
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.pill-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.pill.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.pill small {
+  opacity: 0.72;
+  font-weight: 500;
 }
 
 .meta-row {
