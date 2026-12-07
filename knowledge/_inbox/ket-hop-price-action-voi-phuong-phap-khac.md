@@ -288,6 +288,7 @@ Nhiều [[mau-hinh-nen|mô hình nến]] chỉ quan trọng khi xuất hiện qu
 - [[phan-tich-ky-thuat]]
 - [[xu-huong-gia]]
 - [[ho-tro-va-khang-cu]]
+- [[chi-bao-ky-thuat]]
 - [[quy-trinh-giao-dich-price-action]]
 - [[so-sanh-cac-truong-phai-price-action]]
 - [[wyckoff-how-i-trade-and-invest]]
@@ -298,5 +299,5 @@ Nhiều [[mau-hinh-nen|mô hình nến]] chỉ quan trọng khi xuất hiện qu
 - Chưa đọc sách gốc của Elliott (1938) hay bản đầy đủ của Frost và Prechter; cấu trúc 5–3, ba quy tắc, sóng 5 cụt lấy qua StockCharts.
 - Chưa đọc khoá học Wyckoff 1931; giai đoạn và pha A–E lấy qua Nguồn [3][4] (chi tiết ở [[cau-truc-wyckoff]]).
 - Hai cách ghép Wyckoff với Elliott và Dow với Wyckoff là ý của chủ kho (tổng hợp của kho). Ngày 30/11/2026 chỉ thấy ý kiến trên TradingView; phần Dow có trong Hamilton (tr. 143). Chưa đọc Rhea, *The Dow Theory* (1932).
-- claude/skills/research/references/thu-vien-ptkt.md`).
+- Cần bổ sung thêm tài liệu gốc cho phần đọc khối lượng và chỉ báo (xem `.claude/skills/research/references/thu-vien-ptkt.md`).
 - Bài đã gần 40 KB: nên tách phần Wyckoff, Elliott thành bài con.
