@@ -251,7 +251,8 @@ pub fn is_note_path(path: &str, include_inbox: bool) -> bool {
     let segments: Vec<&str> = path.split('/').collect();
     let name = segments.last().copied().unwrap_or("").to_lowercase();
     if !name.ends_with(".md")
-        || matches!(name.as_str(), "readme.md" | "index.md" | "log.md")
+        || name == "readme.md"
+        || (segments.len() == 2 && matches!(name.as_str(), "index.md" | "log.md"))
         || segments.first() != Some(&"knowledge")
     {
         return false;
