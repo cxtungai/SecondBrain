@@ -156,7 +156,7 @@ struct RawLevel {
 /// `<!-- cấp N -->` ngay dưới tiêu đề hoặc trong dòng tiêu đề, cùng các [[liên kết]] của chặng.
 fn parse_learning_path(body: &str) -> Vec<RawLevel> {
     let mut stages: Vec<RawLevel> = vec![];
-    let (mut inside, mut current) = (false, None::<usize>);
+    let (mut path_level, mut current) = (None::<usize>, None::<usize>);
     let (mut fence, mut comment) = (false, false);
     for line in body.lines() {
         let t = line.trim_start();
@@ -175,7 +175,7 @@ fn parse_learning_path(body: &str) -> Vec<RawLevel> {
             // Chú thích một dòng: có thể là dấu cấp của chặng đang đọc. Chú thích nhiều dòng (hướng dẫn trong mẫu) bỏ qua.
             if !t.contains("-->") {
                 comment = true;
-            } else if let (true, Some(c)) = (inside, current) {
+            } else if let (Some(_), Some(c)) = (path_level, current) {
                 if stages[c].level.is_none() {
                     if let Some((l, old)) = level_mark(t) {
                         stages[c].level = Some(l);
@@ -186,21 +186,28 @@ fn parse_learning_path(body: &str) -> Vec<RawLevel> {
             continue;
         }
         if let Some((hashes, text)) = atx_heading(t) {
-            if hashes <= 2 {
-                inside = hashes == 2 && slugify(&markdown_to_plain(text)).starts_with("lo-trinh");
+            if let Some(base) = path_level {
+                if hashes <= base {
+                    path_level = None;
+                    current = None;
+                } else if hashes == base + 1 {
+                    let heading = markdown_to_plain(&COMMENT.replace_all(text, "")).trim().to_string();
+                    let old_style = OLD_LEVEL_HEADING.is_match(&heading) && level_of_heading(&heading).is_some();
+                    let mark = level_mark(text);
+                    let level = mark.map(|m| m.0).or_else(|| if old_style { level_of_heading(&heading) } else { None });
+                    let old_mark = mark.is_some_and(|m| m.1);
+                    stages.push(RawLevel { level, heading, targets: vec![], old_style, old_mark });
+                    current = Some(stages.len() - 1);
+                    continue;
+                }
+            }
+            if path_level.is_none() && (hashes == 2 || hashes == 3) && slugify(&markdown_to_plain(text)).starts_with("lo-trinh") {
+                path_level = Some(hashes);
                 current = None;
-            } else if inside && hashes == 3 {
-                let heading = markdown_to_plain(&COMMENT.replace_all(text, "")).trim().to_string();
-                let old_style = OLD_LEVEL_HEADING.is_match(&heading) && level_of_heading(&heading).is_some();
-                let mark = level_mark(text);
-                let level = mark.map(|m| m.0).or_else(|| if old_style { level_of_heading(&heading) } else { None });
-                let old_mark = mark.is_some_and(|m| m.1);
-                stages.push(RawLevel { level, heading, targets: vec![], old_style, old_mark });
-                current = Some(stages.len() - 1);
             }
             continue;
         }
-        if let (true, Some(c)) = (inside, current) {
+        if let (Some(_), Some(c)) = (path_level, current) {
             stages[c].targets.extend(extract_wikilinks(line).into_iter().map(|w| w.target));
         }
     }
