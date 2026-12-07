@@ -87,21 +87,21 @@ sources:
     credibility_note: Trang giáo dục nhà đầu tư của SEC Mỹ; hạ 1 điểm vì trang ghi rõ không còn được cập nhật.
     accessed: 2026-11-25
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-07
 research:
   keyword: Price action
   date: 2026-11-25
   agent: claude
 ---
 
-## Dữ kiện
+## 1. Tóm tắt cốt lõi
 
 - **Brazil:** xét mọi cá nhân bắt đầu lướt sóng (day trading) trên thị trường hợp đồng tương lai chỉ số cổ phiếu Brazil trong các năm 2013–2015 và kiên trì ít nhất 300 ngày, **97% bị lỗ**. Chỉ 0,4% kiếm được nhiều hơn lương một giao dịch viên ngân hàng (54 USD/ngày) (Nguồn [1]).
 - **Brazil, giai đoạn COVID-19:** từ 11/3/2020 đến cuối 2023, người lướt sóng cá nhân lỗ tổng cộng **9,9 tỷ real**, trung bình khoảng **10.200 real mỗi người**. Con số này **chưa trừ** phí môi giới, phí sàn và tiền mua khoá học, nên thiệt hại thật còn lớn hơn (Nguồn [2]).
 - **Đài Loan:** mỗi năm có khoảng 450.000 người lướt sóng. Khoảng 20% có lãi sau phí trong một năm bình thường, nhưng **chưa tới 1%** (khoảng 4.000 người) thắng **ổn định** qua các năm (Nguồn [3]).
 - **Liên minh châu Âu:** phân tích của các cơ quan quản lý quốc gia cho thấy **74–89% tài khoản giao dịch CFD của nhà đầu tư cá nhân thường thua lỗ**. Mức lỗ trung bình mỗi khách hàng từ 1.600 đến 29.000 euro (Nguồn [5]).
 
-## Bối cảnh
+## 2. Tri thức chính
 
 ### Nghiên cứu Brazil (Chague, De-Losso & Giovannetti, 2020)
 
@@ -150,33 +150,7 @@ SEC cho rằng lướt sóng là việc nghiêm túc, phức tạp và có tính
 
 - Các số liệu này **không đo riêng** người dùng [[price-action]]. Chúng đo người giao dịch cá nhân ngắn hạn nói chung, trên các sản phẩm cụ thể: hợp đồng tương lai (Brazil), cổ phiếu (Đài Loan), CFD (EU), forex có đòn bẩy (Ba Lan).
 
-## Cách dùng trong content
-
-- **Nên viết:** "Một nghiên cứu ở Brazil cho thấy 97% người lướt sóng hợp đồng tương lai kiên trì từ 300 ngày trở lên (giai đoạn 2013–2015) bị lỗ."
-- **Nên viết:** "Ở Đài Loan, chưa tới 1% người lướt sóng thắng ổn định qua các năm (dữ liệu 1992–2006)."
-- **Không viết:** "97% trader thua lỗ" chung chung, không nói thị trường và giai đoạn.
-- Khi dùng số của ESMA, ghi rõ đó là **tài khoản CFD của nhà đầu tư cá nhân ở EU**, số liệu năm 2018.
-- Không dùng các con số này để kết luận rằng một phương pháp cụ thể (price action, chỉ báo…) "vô dụng". Chúng chỉ cho thấy giao dịch ngắn hạn của cá nhân rất rủi ro.
-
-## Câu hỏi thường gặp
-
-### Bao nhiêu phần trăm người lướt sóng bị lỗ?
-
-Không có con số chung cho mọi thị trường. Ở Brazil, 97% người lướt sóng hợp đồng tương lai kiên trì từ 300 ngày trở lên bị lỗ (Nguồn [1]). Ở Đài Loan, mỗi năm khoảng 80% không có lãi sau phí (Nguồn [3]). Ở EU, 74–89% tài khoản CFD của nhà đầu tư cá nhân thường thua lỗ (Nguồn [5]).
-
-### Có ai lướt sóng thắng đều không?
-
-Có, nhưng rất ít. Ở Đài Loan, chưa tới 1% người lướt sóng thắng ổn định qua các năm; phần lớn người thắng trong một năm chỉ là may mắn (Nguồn [3]).
-
-### Lướt sóng lâu năm có giỏi lên không?
-
-Nghiên cứu ở Brazil không tìm thấy bằng chứng nào cho thấy người ta giỏi lên nhờ lướt sóng lâu hơn (Nguồn [1]). Trên forex, người giao dịch còn hay tăng khối lượng lệnh sau một tuần thắng, dù kết quả tuần trước không dự báo được tuần sau (Nguồn [4]).
-
-### Quy định của ESMA về CFD còn hiệu lực không?
-
-Biện pháp tạm thời của ESMA dừng gia hạn từ tháng 8/2019, vì phần lớn nước EU đã ban hành quy định vĩnh viễn ít nhất chặt tương đương (Nguồn [7]). Muốn biết quy định cụ thể của từng nước thì cần xem cơ quan quản lý nước đó.
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]] — chủ đề trụ cột
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]

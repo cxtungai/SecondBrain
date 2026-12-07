@@ -89,58 +89,6 @@ ten: Cùng hình dạng nhưng giữa vùng đi ngang chồng chéo — chỉ l�
 105 110 101 108 | Bóng dưới dài
 ```
 
-## Câu 1: Đọc một cây nến
-
-```nen
-ten: Mở 100, cao 102, thấp 88, đóng 101 (số giả định)
-100 102 88 101
-```
-
-## Câu 2: Điều cây nến không cho biết
-
-```nen
-ten: Phiên A và phiên B: cùng mở 100, cao nhất 108, thấp nhất 97, đóng 105
-100 108 97 105 | A
--
-100 108 97 105 | B
-```
-
-## Câu 3: Doji giữa vùng đi ngang
-
-```nen
-ten: Một doji giữa vùng đi ngang (giá vàng giả định)
-3930 3955 3905 3945
-3945 3958 3910 3915
-3915 3950 3902 3940
-3940 3957 3912 3920
-3920 3950 3905 3935
-3935 3958 3910 3918
-3925 3948 3905 3925 | ^Doji
-3925 3955 3908 3945
-ngang 3960 Cạnh trên
-ngang 3900 Cạnh dưới
-```
-
-## Câu 4: Cùng một cây nến, hai vị trí
-
-```nen
-ten: (a) Nến giảm dài ngay sau một đợt tăng dài
-3600 3650 3595 3645
-3645 3700 3640 3695
-3695 3750 3690 3745
-3745 3800 3740 3795
-3795 3805 3690 3700 | a
-```
-
-```nen
-ten: (b) Nến giảm dài ngay sau một đợt giảm dài
-3800 3810 3750 3760
-3760 3770 3710 3720
-3720 3730 3670 3680
-3680 3690 3630 3640
-3640 3645 3530 3540 | b
-```
-
 ## Giá mở cửa và giá đóng cửa: hai mốc tâm lý của phiên
 
 ```nen
@@ -152,16 +100,4 @@ ten: Giá đóng cửa là mốc xác nhận (Bitcoin, giả định): nến A v
 99100 99900 98800 99700
 99700 100900 99600 100700 | ^B
 ngang 100000 Kháng cự
-```
-
-## Câu 5: Vượt trong phiên hay vượt khi đóng cửa?
-
-```nen
-ten: Giá vàng (giả định): phiên 1 lên tới 4.030 nhưng đóng cửa 3.990; vài phiên sau, phiên 2 đóng cửa 4.020
-3950 3980 3940 3975
-3975 4030 3970 3990 | ^1
-3990 3995 3955 3960
-3960 3985 3950 3980
-3980 4025 3975 4020 | ^2
-ngang 4000 Kháng cự
 ```

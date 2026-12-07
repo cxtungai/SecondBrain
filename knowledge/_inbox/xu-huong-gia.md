@@ -66,27 +66,18 @@ sources:
     credibility_note: Tài liệu gốc, đọc toàn văn chương 1.
     accessed: 2026-11-25
 created: 2026-11-25
-updated: 2026-11-30
+updated: 2026-12-07
 research:
   keyword: Price action
   date: 2026-11-25
   agent: claude
 ---
 
-## Định nghĩa
+## 1. Tóm tắt cốt lõi
 
 Thị trường đang **tăng** khi các đỉnh sau vượt lên trên các đỉnh trước, và đang **giảm** khi các đáy sau thủng xuống dưới các đáy trước. Khi giá không làm được điều đó mà dao động trong một khoảng hẹp, thị trường đang **đi ngang**, hay "tạo một đường" (making a line): đó là giai đoạn tích luỹ hoặc phân phối (Nguồn [1]). Đây là định nghĩa của lý thuyết Dow, cách đọc xu hướng lâu đời nhất của phân tích kỹ thuật.
 
-## Mục tiêu bài học
-
-Sau bài này bạn sẽ:
-
-- nhận ra được thị trường đang tăng, giảm hay đi ngang từ một dãy đỉnh và đáy;
-- phân biệt được ba cấp xu thế, nói được khi nào xu thế cấp 1 chạy tiếp sau một nhịp điều chỉnh cấp 2, và giải thích được vì sao nhịp điều chỉnh dễ bị nhầm là đảo chiều;
-- giải thích được vì sao nên xem khung thời gian lớn hơn, và vì sao nên giao dịch thuận xu hướng;
-- mô tả được tâm lý đám đông qua một chu kỳ tăng giảm.
-
-## Giải thích
+## 2. Tri thức chính
 
 ### Ba cấp chuyển động diễn ra cùng lúc
 
@@ -149,84 +140,20 @@ Xu hướng là dấu vết của tâm lý đám đông theo thời gian ([[phan
 - **Micro channel** (kênh siêu hẹp): xu hướng rất mạnh, gần như không có nhịp điều chỉnh, hầu hết thanh chạm đường xu hướng (Nguồn [3]).
 - **Phá đường xu hướng trước, rồi mới đảo chiều.** Muốn giao dịch ngược một xu hướng mạnh, phải chờ giá phá đường xu hướng, rồi xuất hiện thanh đảo chiều mạnh khi giá quay lại kiểm tra đỉnh hay đáy cũ (Nguồn [6]).
 
-## Ví dụ
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Ví dụ giả định với giá vàng: giá tạo đáy ở 3.800 USD/ounce, lên đỉnh 3.900, điều chỉnh về 3.860, rồi vượt 3.900 lên 3.950. Đỉnh sau (3.950) vượt đỉnh trước (3.900), nên đây là **thị trường tăng**: hết nhịp điều chỉnh, xu thế tăng chạy tiếp. Nhịp điều chỉnh từ 3.900 về 3.860 lấy lại 40/100 đợt tăng, khớp mức "ít nhất ba phần tám" của một nhịp cấp 2 (Nguồn [1]). Người giao dịch thuận xu hướng sẽ chờ nhịp điều chỉnh tiếp theo để tìm tín hiệu mua (Nguồn [5], tr. 48). Nếu giá thủng xuống dưới 3.860, đáy gần nhất, thì cần coi chừng xu hướng đã đổi (Nguồn [1]).
 
-## Hiểu sai thường gặp
+### Sai lầm thường gặp & Giới hạn
 
 - **"Nhịp giảm mạnh nghĩa là xu hướng tăng đã kết thúc."** Có thể chỉ là nhịp điều chỉnh cấp 2; rất khó phân biệt hai trường hợp này (Nguồn [1]).
 - **"Xu hướng ở khung 5 phút là xu hướng thật."** Nó có thể chỉ là một nhịp trong vùng đi ngang của khung lớn hơn (Nguồn [2]).
 - **"Xu hướng đã đi xa thì sắp đảo chiều."** Xu hướng có quán tính, phần lớn nỗ lực đảo chiều thất bại (Nguồn [4]).
 - **"Lý thuyết Dow là hệ thống để thắng thị trường."** Nó không phải hệ thống kiểu cờ bạc để thắng nhà cái (Nguồn [1]).
 
-## Ý chính cần nhớ
-
-- Thị trường tăng khi các đỉnh sau vượt đỉnh trước, giảm khi các đáy sau thủng đáy trước. Giá dao động trong biên độ hẹp là đi ngang, tức đang tích luỹ hoặc phân phối, và chưa biết bên nào cho tới khi giá thoát ra.
-- Giá có ba cấp chuyển động diễn ra cùng lúc: xu thế cấp 1 (xu thế chính), xu thế cấp 2 (nhịp điều chỉnh đi ngược cấp 1) và dao động hằng ngày. Nhịp cấp 2 thường lấy lại ít nhất ba phần tám đợt chạy chính và rất dễ bị nhầm là đảo chiều; hết nhịp đó mà giá vượt đỉnh cũ thì xu thế cấp 1 tăng chạy tiếp, và việc quay lại thường được báo trước bằng một vùng tích luỹ.
-- Xu hướng và đi ngang lồng vào nhau: phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn, nên xem khung lớn trước khi giao dịch ở khung nhỏ.
-- Xu hướng là yếu tố chính: đi thuận xu hướng, cơ hội thành công được ước tính gấp ba, bốn lần đi ngược; theo một ước tính kinh nghiệm, khoảng 80% nỗ lực đảo chiều thất bại.
-- Xu hướng là dấu vết của tâm lý đám đông: đám đông mua nhiều nhất gần đỉnh, và thị trường giảm thường nhanh và dữ.
-
-## Bài tập
-
-Tự làm trước, rồi mới mở đáp án. Mọi con số giá trong bài tập là **giả định** để luyện tập.
-
-### Câu 1: Thị trường đang tăng, giảm hay đi ngang?
-
-Giá Bitcoin lần lượt tạo đỉnh 120.000, đáy 112.000, đỉnh 117.000, rồi đáy 108.000 USD. Đây là thị trường gì?
-
-**Đáp án:** Thị trường **giảm**. Đỉnh sau (117.000) thấp hơn đỉnh trước (120.000), và đáy sau (108.000) thủng xuống dưới đáy trước (112.000).
-
-### Câu 2: Giá dao động trong một khoảng hẹp
-
-Nhiều tuần liền, giá vàng chạy qua lại giữa 3.950 và 4.000 USD/ounce, không vượt 4.000 và không thủng 3.950. Trạng thái này gọi là gì? Khi nào thì biết bên mua hay bên bán thắng?
-
-**Đáp án:** Đó là **đi ngang**, hay "tạo một đường": giai đoạn tích luỹ hoặc phân phối. Chưa biết là bên nào cho tới khi giá thoát ra. Giá vượt lên trên 4.000 là tín hiệu tăng, nhưng có thể chỉ là nhịp hồi cấp 2 trong thị trường giảm, chưa chắc là khởi đầu xu hướng tăng chính. Giá thủng xuống dưới 3.950 cho thấy thị trường đã "bão hoà".
-
-### Câu 3: Nhịp giảm này là điều chỉnh hay đảo chiều?
-
-Giá tăng từ 200 lên 240, rồi giảm về 225. Có kết luận được là xu hướng tăng đã kết thúc không?
-
-**Gợi ý:** Nhịp giảm lấy lại bao nhiêu phần đợt tăng? So với mức thường thấy của một nhịp điều chỉnh cấp 2.
-
-**Đáp án:** **Chưa kết luận được.** Nhịp giảm 15 điểm trên đợt tăng 40 điểm là 3/8, đúng mức "ít nhất ba phần tám" của một nhịp điều chỉnh cấp 2. Con số này là quan sát kinh nghiệm, không phải quy luật cố định, và rất khó phân biệt nhịp cấp 2 mạnh với khởi đầu một xu hướng mới. Điều cần theo dõi là định nghĩa: giá quay lên vượt 240 (đỉnh cũ) thì xu thế cấp 1 tăng chạy tiếp; các đáy sau bắt đầu thủng các đáy trước thì cần coi chừng xu hướng đã đổi.
-
-### Câu 4: Xu hướng trên khung 5 phút
-
-Trên biểu đồ 5 phút, giá đang tăng rõ. Bạn nên xem gì trước khi mua, và vì sao?
-
-**Đáp án:** Xem **khung thời gian lớn hơn**. Mọi xu hướng chứa những vùng đi ngang nhỏ hơn, mọi vùng đi ngang chứa những xu hướng nhỏ hơn, và phần lớn xu hướng chỉ là một phần của vùng đi ngang ở khung lớn hơn. Xu hướng 5 phút có thể chỉ là một nhịp trong vùng đi ngang của khung lớn.
-
-### Câu 5: Vì sao nên thuận xu hướng?
-
-Giải thích bằng lời của bạn: vì sao nên giao dịch thuận xu hướng, và các lần thử đảo chiều thường ra sao?
-
-**Đáp án:** Xu hướng là yếu tố chính: đi thuận xu hướng, cơ hội thành công được ước tính gấp ba, bốn lần đi ngược, còn mua trong thị trường giảm thì lối thoát duy nhất là chờ một nhịp hồi. Xu hướng có quán tính, phần lớn nỗ lực đảo chiều thất bại; con số khoảng 80% là ước tính từ kinh nghiệm, không phải kết quả nghiên cứu.
-
-## Câu hỏi thường gặp
-
-### Làm sao biết thị trường đang có xu hướng?
-
-Thị trường tăng khi các đỉnh sau vượt các đỉnh trước, và giảm khi các đáy sau thủng các đáy trước (Nguồn [1]). Không có hai điều đó thì giá đang đi ngang.
-
-### Lý thuyết Dow chia xu hướng thành mấy cấp?
-
-Ba cấp diễn ra cùng lúc: xu thế cấp 1 là xu thế chính (ít nhất một năm); xu thế cấp 2 là nhịp điều chỉnh hay hồi mạnh đi ngược xu thế cấp 1 (từ 10 tới 60 ngày); và dao động hằng ngày, gần như không đáng để ý (Nguồn [1]). Hết nhịp cấp 2 mà giá vượt đỉnh cũ thì xu thế cấp 1 tăng chạy tiếp ([[#Xu thế cấp 2 cản đà, rồi xu thế cấp 1 chạy tiếp]]).
-
-### Nhịp điều chỉnh thường sâu bao nhiêu?
-
-Nhịp thứ cấp thường lấy lại ít nhất ba phần tám đợt chạy chính, ví dụ tăng 10 điểm thì điều chỉnh khoảng 4 điểm (Nguồn [1]). Đây là quan sát kinh nghiệm, không phải quy luật cố định.
-
-### Giai đoạn đi ngang nghĩa là gì?
-
-Giá đi ngang trong biên độ hẹp là giai đoạn tích luỹ hoặc phân phối. Giá vượt lên trên là tín hiệu tăng, thủng xuống dưới là tín hiệu giảm (Nguồn [1]).
-
-### Nên giao dịch thuận hay ngược xu hướng?
-
-Thuận xu hướng: cơ hội thành công được ước tính gấp ba, bốn lần đi ngược nó (Nguồn [5], tr. 48).
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]] — chủ đề trụ cột
 - [[phan-tich-ky-thuat]]

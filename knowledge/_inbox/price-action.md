@@ -151,18 +151,18 @@ sources:
     credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, qua bản lược dịch tiếng Việt; dùng chương 4 (dùng tín hiệu đảo chiều theo xu hướng chính). Dẫn theo chương vì số trang khác bản gốc.
     accessed: 2026-12-01
 created: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-07
 research:
   keyword: Price action
   date: 2026-11-25
   agent: claude
 ---
 
+## 1. Tóm tắt cốt lõi
+
 **Price action** (hành động giá) là phương pháp đọc thị trường và ra quyết định giao dịch dựa trên chính diễn biến của giá: giá đang có xu hướng hay đi ngang, phản ứng thế nào ở các vùng giá quan trọng, và từng thanh giá cho thấy bên mua hay bên bán đang kiểm soát (Nguồn [1][2]). Hiểu rộng, price action là mọi cách thể hiện chuyển động giá (Nguồn [4]). Đây là một nhánh của [[phan-tich-ky-thuat|phân tích kỹ thuật]].
 
 > Ghi chú này chỉ cung cấp kiến thức, **không phải khuyến nghị đầu tư**. Giao dịch ngắn hạn có rủi ro mất vốn rất cao; xem [[#Price action mạnh ở đâu, yếu ở đâu]].
-
-## Tổng quan
 
 ### Nguồn gốc: ba truyền thống mà price action kế thừa
 
@@ -208,11 +208,13 @@ Năm nguyên lý dưới đây là cách price action nhìn thị trường. Ch�
 
 Chỉ báo là phép tính từ giá, nên luôn đi sau giá (tổng hợp của kho). Phủ chỉ báo lên biểu đồ còn làm người giao dịch khó thấy giá hơn và giảm cơ hội thành công (Nguồn [4]). Giá vốn đã phản ánh những gì các chỉ số khác đo, nên không cần ghép thêm chúng vào (Nguồn [5]). Không phải ai cũng bỏ hẳn: có cách dùng một chỉ báo dao động để xem giá đã đi quá đà chưa ([[ket-hop-price-action-voi-phuong-phap-khac#Chỉ báo dao động: biết đâu là đỉnh, đáy|xem cách ghép]]).
 
-## Lộ trình học
+## 2. Tri thức chính
+
+### Lộ trình học
 
 Price action là một phương pháp giao dịch bằng tiền thật, có nhiều trường phái và hiệu quả còn tranh cãi. Vì vậy, sau phần Tổng quan ở trên, lộ trình không dừng ở hiểu và làm được, mà đi tiếp tới xét điểm mạnh, điểm yếu (so sánh các trường phái, bằng chứng về hiệu quả), rồi mới tới cách kết hợp để bù điểm yếu. Mỗi chặng dựa trên chặng trước; chặng nào nội dung ngắn thì viết ngay ở đây.
 
-### Vì sao giá chuyển động như vậy
+#### Vì sao giá chuyển động như vậy
 <!-- cấp 2 · Hiểu -->
 
 Các bài dưới đây giải thích từng thành phần mà price action đọc: chúng là gì, hình thành ra sao và vì sao có ý nghĩa. Mỗi bài có mục tiêu và bài tập tự kiểm tra.
@@ -221,7 +223,7 @@ Các bài dưới đây giải thích từng thành phần mà price action đ�
 - [[ho-tro-va-khang-cu]]: vùng giá nơi đà giảm hoặc đà tăng thường dừng lại.
 - [[bieu-do-nen-nhat]]: cách đọc thân và bóng nến.
 
-### Từ biểu đồ tới một lệnh cụ thể
+#### Từ biểu đồ tới một lệnh cụ thể
 <!-- cấp 3 · Vận dụng -->
 
 Các bài dưới đây đưa những thành phần đó vào một lệnh: nhận ra tín hiệu, chọn loại lệnh, vào lệnh, đặt dừng lỗ, tính khối lượng và quản lý lệnh.
@@ -232,7 +234,7 @@ Các bài dưới đây đưa những thành phần đó vào một lệnh: nh�
 - [[quy-trinh-giao-dich-price-action]]: các bước từ đọc bối cảnh tới quản lý lệnh.
 - [[quan-ly-rui-ro-giao-dich]]: quy tắc 2%, cách tính khối lượng lệnh, giới hạn một chuỗi lệnh thua.
 
-### Price action mạnh ở đâu, yếu ở đâu
+#### Price action mạnh ở đâu, yếu ở đâu
 <!-- cấp 4 · Phân tích, đánh giá -->
 
 Trước khi dùng bằng tiền thật, cần biết phương pháp gồm những yếu tố nào, các trường phái khác nhau ra sao, mạnh ở đâu, yếu ở đâu và bằng chứng nói gì. Bảng [[#Nguồn gốc: ba truyền thống mà price action kế thừa|nguồn gốc]] ở phần Tổng quan là bản so sánh tóm tắt.
@@ -241,7 +243,7 @@ Trước khi dùng bằng tiền thật, cần biết phương pháp gồm nhữ
 
 **Đọc nhiều khung thời gian cùng lúc.** Vì xu hướng và vùng đi ngang lồng vào nhau ở mọi khung ([[#Nguyên lý cốt lõi|nguyên lý 3]]), thứ tự đọc quan trọng: xét xu hướng dài hạn của cả thị trường trước tiên, coi nó là "chiếc la bàn", và để vị trí của giá trong sóng 30–60 ngày xuống cuối cùng (Nguồn [7], tr. 90–92). Áp vào biểu đồ (tổng hợp của kho): xác định xu hướng ở khung lớn trước, rồi mới tìm điểm vào ở khung nhỏ hơn.
 
-#### Điểm mạnh
+##### Điểm mạnh
 
 Đây là điều người dùng phương pháp thấy được, chưa phải kết quả đã kiểm chứng ([[#Bằng chứng và cách tự kiểm chứng]]).
 
@@ -250,7 +252,7 @@ Trước khi dùng bằng tiền thật, cần biết phương pháp gồm nhữ
 - **Báo đảo chiều sớm.** Nến thường cho tín hiệu đảo chiều sớm, trước tín hiệu của các chỉ báo truyền thống (Nguồn [8], tr. 17).
 - **Cho thấy tâm lý ngay trong phiên.** Thân dài, bóng dài, nến đóng gần đỉnh hay gần đáy cho biết bên nào đang thắng và thắng thuyết phục tới đâu (Nguồn [1][8]).
 
-#### Điểm yếu
+##### Điểm yếu
 
 - **Chủ quan.** Những gì price action dạy là nguyên tắc chứ không phải quy tắc; mọi thứ đều chủ quan, không có bộ quy tắc dễ dàng nào để kiếm tiền (Nguồn [3]). Với giới nghiên cứu, tính chủ quan cũng là rào cản lớn nhất khi muốn kiểm chứng phân tích kỹ thuật (Nguồn [9]).
 - **Khó làm trong thời gian thực.** Nhìn lại biểu đồ cũ thì thấy rõ điểm vào và ra; làm khi giá đang chạy thì khó hơn nhiều (Nguồn [1]).
@@ -261,7 +263,7 @@ Trước khi dùng bằng tiền thật, cần biết phương pháp gồm nhữ
 
 Mỗi điểm yếu ở đây là chỗ cần ghép thêm phương pháp khác: [[#Nên kết hợp price action với gì]].
 
-#### Hợp với kiểu giao dịch nào: scalping, trong ngày, swing hay dài hạn
+##### Hợp với kiểu giao dịch nào: scalping, trong ngày, swing hay dài hạn
 
 Cách đọc của price action dùng được ở mọi khung thời gian ([[#Nguyên lý cốt lõi|nguyên lý 3]]; tổng hợp của kho), nhưng các kiểu giao dịch không dễ như nhau:
 
@@ -284,16 +286,16 @@ Cách đọc của price action dùng được ở mọi khung thời gian ([[#N
 
 **Tóm lại** (tổng hợp của kho): price action không gắn với một khung thời gian, nhưng những lệnh ăn trọn một nhịp giá rõ ràng dễ có lợi thế hơn lướt ăn ít.
 
-#### Vàng, crypto hay cổ phiếu
+##### Vàng, crypto hay cổ phiếu
 
 Cách đọc biểu đồ là một. Nguyên lý price action dùng được cho hợp đồng tương lai, chỉ số, cổ phiếu, hàng hoá, trái phiếu như với forex; đổi thị trường hay khung thời gian thì có thể cần chỉnh nhỏ theo biên độ dao động trung bình (xem [[sach-bob-volman]]).
 
-#### Bằng chứng và cách tự kiểm chứng
+##### Bằng chứng và cách tự kiểm chứng
 
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]: nghiên cứu học thuật về phân tích kỹ thuật và mô hình nến cho kết quả trái chiều. Price action theo kiểu tự đọc biểu đồ rất khó kiểm chứng bằng nghiên cứu, vì phải biến cách đọc chủ quan thành quy tắc máy tính (Nguồn [9]).
 - [[kiem-chung-phuong-phap-giao-dich]]: vì sao kết quả kiểm thử quá khứ đẹp chưa chứng minh được gì, và các bước tự kiểm chứng trước khi dùng tiền thật.
 
-### Nên kết hợp price action với gì
+#### Nên kết hợp price action với gì
 <!-- cấp 5 · Sáng tạo -->
 
 Mỗi [[#Điểm yếu|điểm yếu]] ở chặng trước gợi ra một thứ cần ghép thêm. Bảng dưới đây ghép từng điểm yếu với cách bù; bài đi kèm phân tích sâu từng cách: phương pháp kia nhìn thị trường ra sao, nhận ra từng giai đoạn bằng dấu hiệu gì, làm từng bước, ví dụ và lúc nào cách ghép hỏng.
@@ -314,44 +316,14 @@ Mỗi [[#Điểm yếu|điểm yếu]] ở chặng trước gợi ra một thứ
 
 **Tự xây cách làm của mình.** Đặt cho mình vài nguyên tắc giao dịch rõ ràng (Wyckoff tự đặt sáu nguyên tắc) và tập trên giấy hai, ba năm trước khi giao dịch thật (Nguồn [7], tr. 17–18, 48–50). Một cách làm riêng cần đủ ba phần đã có ở các chặng trước (tổng hợp của kho): quy trình vào lệnh, quản lý rủi ro, và cách tự kiểm chứng.
 
-## Tài liệu gốc
+### Tài liệu gốc
 
 Bản đồ từng cuốn sách gốc: ý cốt lõi, quy tắc giữ đúng tên tác giả gọi, ví dụ mẫu, kèm số trang.
 
 - [[wyckoff-how-i-trade-and-invest]]: Wyckoff, *How I Trade and Invest in Stocks and Bonds* (1922).
 - [[sach-bob-volman]]: Bob Volman, *Forex Price Action Scalping* (2011) và *Understanding Price Action* (2014).
 
-## Câu hỏi còn mở
-
-- **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*); sách của Edwards & Magee (1948). Các sách này không có trong tài liệu người dùng gửi.
-- **Khối lượng và chỉ báo** đã có bài ([[doc-khoi-luong]], [[chi-bao-ky-thuat]], 2026-12-04); tài liệu gốc của RSI (Wilder) và MACD (Appel) vẫn chưa đọc, xem "Câu hỏi còn mở" của từng bài.
-- **Sách nhiều người Việt tìm mà kho mới đọc một phần hoặc chưa đọc:** hai cuốn của Bob Volman mới đọc bản đọc thử; sách của Lance Beggs chưa đọc.
-- **SMC / ICT** (nhiều người tìm "price action và smc"): chưa viết. Người đặt ra các khái niệm ICT (Michael J. Huddleston) dạy qua video, trang của ông không có định nghĩa dạng văn bản. Tài liệu người dùng gửi có một khoá SMC bán lẻ (uy tín 1), chỉ dùng được làm ý tưởng, không thay được tài liệu gốc. Các bài kiểm chứng order block, fair value gap tìm được (11/2026) đều là backtest của blog hoặc bên bán phần mềm, chưa có nghiên cứu bình duyệt.
-- **Đọc nhiều khung thời gian:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (tìm lại ngày 29/11/2026, không thấy bài gốc năm 1986 hay bản đọc thử chính thức của sách), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.
-
-## Câu hỏi thường gặp
-
-### Price action hợp với swing hay scalping?
-
-Với phần lớn người giao dịch, swing dễ có lợi thế hơn: scalping đòi thắng khoảng 70% số lệnh trở lên vì lời mỗi lệnh thường nhỏ hơn rủi ro (Nguồn [11]). Người chuyên scalp thì thấy khác; hai bên được so ở [[#Hợp với kiểu giao dịch nào: scalping, trong ngày, swing hay dài hạn|bảng kiểu giao dịch]].
-
-### Price action có hiệu quả không?
-
-Chưa có bằng chứng chắc chắn: nghiên cứu về phân tích kỹ thuật cho kết quả trái chiều, và cách đọc biểu đồ chủ quan rất khó kiểm chứng (Nguồn [9]). Trước khi dùng tiền thật, đọc [[#Bằng chứng và cách tự kiểm chứng]].
-
-### Price action nên kết hợp với phương pháp nào?
-
-Ghép theo điểm yếu cần bù: khối lượng và chu kỳ Wyckoff để biết vùng đi ngang là gom hay xả, sóng Elliott để biết giá đang ở đoạn nào của cả đợt, nền tảng doanh nghiệp để biết mua gì. Bảng ghép ở [[#Nên kết hợp price action với gì]], phân tích chi tiết ở [[ket-hop-price-action-voi-phuong-phap-khac]].
-
-### Người mới nên học price action từ đâu?
-
-Đọc phần Tổng quan của bài này, rồi đi lần lượt các chặng trong [[#Lộ trình học]]. Các bài ở hai chặng đầu đều có mục tiêu và bài tập để tự kiểm tra.
-
-### Sách gốc về price action là những cuốn nào?
-
-Bốn cuốn của Al Brooks (*Reading Price Charts Bar by Bar*, 2009; bộ ba *Trading Price Action Trends*, *Trading Ranges*, *Reversals*, 2011–2012), hai cuốn của Richard Wyckoff (*Studies in Tape Reading*, 1910; *How I Trade and Invest in Stocks and Bonds*, 1922), sách của William Hamilton về lý thuyết Dow (*The Stock Market Barometer*, 1922) và sách nến Nhật của Steve Nison (*Japanese Candlestick Charting Techniques*). Sách của Wyckoff và Hamilton đã thuộc phạm vi công cộng, đọc miễn phí qua liên kết ở mục "Nguồn tham khảo". Hai cuốn của Bob Volman có bản đọc thử miễn phí do chính tác giả đăng ([[sach-bob-volman]]).
-
-## Liên quan
+## 4. Liên quan
 
 - [[phan-tich-ky-thuat]]
 - [[xu-huong-gia]]
@@ -366,3 +338,11 @@ Bốn cuốn của Al Brooks (*Reading Price Charts Bar by Bar*, 2009; bộ ba *
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]
 - [[ty-le-nha-giao-dich-ca-nhan-thua-lo]]
 - [[kiem-chung-phuong-phap-giao-dich]]
+
+### Điểm còn mở
+
+- **Tài liệu gốc chưa đọc được:** phần lớn bộ ba sách của Brooks (chỉ đọc được chương 1 của hai cuốn và phần đầu chương 25 của cuốn thứ ba; ý của ông về scalping và swing lấy từ trang giới thiệu khoá học, bảng thuật ngữ trên trang của ông và đoạn mở đầu chương 24 cuốn *Trading Price Action Trading Ranges*); sách của Edwards & Magee (1948). Các sách này không có trong tài liệu người dùng gửi.
+- **Khối lượng và chỉ báo** đã có bài ([[doc-khoi-luong]], [[chi-bao-ky-thuat]], 2026-12-04); tài liệu gốc của RSI (Wilder) và MACD (Appel) vẫn chưa đọc, xem "Câu hỏi còn mở" của từng bài.
+- **Sách nhiều người Việt tìm mà kho mới đọc một phần hoặc chưa đọc:** hai cuốn của Bob Volman mới đọc bản đọc thử; sách của Lance Beggs chưa đọc.
+- **SMC / ICT** (nhiều người tìm "price action và smc"): chưa viết. Người đặt ra các khái niệm ICT (Michael J. Huddleston) dạy qua video, trang của ông không có định nghĩa dạng văn bản. Tài liệu người dùng gửi có một khoá SMC bán lẻ (uy tín 1), chỉ dùng được làm ý tưởng, không thay được tài liệu gốc. Các bài kiểm chứng order block, fair value gap tìm được (11/2026) đều là backtest của blog hoặc bên bán phần mềm, chưa có nghiên cứu bình duyệt.
+- **Đọc nhiều khung thời gian:** chưa đọc được tài liệu gốc của Alexander Elder về hệ thống "ba màn hình" (tìm lại ngày 29/11/2026, không thấy bài gốc năm 1986 hay bản đọc thử chính thức của sách), nên phần này viết ngắn ngay trong bài; chưa có case study phân tích một biểu đồ thật từ đầu tới cuối.

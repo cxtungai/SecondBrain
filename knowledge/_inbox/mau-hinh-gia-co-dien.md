@@ -36,14 +36,14 @@ sources:
     credibility_note: Nghiên cứu định lượng của các nhà kinh tế MIT trên cổ phiếu Mỹ 1962–1996, phương pháp công khai; đọc toàn văn bản NBER.
     accessed: 2026-11-25
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-07
 research:
   keyword: Mô hình giá cổ điển
   date: 2026-12-01
   agent: claude
 ---
 
-## Mục đích
+## 1. Tóm tắt cốt lõi
 
 **Mô hình giá cổ điển** (chart patterns) là những hình dạng mà giá vẽ ra trên biểu đồ, lặp lại đủ thường để được đặt tên, và giúp dự báo chuyển động kế tiếp. Có hai nhóm: **mô hình đảo chiều** báo xu hướng trước đó sắp đổi chiều, và **mô hình tiếp diễn** chỉ tạm ngắt xu hướng rồi báo nó sẽ chạy tiếp khi mô hình hoàn tất (Nguồn [1], tr. 35, 179). Những hình có ý nghĩa dự báo không xuất hiện thường xuyên, nhưng khi có thì rất quan trọng (Nguồn [1], tr. 34–35). Khác với [[mau-hinh-nen|mô hình nến]] chỉ gồm 1–3 cây nến, một mô hình giá thường kéo dài từ vài tuần tới nhiều tháng (tổng hợp của kho).
 
@@ -55,16 +55,7 @@ Ba nguyên tắc chung cho mọi mô hình:
 2. **Mô hình chưa hoàn tất thì chưa có tín hiệu.** Dự báo chỉ được coi là xác lập khi giá phá rõ đường ranh giới của mô hình, thường kèm khối lượng tăng. Chờ như vậy có thể mất một ít lời, nhưng tránh được nhiều cú phá giả (Nguồn [1], tr. 60).
 3. **Mô hình càng lớn, càng rõ thì chuyển động sau đó càng đáng kể**, và giá đi theo chiều xu hướng lớn của cả thị trường dễ hơn đi ngược nó (Nguồn [1], tr. 337).
 
-## Mục tiêu bài học
-
-Sau bài này bạn sẽ:
-
-- nhận ra được các mô hình đảo chiều chính (vai đầu vai, hai đỉnh, đỉnh tròn) và tiếp diễn (tam giác, cờ, cờ đuôi nheo);
-- giải thích được vì sao mô hình hình thành, theo hành vi của đám đông và của nhóm giao dịch chuyên nghiệp;
-- kiểm tra được ba điều trước khi tin một mô hình: có xu hướng trước đó, giá phá vỡ rõ, khối lượng xác nhận;
-- tính được mục tiêu giá tối thiểu theo quy tắc đo, và biết giới hạn của nó.
-
-## Các bước / thành phần
+## 2. Tri thức chính
 
 ### Tâm lý đứng sau mô hình
 
@@ -129,7 +120,9 @@ Mục tiêu giá còn có thể lấy từ vùng [[ho-tro-va-khang-cu|hỗ trợ
 
 Mô hình giá cho bối cảnh và mục tiêu, nến cho điểm vào lệnh. Một ví dụ trong sách của Nison: sau khi đường cổ của một mô hình vai đầu vai bị phá, giá hồi lên gần đường cổ. Một nến tăng dài xuất hiện, rồi phiên sau là một nến giảm nhỏ cho thấy nhịp hồi đã hụt hơi; lệnh bán vào lúc đó, dừng lỗ đặt ngay trên đường cổ, mục tiêu là vùng hỗ trợ đầu năm (Nguồn [2], chương 20). Cách đọc từng mô hình nến: [[mau-hinh-nen]].
 
-## Ví dụ áp dụng
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Ví dụ giả định: giá vàng tăng từ 3.200 lên 4.000 USD/ounce trong bốn tháng. Giá lên đỉnh 3.850 (vai trái) rồi lùi về 3.700; lên đỉnh 4.000 (đầu) rồi lùi về 3.700; lên đỉnh 3.860 (vai phải) với khối lượng thấp hơn lúc tạo đầu, rồi giảm. Đường cổ nằm ngang ở 3.700.
 
@@ -139,76 +132,14 @@ Ví dụ giả định: giá vàng tăng từ 3.200 lên 4.000 USD/ounce trong b
 4. **Dừng lỗ:** trên đường cổ một khoảng an toàn, hoặc trên vai phải 3.860 nếu muốn chắc hơn.
 5. **Nếu giá hồi về 3.700:** đường cổ giờ là kháng cự; một nến giảm ở đó là cơ hội bán thứ hai ([[ho-tro-va-khang-cu#Đổi vai khi bị phá]]).
 
-## Lưu ý & giới hạn
+### Sai lầm thường gặp & Giới hạn
 
 - **Bằng chứng còn hạn chế.** Lo, Mamaysky và Wang (2000) dùng thuật toán tự nhận diện các mô hình như vai đầu vai, hai đáy trên cổ phiếu Mỹ 1962–1996: một số mô hình mang thêm thông tin, nhất là với cổ phiếu Nasdaq, nhưng các tác giả nói rõ điều này không có nghĩa là chúng tạo được lợi nhuận vượt trội (Nguồn [3]). Xem [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]].
 - **Nhận diện chủ quan.** Hình dạng trên biểu đồ thường "nằm trong mắt người xem", nên rất khó kiểm chứng bằng nghiên cứu (Nguồn [3]).
 - **Bối cảnh của sách gốc.** Ví dụ trong sách là cổ phiếu Mỹ những năm 1920–1930, khi các nhóm thao túng còn hoạt động mạnh (Nguồn [1], tr. 31). Đánh giá độ tin cậy trong sách là kinh nghiệm của tác giả, không phải thống kê.
 - **Ngưỡng tính bằng điểm.** Các khoảng an toàn tính bằng "điểm" trong sách gắn với giá cổ phiếu thời đó; áp vào vàng hay Bitcoin thì nên đổi ra phần trăm giá (tổng hợp của kho).
 
-## Ý chính cần nhớ
-
-- Mô hình giá cổ điển chia hai nhóm: đảo chiều (vai đầu vai, hai đỉnh, đỉnh tròn) và tiếp diễn (tam giác, cờ, cờ đuôi nheo, hình chữ nhật). Mô hình đỉnh chỉ có nghĩa sau một đợt tăng, mô hình đáy chỉ sau một đợt giảm.
-- Mô hình chỉ hoàn tất khi giá phá rõ đường ranh giới, thường kèm khối lượng tăng. Phần lớn cú phá giả có khối lượng thấp; ngoại lệ là cú rũ bỏ quay đầu ngay trong phiên.
-- Vai đầu vai được tác giả coi là mô hình đảo chiều đáng tin nhất; hai đỉnh thì kém tin cậy hơn nhiều người nghĩ. Tam giác cân là tiếp diễn thường hơn đảo chiều và dễ bị phá giả nhất.
-- Quy tắc đo: vai đầu vai đi ít nhất bằng khoảng cách từ đầu tới đường cổ; cờ đi tiếp khoảng bằng chiều dài cán cờ. Cả hai chỉ là gợi ý chỗ chốt lời, có nhiều ngoại lệ.
-- Mô hình hình thành vì hành vi mua bán của đám đông và các nhóm chuyên nghiệp. Bằng chứng nghiên cứu cho thấy một số mô hình mang thêm thông tin, nhưng chưa chứng minh được là có lãi.
-
-## Bài tập
-
-Tự làm trước, rồi mới mở đáp án. Mọi con số giá là **giả định** để luyện tập.
-
-### Câu 1: Vai đầu vai giữa vùng đi ngang
-
-Giá vàng đi ngang trong vùng 3.900–4.100 USD suốt bốn tháng. Trong vùng đó, bạn thấy ba đỉnh, đỉnh giữa cao nhất. Đây có phải tín hiệu đảo chiều giảm không?
-
-**Đáp án:** **Không.** Mô hình đỉnh chỉ có ý nghĩa sau một đợt tăng; một hình vai đầu vai giữa lúc giá đi ngang không có ý nghĩa kỹ thuật đặc biệt. Ngoài ra, mô hình chỉ hoàn tất khi giá phá rõ đường cổ.
-
-### Câu 2: Tính mục tiêu của vai đầu vai đáy
-
-Bitcoin giảm dài rồi tạo vai đầu vai đáy: đáy của đầu ở 80.000 USD, đường cổ nằm ngang ở 92.000. Giá đóng cửa vượt lên 93.500 với khối lượng tăng. Mục tiêu tối thiểu theo quy tắc đo là bao nhiêu? Quy tắc này đáng tin tới đâu?
-
-**Đáp án:** Khoảng cách từ đầu tới đường cổ là 92.000 − 80.000 = 12.000 USD, nên mục tiêu tối thiểu là 92.000 + 12.000 = **104.000 USD**. Quy tắc đúng khá nhiều nhưng có nhiều ngoại lệ: tới đó giá có thể đi tiếp, hồi về đường cổ, hoặc đảo chiều. Chỉ nên coi là gợi ý chỗ chốt lời.
-
-### Câu 3: Tam giác đang hình thành
-
-Sau một đợt tăng, giá vàng dao động với biên độ hẹp dần, khối lượng giảm. Hai đường biên hội tụ đều nhau (tam giác cân). Bạn nên đoán giá sẽ phá lên hay phá xuống?
-
-**Đáp án:** Không đoán trước. Tam giác cân có thể là tiếp diễn hay đảo chiều, nhưng là tiếp diễn thường hơn, nên cứ coi là tiếp diễn (tăng tiếp) cho tới khi giá chứng minh ngược lại. Hướng phá vỡ rõ, kèm khối lượng, mới cho biết hướng đi tiếp. Tam giác cũng là mô hình dễ bị phá giả nhất, nên càng phải xét phá vỡ chặt.
-
-### Câu 4: Đo mục tiêu của lá cờ
-
-Giá vàng đi ngang quanh 3.500 USD, rồi tăng gần như thẳng đứng lên 3.800 trong năm phiên. Sau đó giá đi ngang hơi dốc xuống trong hai tuần, khối lượng giảm, đáy cuối của lá cờ là 3.720, rồi phá lên mạnh với khối lượng tăng. Mục tiêu theo quy tắc cờ là bao nhiêu?
-
-**Đáp án:** Cán cờ dài 3.800 − 3.500 = 300 USD. Quãng chạy tiếp tính từ điểm đảo chiều cuối của lá cờ (3.720), nên mục tiêu khoảng 3.720 + 300 = **4.020 USD**. Quy tắc này không báo đảo chiều: tới đó giá có thể chỉ dừng ngắn rồi chạy tiếp.
-
-### Câu 5: Phá vỡ thật hay giả?
-
-Hai lần giá phá xuống khỏi một tam giác. Lần A: giá đóng cửa dưới cạnh dưới 2%, khối lượng gấp đôi trung bình. Lần B: giá trượt nhẹ dưới cạnh dưới, khối lượng thấp hơn trung bình. Lần nào đáng nghi là phá giả?
-
-**Đáp án:** **Lần B.** Phần lớn phá vỡ giả có khối lượng thấp; phá vỡ thật thường đóng cửa ra ngoài mô hình một khoảng rõ, kèm khối lượng tăng. Lần A đạt cả hai điều kiện, dù vẫn cần dừng lỗ.
-
-## Câu hỏi thường gặp
-
-### Mô hình giá cổ điển còn hiệu quả không?
-
-Chưa có bằng chứng chắc chắn: một nghiên cứu trên cổ phiếu Mỹ 1962–1996 thấy một số mô hình mang thêm thông tin, nhưng không chứng minh được là có lãi (Nguồn [3]). Xem [[#Lưu ý & giới hạn]].
-
-### Mô hình hai đỉnh có đáng tin không?
-
-Kém hơn nhiều người nghĩ: theo ước tính của Schabacker, có lẽ không quá một phần ba số hình hai đỉnh thật sự báo đảo chiều (Nguồn [1], tr. 107). Điều kiện để nó đáng tin hơn ở [[#Hai đỉnh, hai đáy]].
-
-### Mô hình giá và mô hình nến khác nhau thế nào?
-
-Mô hình nến gồm 1–3 cây nến, báo tâm lý vài phiên gần nhất; mô hình giá kéo dài nhiều tuần, nhiều tháng và có quy tắc đo mục tiêu. Hai loại thường được ghép với nhau ([[#Ghép với tín hiệu nến]]).
-
-## Câu hỏi còn mở
-
-- Đọc nguyên văn Study II–IV, VI, X của Schabacker; Study V (tam giác ngược, kim cương, hình chữ nhật, hòn đảo) và Study VII (khoảng trống giá) mới đọc mục lục. Chưa đọc Edwards & Magee (1948). Sách của Murphy mới có bản quét không có chữ, chưa đọc được.
-- Nên viết riêng bài [[khoang-trong-gia]] (Study VII) và bài về phá vỡ giả.
-- Ngưỡng "khoảng 1 điểm" ở trang 60 bị lỗi chữ trong bản điện tử; con số đọc theo câu kế tiếp (nửa điểm với cổ phiếu giá thấp), cần đối chiếu bản in.
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]] — chủ đề trụ cột
 - [[phan-tich-ky-thuat]]
@@ -217,3 +148,9 @@ Mô hình nến gồm 1–3 cây nến, báo tâm lý vài phiên gần nhất; 
 - [[xu-huong-gia]]
 - [[wyckoff-how-i-trade-and-invest]]
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]
+
+### Điểm còn mở
+
+- Đọc nguyên văn Study II–IV, VI, X của Schabacker; Study V (tam giác ngược, kim cương, hình chữ nhật, hòn đảo) và Study VII (khoảng trống giá) mới đọc mục lục. Chưa đọc Edwards & Magee (1948). Sách của Murphy mới có bản quét không có chữ, chưa đọc được.
+- Nên viết riêng bài [[khoang-trong-gia|khoảng trống giá]] (Study VII) và bài về phá vỡ giả.
+- Ngưỡng "khoảng 1 điểm" ở trang 60 bị lỗi chữ trong bản điện tử; con số đọc theo câu kế tiếp (nửa điểm với cổ phiếu giá thấp), cần đối chiếu bản in.

@@ -61,29 +61,20 @@ sources:
     credibility_note: Bài giảng của người dạy phương pháp Wyckoff (Wyckoff Analytics), có biên tập; cách hệ thống hoá về sau, không phải chữ của chính Wyckoff.
     accessed: 2026-12-04
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 research:
   keyword: Đọc khối lượng
   date: 2026-12-04
   agent: claude
 ---
 
-## Định nghĩa
+## 1. Tóm tắt cốt lõi
 
 **Khối lượng** (volume) là số đơn vị một tài sản (cổ phiếu, hợp đồng, Bitcoin…) được trao tay giữa người mua và người bán trong một khoảng thời gian, thường là một phiên (Nguồn [2], tr. 33). **Đọc khối lượng** là đọc giá cùng với khối lượng để biết lực cầu, lực cung mạnh hay yếu, và một chuyển động giá có được nhiều người tham gia xác nhận hay không. Cách đọc này có từ những người đọc băng giá đầu thế kỷ 20: Wyckoff đọc giá và khối lượng của từng cổ phiếu trên băng giá để biết bên lớn đang gom hay xả hàng (Nguồn [1]).
 
 Price action thuần chỉ đọc giá; nhiều người theo cách đọc này bỏ hẳn khối lượng (Nguồn [3], tr. 11). Bài này là phần bù cho chỗ đó ([[price-action#Nên kết hợp price action với gì]]).
 
-## Mục tiêu bài học
-
-Sau bài này bạn sẽ:
-
-- giải thích được khối lượng cho biết điều gì mà giá không cho biết, và vì sao "nhiều người mua hơn người bán" là cách hiểu sai;
-- đọc được một cây nến cùng khối lượng của nó, và nhận ra lúc nỗ lực lớn mà kết quả nhỏ;
-- nhận ra được bốn pha của một xu hướng qua khối lượng, và tâm lý đám đông ở mỗi pha;
-- đọc được khối lượng khi giá kiểm tra hỗ trợ, kháng cự và khi giá phá vỡ.
-
-## Giải thích
+## 2. Tri thức chính
 
 ### Khối lượng nói lên điều gì
 
@@ -160,7 +151,9 @@ Cách đọc các sự kiện trong một vùng gom hàng, xả hàng (bán thá
 - **Đọc khối lượng vẫn là đọc chủ quan.** Cùng một thanh khối lượng lớn có thể là tay mạnh đang mua hay đang xả; phải xem giá đang ở đâu trong xu hướng mới đọc được ([[#Nỗ lực và kết quả]]).
 - **Nhận định của từng tác giả là nhận định.** Coulling coi mọi thị trường đều bị bên trong điều khiển và khối lượng là thứ để thấy họ (Nguồn [3], tr. 12–14); Dormeier dẫn một số nghiên cứu cho thấy cổ phiếu có khối lượng cao bất thường thường tăng tốt hơn sau đó (Nguồn [2], tr. 39–40). Kho chưa đọc trực tiếp các nghiên cứu này.
 
-## Ví dụ
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Ví dụ giả định với Bitcoin (USD): giá đi ngang 90.000–96.000 trong năm tuần, mỗi lần về gần 90.000 khối lượng nhỏ dần (cung đang cạn).
 
@@ -169,79 +162,23 @@ Ví dụ giả định với Bitcoin (USD): giá đi ngang 90.000–96.000 trong
 
 Cách đọc hai trường hợp theo các mục [[#Đọc từng cây nến cùng khối lượng]] và [[#Khối lượng ở hỗ trợ, kháng cự và khi phá vỡ]] (tổng hợp của kho).
 
-## Hiểu sai thường gặp
+### Sai lầm thường gặp & Giới hạn
 
 - **"Giá tăng vì nhiều người mua hơn người bán."** Số mua luôn bằng số bán; giá tăng vì bên mua sốt sắng hơn ([[#Mỗi giao dịch có một người mua và một người bán]]).
 - **"Khối lượng lớn là tốt."** Khối lượng lớn chỉ cho biết trận giằng co lớn. Đi cùng giá tăng mạnh thì xác nhận; đi cùng giá không nhúc nhích sau một đợt tăng dài thì là dấu hiệu xả hàng (Nguồn [2], tr. 63–64).
 - **"Giá tăng là đủ, không cần xem khối lượng."** Giá tăng mà khối lượng giảm dần là cầu đang yếu đi, thường báo trước đỉnh (Nguồn [2], tr. 79–80) (Nguồn [4], chương 15).
 - **"Khối lượng ở mọi nơi đều là số đếm thật."** Ngoại hối và vàng giao ngay chỉ có khối lượng tick để thay ([[#Giới hạn]]).
 
-## Ý chính cần nhớ
-
-- Khối lượng là số hàng được trao tay; nó cho biết bao nhiêu người đứng sau một mức giá, và luôn được đọc so với mức trung bình gần đây.
-- Số mua luôn bằng số bán; giá đi theo bên sốt sắng hơn. Khối lượng cho biết trận giằng co lớn hay nhỏ, hướng giá cho biết bên nào thắng.
-- Giá và khối lượng cùng tăng hay cùng giảm theo xu hướng là xác nhận; giá đi một đằng, khối lượng một nẻo là cảnh báo. Bốn pha cầu mạnh, cầu yếu, cung mạnh, cung yếu ứng với tham lam, tự mãn, sợ hãi, thờ ơ.
-- Nỗ lực (khối lượng) phải tương xứng với kết quả (quãng đường giá); khối lượng lớn mà giá không đi được bao xa sau một đợt tăng dài là dấu hiệu xả hàng.
-- Lần kiểm tra hỗ trợ với khối lượng thấp nghiêng về tăng; phá vỡ cần khối lượng lớn mới đáng tin.
-
-## Bài tập
-
-Tự làm trước, rồi mới mở đáp án. Mọi con số là **giả định** để luyện tập.
-
-### Câu 1: Bốn ô của bảng
-
-Gọi tên ý nghĩa của mỗi trường hợp trên hình: (1) giá đóng cửa tăng, khối lượng tăng; (2) tăng, khối lượng giảm; (3) giảm, khối lượng tăng; (4) giảm, khối lượng giảm.
-
-**Đáp án:** (1) Cầu đang lớn lên, nghiêng về tăng. (2) Cầu yếu dần, nghiêng về giảm. (3) Cung đang lớn lên, nghiêng về giảm. (4) Cung đang cạn, nghiêng về tăng.
-
-### Câu 2: Xu hướng tăng mà khối lượng giảm
-
-Giá vàng tăng liên tục ba tuần, đỉnh sau vẫn cao hơn đỉnh trước, nhưng khối lượng của các phiên tăng nhỏ dần. Đây là pha nào? Tâm lý đám đông lúc này ra sao?
-
-**Đáp án:** Pha **cầu yếu**. Giá vẫn tăng nhưng ngày càng ít người chịu mua ở giá cao; người đang giữ hàng tự mãn, không muốn bán, còn bên lớn bắt đầu rút ra. Đây là cảnh báo đỉnh, chưa phải tín hiệu bán: cần thêm dấu hiệu như giá thủng hỗ trợ với khối lượng tăng.
-
-### Câu 3: Lần kiểm tra hỗ trợ
-
-Vàng có hỗ trợ ở 3.800 USD. Lần đầu giá về 3.800 với khối lượng lớn rồi bật lên. Lần thứ hai giá về 3.805 với khối lượng chỉ bằng một nửa lần đầu. Lần thứ hai nói gì?
-
-**Đáp án:** Bên bán đã yếu: giá về kiểm tra hỗ trợ mà khối lượng thấp là lực bán cạn, nghiêng về tăng. Vẫn nên chờ một tín hiệu nến hay một phiên tăng có khối lượng xác nhận rồi mới mua.
-
-### Câu 4: Phá vỡ với khối lượng thấp
-
-Bitcoin vượt kháng cự 96.000 với khối lượng bằng một nửa trung bình, đóng cửa ở 96.400, xa giá cao nhất phiên. Bạn có mua theo không? Vì sao?
-
-**Đáp án:** Chưa nên. Phá vỡ đáng tin thường đi cùng khối lượng lớn bất thường; phá vỡ khối lượng thấp, đóng cửa xa đỉnh là nỗ lực nhỏ, dễ thành phá vỡ giả. Chờ giá đóng cửa vững trên 96.000 với khối lượng tăng, hoặc một lần lùi về kiểm tra 96.000 với khối lượng nhỏ.
-
-### Câu 5: Khối lượng trên biểu đồ ngoại hối
-
-Trên biểu đồ một giờ của vàng giao ngay (XAU/USD), cột khối lượng lúc 15 giờ (phiên London và New York chồng nhau) cao gấp ba cột lúc 3 giờ sáng (phiên châu Á). Có thể kết luận lúc 15 giờ có bên lớn tham gia không?
-
-**Đáp án:** Chưa. Đây là khối lượng tick, không phải số hợp đồng thật, và khối lượng các phiên chênh nhau rất nhiều. Nên so cột đó với các cột cùng khung giờ của những ngày trước, chứ không so với phiên châu Á.
-
-## Câu hỏi thường gặp
-
-### Giá tăng mà khối lượng giảm nghĩa là gì?
-
-Cầu đang yếu đi: ngày càng ít người chịu mua ở giá cao, thường báo trước một đỉnh (Nguồn [2], tr. 79–80). Xem [[#Khối lượng trong xu hướng: bốn pha]].
-
-### Khối lượng lớn là tín hiệu tăng hay giảm?
-
-Tuỳ giá đi cùng nó: khối lượng lớn với giá tăng mạnh là xác nhận, khối lượng lớn mà giá không đi được bao xa sau đợt tăng dài là dấu hiệu xả hàng (Nguồn [2], tr. 61–64). Xem [[#Nỗ lực và kết quả]].
-
-### Khối lượng trong forex và vàng có đáng tin không?
-
-Ngoại hối và vàng giao ngay không có sàn tập trung, nên phần mềm chỉ hiện khối lượng tick để thay; có người dạy phương pháp này cho rằng số đó dùng được nếu so trong cùng phiên (Nguồn [3], tr. 3–4, 14). Xem [[#Giới hạn]].
-
-## Câu hỏi còn mở
-
-- Các nghiên cứu về khối lượng mà Dormeier dẫn (Gervais, Kaniel và Mingelgrin; Blume, Easley và O'Hara 1994) chưa đọc trực tiếp.
-- Chưa có nghiên cứu nào trong kho kiểm chứng khối lượng tick so với khối lượng thật; ý "dùng tốt" là của Coulling.
-- Sách *A Complete Guide To Volume Price Analysis* của Coulling và tài liệu VSA (Tom Williams) chưa đọc; chương 10–17 của Dormeier (các chỉ báo khối lượng như OBV) chưa đọc kỹ.
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]]: chủ đề trụ cột; khối lượng là phần bù cho price action thuần.
 - [[cau-truc-wyckoff]]: đọc các sự kiện trong vùng gom hàng, xả hàng bằng khối lượng.
 - [[ket-hop-price-action-voi-phuong-phap-khac]]: ghép price action với chu kỳ Wyckoff.
 - [[ho-tro-va-khang-cu]], [[mau-hinh-gia-co-dien]], [[bieu-do-nen-nhat]]
 - [[chi-bao-ky-thuat]]: các chỉ báo tính từ khối lượng.
+
+### Điểm còn mở
+
+- Các nghiên cứu về khối lượng mà Dormeier dẫn (Gervais, Kaniel và Mingelgrin; Blume, Easley và O'Hara 1994) chưa đọc trực tiếp.
+- Chưa có nghiên cứu nào trong kho kiểm chứng khối lượng tick so với khối lượng thật; ý "dùng tốt" là của Coulling.
+- Sách *A Complete Guide To Volume Price Analysis* của Coulling và tài liệu VSA (Tom Williams) chưa đọc; chương 10–17 của Dormeier (các chỉ báo khối lượng như OBV) chưa đọc kỹ.

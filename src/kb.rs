@@ -417,7 +417,10 @@ pub fn definition_text(body: &str) -> String {
             }
             if hashes <= 2 {
                 let s = slugify(&markdown_to_plain(text));
-                zone = s.starts_with("dinh-nghia") || s.starts_with("muc-dich");
+                zone = s.starts_with("dinh-nghia")
+                    || s.starts_with("muc-dich")
+                    || s.starts_with("1-tom-tat-cot-loi")
+                    || s.starts_with("tom-tat-cot-loi");
                 (taken, started) = (false, false);
             }
             continue;

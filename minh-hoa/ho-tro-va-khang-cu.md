@@ -28,7 +28,7 @@ ten: Wyckoff (1922): lên từ 100 tới 150, bị đánh xuống 110, rồi ch�
 ngang 110 Hỗ trợ
 ```
 
-## Ví dụ
+## Ví dụ thực tế
 
 ```nen
 ten: Giá vàng đi ngang 4.000–4.600 USD, phá lên 4.750, quay lại kiểm tra 4.600 rồi bật lên — kháng cự cũ thành hỗ trợ mới (giả định)
@@ -147,60 +147,4 @@ ten: Phá vỡ giả rồi phá vỡ thất bại: giá vàng vượt kháng c�
 3890 3900 3820 3830 | _Phá vỡ thất bại
 ngang 4100 Kháng cự
 ngang 3900 Hỗ trợ
-```
-
-## Câu 3: Phá vỡ thật hay giả?
-
-```nen
-ten: Giá vàng đi ngang 2.000–2.200; một phiên vượt lên 2.230 nhưng đóng cửa 2.180, phiên sau về 2.100 (giả định)
-
-2100 2180 2090 2170
-2170 2195 2120 2130
-2130 2140 2020 2030
-2030 2080 2005 2070
-2070 2150 2060 2140
-2140 2190 2130 2185
-2185 2230 2170 2180 | ^Vượt 2.230
-2180 2185 2095 2100
-ngang 2200 Cạnh trên
-ngang 2000 Cạnh dưới
-```
-
-## Câu 4: Kháng cự cũ đổi vai
-
-```nen
-ten: Lần này giá vàng vượt 2.200 và đóng cửa phía trên nhiều phiên liền, rồi quay về 2.210 (giả định)
-
-2100 2180 2090 2170
-2170 2195 2120 2130
-2130 2140 2020 2030
-2030 2080 2005 2070
-2070 2150 2060 2140
-2140 2190 2130 2185
-2185 2250 2180 2240
-2240 2270 2225 2260
-2260 2280 2235 2245
-2245 2250 2210 2220 | _2.210
-ngang 2200 Cạnh trên cũ
-ngang 2000 Cạnh dưới
-```
-
-## Câu 2: Vì sao đỉnh cũ thành kháng cự?
-
-```nen
-ten: Giá vàng từng đi ngang hai tháng quanh đỉnh 5.000, giảm sâu, nay hồi lên gần 5.000 thì chững lại (giả định)
-4850 4980 4840 4960
-4960 5010 4930 4950
-4950 5000 4920 4990
-4990 5010 4940 4955
-4955 5005 4935 4985
-4985 5000 4920 4930
-4930 4940 4800 4810
-4810 4820 4650 4660
-4660 4680 4520 4540
-4540 4650 4530 4640
-4640 4800 4630 4790
-4790 4920 4780 4910
-4910 4985 4880 4900 | ^Chững lại
-vung 4920 5010 @1-6
 ```

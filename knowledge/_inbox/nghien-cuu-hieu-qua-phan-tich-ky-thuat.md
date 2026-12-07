@@ -70,20 +70,20 @@ sources:
     credibility_note: Tạp chí truy cập mở có bình duyệt, dữ liệu cổ phiếu SET50 2006–2016; đọc phần tóm tắt.
     accessed: 2026-11-25
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-07
 research:
   keyword: Price action
   date: 2026-11-25
   agent: claude
 ---
 
-## Dữ kiện
+## 1. Tóm tắt cốt lõi
 
 Park và Irwin (2007) tổng hợp 95 nghiên cứu "hiện đại" về khả năng sinh lời của các chiến lược [[phan-tich-ky-thuat|phân tích kỹ thuật]]: **56 nghiên cứu cho kết quả tích cực, 20 tiêu cực và 19 trái chiều** (Nguồn [1]). Cũng theo hai tác giả, phần lớn các nghiên cứu này có lỗi trong cách kiểm định, nên **chưa thể kết luận** phân tích kỹ thuật có sinh lời thật hay không (Nguồn [1][2]).
 
 Bản báo cáo năm 2004 của cùng hai tác giả đếm 92 nghiên cứu: 58 tích cực, 24 tiêu cực, 10 trái chiều (Nguồn [2]). Khi trích, dùng số của bản tạp chí 2007.
 
-## Bối cảnh
+## 2. Tri thức chính
 
 ### Tổng quan của Park & Irwin
 
@@ -111,29 +111,7 @@ Bản báo cáo năm 2004 của cùng hai tác giả đếm 92 nghiên cứu: 58
 
 Lo, Mamaysky và Wang cho rằng rào cản lớn nhất khi kiểm tra phân tích kỹ thuật là tính chủ quan: hình dạng trên biểu đồ thường "nằm trong mắt người xem". Điều này càng đúng với [[price-action]], vốn dựa vào việc người giao dịch tự đọc biểu đồ. Muốn kiểm tra, nhà nghiên cứu phải biến mẫu hình thành quy tắc máy tính (Nguồn [3]). Kết quả kiểm tra quy tắc đó chưa chắc phản ánh cách một người giao dịch cụ thể đọc biểu đồ.
 
-## Cách dùng trong content
-
-- **Nên viết:** "Kết quả nghiên cứu trái chiều. Một tổng quan 95 nghiên cứu thấy đa số có kết quả tích cực, nhưng phần lớn mắc lỗi phương pháp, và lợi nhuận giảm dần từ đầu thập niên 1990."
-- **Không viết:** "Khoa học đã chứng minh phân tích kỹ thuật (hay price action) hiệu quả". Cũng không viết điều ngược lại, "đã chứng minh là vô dụng".
-- Luôn ghi rõ **thị trường và giai đoạn** của từng nghiên cứu. Kết quả trên ngoại hối hay cổ phiếu Mỹ những năm 1990 không tự động đúng với thị trường khác, như vàng hay crypto, ở giai đoạn bây giờ.
-- Phân biệt **"có thông tin dự báo"** với **"có lãi sau chi phí"**. Hai điều này khác nhau (Nguồn [3][4]).
-- Với mô hình nến, các nghiên cứu cho kết quả **trái ngược nhau** (Nguồn [5][6][7]); không trích riêng nghiên cứu có kết quả tích cực.
-
-## Câu hỏi thường gặp
-
-### Phân tích kỹ thuật có hiệu quả không?
-
-Chưa có kết luận chắc chắn. Trong 95 nghiên cứu được Park và Irwin tổng hợp, 56 cho kết quả tích cực, 20 tiêu cực và 19 trái chiều. Phần lớn các nghiên cứu có lỗi như đào dữ liệu hoặc chưa tính đủ chi phí giao dịch (Nguồn [1]). Ở nhiều thị trường, lợi nhuận cũng giảm hoặc biến mất từ đầu những năm 1990 (Nguồn [2]).
-
-### Mô hình nến Nhật có dự báo được giá không?
-
-Bằng chứng trái chiều. Một nghiên cứu trên cổ phiếu S&P 500 (1992–1996) thấy kết quả tích cực (Nguồn [5]). Nhưng nghiên cứu trên cổ phiếu Dow Jones (1992–2002) và cổ phiếu Thái Lan (2006–2016) không thấy mô hình nến có giá trị (Nguồn [6][7]).
-
-### Price action đã được nghiên cứu khoa học kiểm chứng chưa?
-
-Có nghiên cứu về từng thành phần như hỗ trợ – kháng cự (Nguồn [4]) và mô hình nến (Nguồn [5][6][7]). Còn price action theo kiểu người giao dịch tự đọc biểu đồ thì rất khó kiểm chứng trực tiếp vì quá chủ quan (Nguồn [3]).
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]] — chủ đề trụ cột
 - [[ho-tro-va-khang-cu]]

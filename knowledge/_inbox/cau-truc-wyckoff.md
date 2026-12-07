@@ -36,28 +36,20 @@ sources:
     credibility_note: Bài của người dạy phương pháp Wyckoff, tóm lại chu kỳ bốn giai đoạn và các pha của vùng gom hàng; đọc toàn văn.
     accessed: 2026-11-30
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-07
 research:
   keyword: Cấu trúc Wyckoff
   date: 2026-12-04
   agent: claude
 ---
 
-## Định nghĩa
+## 1. Tóm tắt cốt lõi
 
 **Cấu trúc Wyckoff** là cách đọc một vùng đi ngang của giá qua các sự kiện có tên (bán tháo, kiểm tra lại, cú rũ, đỉnh mua…) và năm pha A–E, để biết vùng đó đang là **gom hàng** (accumulation) hay **xả hàng** (distribution). Gốc của nó là chiến dịch ba giai đoạn mà Wyckoff mô tả: gom hàng trong vài tuần tới vài tháng, đẩy giá lên, rồi xả hàng; chiến dịch giảm giá đi theo chiều ngược lại (Nguồn [1], tr. 39). Sơ đồ sự kiện và năm pha là cách những người dạy phương pháp của ông hệ thống hoá về sau (Nguồn [2]).
 
 Chu kỳ bốn giai đoạn và cách ghép Wyckoff với price action nằm ở [[ket-hop-price-action-voi-phuong-phap-khac#Chu kỳ Wyckoff: biết vùng đi ngang là gom hay xả|chu kỳ Wyckoff]]. Bài này đi vào bên trong một vùng đi ngang.
 
-## Mục tiêu bài học
-
-Sau bài này bạn sẽ:
-
-- Gọi tên được các sự kiện chính của vùng gom hàng và vùng xả hàng trên biểu đồ nến.
-- Xác định được hỗ trợ và kháng cự của một vùng Wyckoff từ các sự kiện đó.
-- Giải thích được năm pha A–E, và vì sao chỗ hợp để vào lệnh nằm sau phép thử ở pha C.
-
-## Giải thích
+## 2. Tri thức chính
 
 ### Vùng gom hàng: các sự kiện
 
@@ -119,7 +111,7 @@ Năm pha của vùng xả hàng (Nguồn [2]):
 - **Pha D:** giá về tới hoặc xuyên qua hỗ trợ của vùng; các nhịp hồi cuối là chỗ để bán. Giữ lệnh mua ở pha này là tự rước rủi ro.
 - **Pha E: đạp giá.** Các nhịp hồi trong đợt giảm thường yếu.
 
-Hình ở mục [[#Ví dụ]] vẽ đủ các sự kiện và năm pha của một vùng xả hàng.
+Hình ở mục [[#Ví dụ thực tế]] vẽ đủ các sự kiện và năm pha của một vùng xả hàng.
 
 ### Giới hạn: không phải vùng nào cũng đủ sự kiện
 
@@ -127,7 +119,9 @@ Hình ở mục [[#Ví dụ]] vẽ đủ các sự kiện và năm pha của m�
 - **Pha A dễ đọc nhầm.** Một vùng đi ngang giữa đợt tăng (tái tích luỹ) thường không có hỗ trợ sơ bộ, bán tháo và kiểm tra lại rõ ràng, nên pha A của nó trông giống xả hàng; vùng tái phân phối giữa đợt giảm thì có pha A giống gom hàng (Nguồn [2]). Vì vậy chưa gọi tên được vùng chỉ từ pha A.
 - **Sơ đồ là khung để đọc, không phải khuôn.** Cùng một biểu đồ, hai người có thể gọi tên sự kiện khác nhau; nên tự tập trên biểu đồ cũ trước khi dùng tiền thật ([[kiem-chung-phuong-phap-giao-dich]]) (tổng hợp của kho).
 
-## Ví dụ
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Ví dụ giả định với giá vàng (USD/ounce), đọc theo năm pha của vùng xả hàng:
 
@@ -139,71 +133,22 @@ Ví dụ giả định với giá vàng (USD/ounce), đọc theo năm pha của 
 
 Người đọc theo Wyckoff không giữ lệnh mua từ pha D trở đi; nhịp hồi cuối và nhịp hồi thất bại ở 3.950 là chỗ người muốn bán tìm tín hiệu nến (tổng hợp của kho, dựa trên Nguồn [2]).
 
-## Hiểu sai thường gặp
+### Sai lầm thường gặp & Giới hạn
 
 - **"Cứ thủng cạnh dưới là cú rũ."** Cú rũ chỉ thành khi giá quay lại đóng cửa trong vùng. Nếu ngay lần kiểm tra lại ở pha A giá đã thủng đáy bán tháo, nhiều khả năng còn đáy mới hoặc đi ngang lâu (Nguồn [2]).
 - **"Vùng gom hàng nào cũng phải có cú rũ."** Không bắt buộc ([[#Giới hạn: không phải vùng nào cũng đủ sự kiện]]).
 - **"Sơ đồ năm pha là của chính Wyckoff."** Wyckoff mô tả ba giai đoạn gom – đẩy – xả bằng lời (Nguồn [1], tr. 39); sơ đồ năm pha là cách hệ thống hoá về sau (Nguồn [2]).
 - **"Thấy cú bán tháo là mua được ngay."** Bán tháo chỉ chặn đà giảm ở pha A; còn phải qua pha B, phép thử ở pha C và dấu hiệu mạnh ở pha D ([[#Năm pha của vùng gom hàng]]).
 
-## Ý chính cần nhớ
-
-- Một vùng Wyckoff được đọc qua các sự kiện có tên, xếp thành năm pha A–E; sơ đồ này là cách hệ thống hoá về sau của chiến dịch gom – đẩy – xả mà Wyckoff mô tả.
-- Hỗ trợ và kháng cự của vùng lấy từ các sự kiện ở pha A: vùng gom hàng lấy đáy bán tháo và đỉnh hồi tự động; vùng xả hàng lấy đỉnh mua và đáy giảm tự động.
-- Pha C là phép thử (cú rũ hoặc vượt đỉnh giả), pha D là lúc bên thắng lộ diện; chỗ hợp để vào lệnh là sau phép thử, ở các nhịp lùi hay nhịp hồi cuối của pha D.
-- Cú rũ, cú vượt đỉnh giả không bắt buộc, và pha A của vùng tái tích luỹ trông giống xả hàng, nên chưa gọi tên được vùng chỉ từ đầu vùng.
-
-## Bài tập
-
-### Câu 1: Gọi tên sự kiện trên hình
-
-Hình dưới là một vùng đi ngang giả định của Bitcoin sau đợt giảm dài, bốn cây nến được đánh số. Gọi tên sự kiện ở mỗi số, rồi chỉ ra hỗ trợ và kháng cự của vùng.
-
-**Gợi ý:** Nến số 1 nằm ở cuối đợt giảm, khối lượng lớn nhất; nến số 3 thủng đáy của nến số 1.
-
-**Đáp án:** Số 1 là bán tháo (nến giảm biên độ rộng, khối lượng lớn nhất, đóng cửa cách xa giá thấp nhất). Số 2 là đỉnh của nhịp hồi tự động. Số 3 là cú rũ: thủng xuống 57.000, dưới đáy bán tháo 58.000, nhưng đóng cửa lại trong vùng, khối lượng thấp. Số 4 là điểm hỗ trợ cuối: nhịp lùi sau dấu hiệu mạnh về quanh kháng cự cũ, khối lượng nhỏ. Hỗ trợ là đáy bán tháo 58.000; kháng cự là đỉnh hồi tự động 66.000.
-
-### Câu 2: Cú rũ hay hỗ trợ đã bị phá?
-
-Giả định: vùng gom hàng của vàng có hỗ trợ 3.400 USD. Ở biểu đồ thứ nhất, một phiên thủng xuống 3.380 rồi đóng cửa 3.430. Ở biểu đồ thứ hai, một phiên thủng xuống 3.370, đóng cửa 3.385, và các phiên sau giảm tiếp. Phiên nào là cú rũ?
-
-**Đáp án:** Phiên ở biểu đồ thứ nhất: thủng cạnh dưới rồi đóng cửa lại trong vùng (trên 3.400). Phiên ở biểu đồ thứ hai đóng cửa dưới hỗ trợ và giá đi tiếp xuống, nên không phải cú rũ; cần coi chừng hỗ trợ đã bị phá thật.
-
-### Câu 3: Mua ở đâu trong vùng gom hàng?
-
-Bạn thấy một cú bán tháo rất mạnh và muốn mua ngay. Đọc theo cấu trúc Wyckoff, nên chờ những gì, và chỗ nào hợp để mua hơn?
-
-**Đáp án:** Bán tháo chỉ thuộc pha A, mới chặn đà giảm. Nên chờ phép thử ở pha C: cú rũ hay lần kiểm tra cú rũ có khối lượng thấp là lúc có thể mua một phần, và một dấu hiệu mạnh ngay sau đó xác nhận. Chỗ mua hoặc mua thêm tốt là điểm hỗ trợ cuối ở pha D, khi giá lùi về kháng cự cũ với biên độ và khối lượng nhỏ.
-
-### Câu 4: Hai cạnh của vùng xả hàng
-
-Giả định: sau đợt tăng dài, Bitcoin vọt lên 110.000 USD với khối lượng kỷ lục, rồi giảm nhanh về 98.000; sau đó giá lên lại 109.000 với khối lượng nhỏ hơn. Hỗ trợ và kháng cự của vùng nằm ở đâu? Các sự kiện vừa kể là gì?
-
-**Đáp án:** Cú vọt lên 110.000 là đỉnh mua, nhịp giảm về 98.000 là giảm tự động, lần lên 109.000 với khối lượng nhỏ hơn là kiểm tra lại. Kháng cự là đỉnh mua 110.000; hỗ trợ là đáy giảm tự động 98.000.
-
-## Câu hỏi thường gặp
-
-### Spring trong Wyckoff là gì?
-
-Cú rũ (spring) là lúc giá thủng cạnh dưới của vùng gom hàng rồi đóng cửa lại trong vùng, thường ở cuối vùng: một cái bẫy với người bán cuối cùng (Nguồn [2][3]). Xem [[#Vùng gom hàng: các sự kiện]].
-
-### Vùng gom hàng nào cũng có cú rũ không?
-
-Không. Có vùng gom hàng không có cú rũ; khi đó phép thử ở pha C diễn ra ở chỗ cao hơn trong vùng và khó nhận ra hơn (Nguồn [2]). Xem [[#Giới hạn: không phải vùng nào cũng đủ sự kiện]].
-
-### Nên vào lệnh ở pha nào của Wyckoff?
-
-Sau phép thử ở pha C: có thể mua một phần sau cú rũ khối lượng thấp, và mua hay mua thêm ở điểm hỗ trợ cuối của pha D; ở vùng xả hàng thì bán ở các nhịp hồi cuối của pha D (Nguồn [2]). Xem [[#Năm pha của vùng gom hàng]].
-
-## Câu hỏi còn mở
-
-- Chưa đọc khoá học Wyckoff năm 1931 để đối chiếu sơ đồ năm pha với chữ của chính Wyckoff; sơ đồ và các sự kiện lấy qua Nguồn [2][3].
-- Phần đếm ngang trên biểu đồ điểm và hình (point and figure) để ước lượng mục tiêu giá chưa đọc nguyên văn, nên chưa đưa vào bài.
-
-## Liên quan
+## 4. Liên quan
 
 - [[ket-hop-price-action-voi-phuong-phap-khac]]: chu kỳ bốn giai đoạn, ba quy luật của Wyckoff, ghép Wyckoff với price action, lý thuyết Dow và sóng Elliott.
 - [[wyckoff-how-i-trade-and-invest]]: sách gốc của Wyckoff về chiến dịch gom – đẩy – xả.
 - [[ho-tro-va-khang-cu]]: hỗ trợ, kháng cự và đổi vai.
 - [[xu-huong-gia]]: "đường đi ngang" là tích luỹ hay phân phối.
 - [[price-action]]
+
+### Điểm còn mở
+
+- Chưa đọc khoá học Wyckoff năm 1931 để đối chiếu sơ đồ năm pha với chữ của chính Wyckoff; sơ đồ và các sự kiện lấy qua Nguồn [2][3].
+- Phần đếm ngang trên biểu đồ điểm và hình (point and figure) để ước lượng mục tiêu giá chưa đọc nguyên văn, nên chưa đưa vào bài.

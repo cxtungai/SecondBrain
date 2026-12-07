@@ -106,30 +106,20 @@ sources:
     credibility_note: Tài liệu gốc về nến Nhật ở phương Tây, qua bản lược dịch; dùng chương 11 (nguyên lý "đổi cực"). Dẫn theo chương vì số trang khác bản gốc.
     accessed: 2026-12-01
 created: 2026-11-25
-updated: 2026-12-01
+updated: 2026-12-07
 research:
   keyword: Price action
   date: 2026-11-25
   agent: claude
 ---
 
-## Định nghĩa
+## 1. Tóm tắt cốt lõi
 
 **Hỗ trợ** (support) là mức giá, hay một vùng giá tương đối rõ, nơi một đà giảm gặp lực mua mạnh và bị chặn lại; **kháng cự** (resistance) là nơi một đà tăng gặp lực bán mạnh. Vì vậy kháng cự còn được gọi là **vùng cung**, hỗ trợ là **vùng cầu**. Tới đó, giá có thể quay đầu, hoặc ít nhất tạm dừng và đi ngang (Nguồn [10], tr. 303–304). Ở dạng sớm hơn, "điểm kháng cự" là mức giá mà thị trường quay đầu sau một nhịp hồi (Nguồn [6]); cạnh trên và cạnh dưới của một vùng đi ngang hẹp là ranh giới của giai đoạn tích luỹ hoặc phân phối (Nguồn [7]).
 
 Britannica gọi chúng là "sàn và trần có điều kiện", vì sớm muộn giá cũng xuyên qua khi hoàn cảnh thay đổi (Nguồn [4]).
 
-## Mục tiêu bài học
-
-Sau bài này bạn sẽ:
-
-- nêu được hỗ trợ và kháng cự là gì, và các tài liệu gốc (Wyckoff, lý thuyết Dow, Schabacker) nhìn chúng ra sao;
-- giải thích được vì sao các vùng giá này hình thành và vì sao chúng đổi vai khi bị phá;
-- đánh giá được một vùng giá cũ còn tác dụng mạnh hay yếu;
-- phân biệt được phá vỡ thật, phá vỡ giả và phá vỡ thất bại, và biết dùng bộ lọc xác nhận;
-- đọc đúng bằng chứng: giá hay dừng ở một mức không có nghĩa là giao dịch theo mức đó sẽ có lãi.
-
-## Giải thích
+## 2. Tri thức chính
 
 ### Trong tài liệu gốc của các phương pháp
 
@@ -188,11 +178,13 @@ Osler kiểm tra các mức hỗ trợ/kháng cự do 6 công ty (ngân hàng th
 - "Độ mạnh" mà các công ty gắn cho từng mức **không có giá trị** dự báo.
 - Nghiên cứu **không kiểm tra** việc giao dịch theo các mức đó có sinh lời hay không.
 
-## Ví dụ
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Ví dụ giả định: giá vàng dao động giữa 4.000 và 4.600 USD/ounce suốt ba tháng: 4.000 là hỗ trợ, 4.600 là kháng cự. Một hôm giá vượt 4.600 và đóng cửa ở 4.750 hai phiên liền (đã qua bộ lọc "nhiều phiên đóng cửa bên ngoài"). Tuần sau giá điều chỉnh về 4.620 rồi bật lên: kháng cự cũ 4.600 đã thành hỗ trợ mới. Người giao dịch price action có thể tìm tín hiệu mua ở nhịp quay lại kiểm tra này, với dừng lỗ dưới khoảng 4.550 (Nguồn [3][5]). Ba tháng đi ngang làm vùng 4.600 đủ đáng nhớ để có tác dụng; nếu giá chỉ chạy vụt qua 4.600 trong một ngày thì mức đó yếu hơn nhiều ([[#Một mức cũ còn tác dụng bao lâu]]).
 
-## Hiểu sai thường gặp
+### Sai lầm thường gặp & Giới hạn
 
 - **"Chạm hỗ trợ là bật lên."** Nghiên cứu chỉ cho thấy xu hướng dừng lại tại các mức này *thường xuyên hơn ngẫu nhiên*, không phải lần nào cũng vậy (Nguồn [1]).
 - **"Mức cũ nào cũng mạnh như nhau."** Mức do một nhịp nhỏ tạo ra thường hết tác dụng sau vài tháng ([[#Một mức cũ còn tác dụng bao lâu]]).
@@ -200,77 +192,7 @@ Ví dụ giả định: giá vàng dao động giữa 4.000 và 4.600 USD/ounce 
 - **"Giá vượt kháng cự một chút là phá vỡ."** Cần bộ lọc xác nhận; phá vỡ giả rất thường gặp (Nguồn [5]).
 - **"Dự báo được thì kiếm lời được."** Nghiên cứu của Osler không kiểm tra lợi nhuận (Nguồn [1]).
 
-## Ý chính cần nhớ
-
-- Hỗ trợ là vùng giá nơi đà giảm gặp lực mua mạnh, kháng cự là vùng giá nơi đà tăng gặp lực bán mạnh; vì vậy chúng còn gọi là vùng cầu và vùng cung. Loại quan trọng nhất là những vùng mà trước đây giá đã đi ngang một thời gian.
-- Các cách giải thích vì sao chúng hình thành: trí nhớ của đám đông về những vùng giá từng đứng lâu, kế hoạch gom và xả của bên lớn, người kẹt hàng muốn bán hoà vốn, kỳ vọng chung tự ứng nghiệm, và lệnh dồn quanh số tròn.
-- Nên coi hỗ trợ, kháng cự là một vùng hơn là một đường chính xác. Khi bị phá, chúng thường đổi vai: kháng cự cũ thành hỗ trợ mới. Mức do đợt giá càng lớn tạo ra, giá đứng càng lâu, khối lượng càng lớn thì càng giữ tác dụng lâu.
-- Phá vỡ cần bộ lọc xác nhận. Giá phá ra rồi quay lại ngay là phá vỡ giả; sau đó giá phá theo hướng ngược lại là phá vỡ thất bại, một cái bẫy với người vào theo phá vỡ ban đầu.
-- Nghiên cứu của Osler trên ba tỷ giá (1996–1998): xu hướng trong ngày dừng tại các mức được công bố thường xuyên hơn tại mức ngẫu nhiên, nhưng nghiên cứu không kiểm tra giao dịch theo các mức đó có lãi hay không.
-
-## Bài tập
-
-Tự làm trước, rồi mới mở đáp án. Trừ câu 1 (ví dụ kinh điển trong sách của Wyckoff), mọi con số giá là **giả định** để luyện tập.
-
-### Câu 1: Tìm điểm kháng cự
-
-Bạn bán khống một cổ phiếu ở 130. Giá giảm về 128, hồi lên 129, rồi quay xuống lại. Đâu là điểm kháng cự, và dùng điểm đó để làm gì?
-
-**Đáp án:** Điểm kháng cự là **129**, mức giá mà thị trường quay đầu sau nhịp hồi. Điểm này dùng để **đặt dừng lỗ sát hơn**: ngay trên 129.
-
-### Câu 2: Vì sao đỉnh cũ thành kháng cự?
-
-Giá vàng từng đi ngang hai tháng quanh đỉnh 5.000 USD rồi giảm sâu. Nay giá hồi lên gần 5.000 thì chững lại. Giải thích bằng lời của bạn: vì sao vùng 5.000 có thể là kháng cự?
-
-**Đáp án:** Có mấy cách giải thích trong bài. Thứ nhất, trí nhớ của đám đông: giá đã đứng lâu ở 5.000 nên người mua bán nhớ rõ vùng này. Những người đã mua quanh 5.000 rồi bị lỗ thường muốn bán khi giá quay lại mức mua của họ để hoà vốn, và lượng bán đó tạo kháng cự (ChartSchool gọi là "nguồn cung phía trên"). Thứ hai, nhiều người cùng nhìn một mức giá và cùng hành động ở đó, nên mức giá đó có tác dụng thật, chủ yếu trong ngắn hạn.
-
-### Câu 3: Phá vỡ thật hay giả?
-
-Giá vàng đi ngang giữa 2.000 và 2.200 USD. Một phiên, giá vượt lên 2.230 nhưng đóng cửa ở 2.180; phiên sau giảm về 2.100. Đây là loại phá vỡ gì? Trước khi tin một lần phá vỡ, bạn có thể dùng những bộ lọc nào?
-
-**Đáp án:** Đây là **phá vỡ giả**: giá phá ra rồi quay lại ngay qua mức phá vỡ. Nếu sau đó giá thủng tiếp xuống dưới 2.000 thì đó là phá vỡ thất bại, một cái bẫy với người đã mua theo lần phá vỡ ban đầu. Các bộ lọc xác nhận: giá vượt hẳn trong phiên, nhiều phiên đóng cửa bên ngoài, đủ thời gian, hoặc vượt một tỷ lệ, số điểm hay số tiền nhất định.
-
-### Câu 4: Kháng cự cũ đổi vai
-
-Cũng vùng giá trên, lần này giá vượt 2.200 và đóng cửa phía trên nhiều phiên liền, rồi quay về 2.210. Mức 2.200 giờ có vai trò gì? Nếu mua ở nhịp quay lại này, đặt dừng lỗ ở đâu?
-
-**Đáp án:** Kháng cự cũ 2.200 **thường trở thành hỗ trợ mới**: vùng giá thường đổi vai khi bị phá. Đây là quy tắc kinh nghiệm có từ tài liệu gốc, chưa có nghiên cứu kiểm chứng riêng trong các nguồn đã đọc. Nhịp quay lại này là cơ hội mua thứ hai, nhưng không phải lần phá vỡ nào cũng có nhịp quay lại. Dừng lỗ đặt ngoài vùng hỗ trợ cộng một khoảng đệm, tức dưới 2.200 thêm một đoạn. Độ rộng của khoảng đệm do bạn tự chọn, bài không có con số chuẩn.
-
-### Câu 5: Đọc đúng bằng chứng
-
-Có người nói: "Nghiên cứu của Fed New York đã chứng minh giao dịch theo hỗ trợ và kháng cự có lãi." Câu này đúng hay sai? Vì sao?
-
-**Đáp án:** **Sai.** Osler cho thấy xu hướng trong ngày của ba tỷ giá dừng lại tại các mức do 6 công ty công bố (1996–1998) thường xuyên hơn đáng kể so với tại mức ngẫu nhiên. Nhưng nghiên cứu **không kiểm tra** việc giao dịch theo các mức đó có sinh lời hay không. "Độ mạnh" mà các công ty gắn cho từng mức cũng không có giá trị dự báo.
-
-### Câu 6: Vùng nào mạnh hơn?
-
-Giá Bitcoin đang giảm về hai vùng giá cũ. Vùng A ở 95.000 USD là đỉnh của một nhịp hồi chỉ kéo dài ba ngày, cách đây năm tháng. Vùng B ở 90.000 USD là nơi giá đi ngang hai tháng với khối lượng lớn, trước khi bắt đầu một xu hướng tăng kéo dài cả năm. Vùng nào nhiều khả năng chặn đà giảm hơn, và vì sao? Nếu giá xuyên qua vùng đó dễ dàng thì nói lên điều gì?
-
-**Đáp án:** **Vùng B.** Giá đứng ở đó lâu và khối lượng lớn nên đám đông nhớ rõ; nó lại do một xu hướng lớn tạo ra, nên giữ tác dụng lâu. Vùng A do một nhịp nhỏ tạo ra và đã qua năm tháng, nhiều khả năng đã mất tác dụng (mức do nhịp nhỏ tạo ra thường chỉ giữ được hai, ba tháng). Nếu giá xuyên qua vùng B dễ dàng thì đà giảm đang rất mạnh và nhiều khả năng chạy tiếp tới vùng hỗ trợ kế tiếp.
-
-## Câu hỏi thường gặp
-
-### Vì sao hỗ trợ và kháng cự hình thành?
-
-Vì người mua bán nhớ những vùng giá từng đứng lâu và hành động lại ở đó, vì bên lớn gom, xả theo kế hoạch quanh các vùng định trước, và vì người kẹt hàng muốn bán khi về hoà vốn (Nguồn [10], tr. 304–306). Đủ các cách giải thích ở [[#Vì sao hỗ trợ và kháng cự hình thành]].
-
-### Kháng cự bị phá có thành hỗ trợ không?
-
-Thường là vậy: vùng giá có thể lặp lại vai cũ nhưng thường đổi vai hơn (Nguồn [10], tr. 304). Đây là quy tắc kinh nghiệm, chưa có nghiên cứu kiểm chứng riêng; xem [[#Đổi vai khi bị phá]].
-
-### Làm sao biết phá vỡ là thật?
-
-Dùng bộ lọc xác nhận: giá vượt hẳn trong phiên, nhiều phiên đóng cửa bên ngoài, đủ thời gian, hoặc vượt một khoảng nhất định. Nếu giá quay lại ngay qua mức phá vỡ thì đó là phá vỡ giả (Nguồn [5]).
-
-### Hỗ trợ và kháng cự có thật sự hiệu quả không?
-
-Với tỷ giá trong ngày, nghiên cứu của Fed New York cho thấy các mức do 6 công ty công bố báo trước điểm dừng của xu hướng tốt hơn mức ngẫu nhiên (Nguồn [1]). Nghiên cứu không chứng minh rằng giao dịch theo các mức này sẽ có lãi.
-
-## Câu hỏi còn mở
-
-- Quy tắc đổi vai đã đối chiếu với tài liệu gốc (Schabacker 1932; Nison, qua bản lược dịch) nhưng chưa có nghiên cứu kiểm chứng riêng: Osler (2000) chỉ kiểm tra các mức được công bố, không kiểm tra mức cũ có đổi vai hay không. Sách của Edwards & Magee (1948) chưa đọc.
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]] — chủ đề trụ cột
 - [[xu-huong-gia]]
@@ -278,3 +200,7 @@ Với tỷ giá trong ngày, nghiên cứu của Fed New York cho thấy các m�
 - [[mau-hinh-nen]]
 - [[nghien-cuu-hieu-qua-phan-tich-ky-thuat]]
 - [[wyckoff-how-i-trade-and-invest]]: bản đồ sách gốc của Wyckoff
+
+### Điểm còn mở
+
+- Quy tắc đổi vai đã đối chiếu với tài liệu gốc (Schabacker 1932; Nison, qua bản lược dịch) nhưng chưa có nghiên cứu kiểm chứng riêng: Osler (2000) chỉ kiểm tra các mức được công bố, không kiểm tra mức cũ có đổi vai hay không. Sách của Edwards & Magee (1948) chưa đọc.

@@ -62,26 +62,18 @@ sources:
     credibility_note: Trang hướng dẫn của chính sàn về lệnh trên sàn hợp đồng của sàn; sàn có lợi ích kinh doanh. Trang về lệnh của sàn giao ngay (có lệnh OCO) kho chưa đọc.
     accessed: 2026-11-29
 created: 2026-11-26
-updated: 2026-11-30
+updated: 2026-12-07
 research:
   keyword: Price action
   date: 2026-11-26
   agent: claude
 ---
 
-## Định nghĩa
+## 1. Tóm tắt cốt lõi
 
 **Lệnh giao dịch** là chỉ thị mua hoặc bán gửi qua công ty môi giới hay sàn giao dịch. Theo SEC (Ủy ban Chứng khoán Mỹ), ba loại lệnh phổ biến nhất là **lệnh thị trường**, **lệnh giới hạn** và **lệnh dừng**. Mỗi loại đổi một thứ lấy một thứ: lệnh thị trường chắc chắn được khớp nhưng không chắc giá, lệnh giới hạn chắc giá nhưng chỉ khớp khi giá chạm mức đã đặt (Nguồn [1]). Phần mềm giao dịch MetaTrader 5 và sàn hợp đồng crypto của Binance có các lệnh cùng loại, dưới tên tiếng Anh (Nguồn [5][6]).
 
-## Mục tiêu bài học
-
-Sau bài này bạn sẽ:
-
-- phân biệt được lệnh thị trường, lệnh giới hạn, lệnh dừng và lệnh dừng giới hạn: mỗi loại đảm bảo điều gì và không đảm bảo điều gì;
-- chọn được loại lệnh hợp với từng việc: vào lệnh, chốt lời, cắt lỗ;
-- nhận ra được các lệnh này dưới tên Buy Limit, Buy Stop, Sell Stop… trên MetaTrader 5 và trên sàn crypto.
-
-## Giải thích
+## 2. Tri thức chính
 
 ### Bốn loại lệnh cơ bản (theo SEC)
 
@@ -128,70 +120,29 @@ Tên gọi và cách xét kích hoạt khác nhau giữa các nền tảng; đ�
 - **Vào lệnh bằng lệnh dừng.** Người mới nên vào lệnh bằng lệnh dừng (Nguồn [3]): lệnh chỉ khớp khi giá đã đi theo hướng mình dự định. Ví dụ: bán ở một bước giá dưới đáy thanh tín hiệu (Nguồn [4]). Mua thì đối xứng: lệnh dừng mua (Buy Stop) đặt trên đỉnh thanh tín hiệu.
 - **Cắt lỗ bằng lệnh dừng.** Lệnh dừng bán dưới giá mua (hoặc lệnh dừng mua trên giá bán khống) giới hạn thua lỗ nếu giá đi ngược (Nguồn [1][2]). Cách chọn mức dừng lỗ có ở [[quy-trinh-giao-dich-price-action]]; khối lượng lệnh có ở [[quan-ly-rui-ro-giao-dich]].
 
-## Ví dụ
+## 3. Ví dụ thực tế & Sai lầm thường gặp
+
+### Ví dụ thực tế
 
 Bạn mua vàng ở 4.000 USD/ounce và muốn cắt lỗ nếu giá xuống 3.950 USD (số giả định).
 
 - **Lệnh dừng bán (Sell Stop, hoặc Stop Loss gắn vào vị thế), giá dừng 3.950:** khi giá chạm 3.950, lệnh khớp ở giá thị trường lúc đó. Nếu giá rơi nhanh, bạn có thể bị khớp ở 3.940 hay thấp hơn (Nguồn [2]).
 - **Lệnh dừng giới hạn, giá dừng 3.950, giá giới hạn 3.945:** bạn không bán dưới 3.945. Nhưng nếu giá rơi thẳng xuống 3.900, lệnh không khớp và bạn vẫn giữ vị thế đang lỗ (Nguồn [2]).
 
-## Hiểu sai thường gặp
+### Sai lầm thường gặp & Giới hạn
 
 - **"Đặt lệnh dừng ở 3.950 thì chắc chắn bán được ở 3.950."** Giá dừng chỉ kích hoạt lệnh; giá khớp có thể lệch xa (Nguồn [2]).
 - **"Lệnh dừng giới hạn an toàn hơn lệnh dừng."** Nó tránh được giá khớp quá tệ nhưng đổi lại có thể không khớp, đúng lúc cần thoát nhất (Nguồn [2]).
 - **"Giá giao dịch gần nhất là giá mình sẽ được khớp."** Với lệnh thị trường, điều đó không chắc (Nguồn [1]).
 - **"Buy Limit và Buy Stop chỉ khác tên."** Buy Limit đặt dưới giá hiện tại, chờ giá xuống mới mua; Buy Stop đặt trên giá hiện tại, chờ giá vượt lên mới mua (Nguồn [5]).
 
-## Ý chính cần nhớ
-
-- Theo SEC, mỗi loại lệnh đổi một thứ lấy một thứ: lệnh thị trường chắc được khớp nhưng không chắc giá; lệnh giới hạn chắc giá nhưng chỉ khớp khi giá chạm mức đặt.
-- Giá dừng chỉ là điểm kích hoạt. Lệnh dừng thành lệnh thị trường nên giá khớp có thể lệch xa giá dừng; lệnh dừng giới hạn tránh được giá quá tệ nhưng có thể không khớp, đúng lúc cần thoát nhất.
-- Lệnh dừng mua đặt trên giá hiện tại, lệnh dừng bán đặt dưới. Người mới nên vào lệnh bằng lệnh dừng, để lệnh chỉ khớp khi giá đã đi theo hướng mình dự định.
-- Trên MetaTrader 5, lệnh "Limit" chờ giá quay lại (mua dưới, bán trên giá hiện tại), lệnh "Stop" chờ giá đi tiếp (mua trên, bán dưới). Sàn hợp đồng crypto của Binance có Stop Market, Stop Limit và Trailing Stop.
-
-## Bài tập
-
-Tự làm trước, rồi mới mở đáp án. Mọi con số giá là **giả định** để luyện tập.
-
-### Câu 1: Chọn loại lệnh
-
-Chọn loại lệnh cho từng việc: (a) muốn mua ngay, chấp nhận giá thị trường; (b) chỉ muốn mua nếu giá từ 3.900 USD trở xuống; (c) đang giữ vàng mua ở 4.000, muốn tự động bán nếu giá xuống 3.950.
-
-**Đáp án:** (a) **Lệnh thị trường**: chắc được khớp, không chắc giá. (b) **Lệnh giới hạn mua ở 3.900** (Buy Limit trên MetaTrader 5): chỉ khớp ở 3.900 hoặc thấp hơn, và có thể không khớp. (c) **Lệnh dừng bán, giá dừng 3.950**, đặt dưới giá thị trường (Sell Stop, hoặc Stop Loss gắn vào vị thế đang mở).
-
-### Câu 2: Giá rơi qua mức dừng
-
-Bạn đặt lệnh dừng bán ở 3.950. Một tin bất ngờ khiến giá rơi thẳng từ 3.960 xuống 3.900. Lệnh của bạn khớp quanh giá nào? Nếu thay bằng lệnh dừng giới hạn với giá giới hạn 3.945 thì sao?
-
-**Đáp án:** Với **lệnh dừng**, giá 3.950 chỉ là điểm kích hoạt. Lệnh thành lệnh thị trường và khớp ở giá đang có lúc đó, có thể thấp hơn 3.950 nhiều. Với **lệnh dừng giới hạn** 3.945, lệnh chỉ được khớp từ 3.945 trở lên. Nếu giá rơi qua 3.945 mà không ai mua ở mức đó, lệnh **không khớp**, và bạn vẫn giữ vị thế khi giá tiếp tục giảm.
-
-### Câu 3: Vào lệnh khi giá vượt thanh tín hiệu
-
-Trên biểu đồ Bitcoin, thanh tín hiệu tăng có đỉnh 95.300 USD. Bạn muốn chỉ mua khi giá vượt đỉnh thanh này. Nên đặt loại lệnh gì, ở đâu? Vì sao cách này hợp với người mới?
-
-**Đáp án:** Đặt **lệnh dừng mua** trên đỉnh thanh tín hiệu một bước giá (Stop Market hoặc Stop Limit trên sàn crypto; Buy Stop trên MetaTrader 5), đối xứng với ví dụ bán một bước giá dưới đáy thanh. Lệnh chỉ khớp khi giá đã đi theo hướng bạn dự định, nên người mới tránh được việc vào lệnh khi tín hiệu chưa được xác nhận.
-
-## Câu hỏi còn mở
-
-- Mỗi nền tảng xét lệnh dừng đã được kích hoạt theo giá nào (giá khớp gần nhất, giá chào mua, chào bán hay giá đánh dấu): kho chưa đối chiếu từng nơi.
-- Trang lệnh của sàn giao ngay Binance (có lệnh OCO) kho chưa đọc.
-
-## Câu hỏi thường gặp
-
-### Lệnh thị trường và lệnh giới hạn khác nhau thế nào?
-
-Lệnh thị trường chắc chắn được khớp ngay nhưng không chắc giá. Lệnh giới hạn chắc giá khớp không tệ hơn giá đặt nhưng chỉ khớp nếu giá chạm mức đó (Nguồn [1]).
-
-### Lệnh dừng (stop-loss) là gì?
-
-Lệnh dừng là lệnh chờ giá chạm một mức định trước (giá dừng) rồi mới thành lệnh thị trường. Người đang giữ vị thế mua dùng lệnh dừng bán đặt dưới giá hiện tại để giới hạn thua lỗ. Giá khớp có thể lệch xa giá dừng (Nguồn [1][2]).
-
-### Buy Stop và Buy Limit khác nhau thế nào?
-
-Buy Limit đặt dưới giá hiện tại, mua khi giá xuống tới mức đặt; Buy Stop đặt trên giá hiện tại, mua khi giá vượt lên mức đặt (Nguồn [5]). Bảng đủ sáu lệnh ở mục "Tên lệnh trên MetaTrader 5 và sàn crypto".
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]] — chủ đề trụ cột
 - [[quy-trinh-giao-dich-price-action]]
 - [[quan-ly-rui-ro-giao-dich]]
+
+### Điểm còn mở
+
+- Mỗi nền tảng xét lệnh dừng đã được kích hoạt theo giá nào (giá khớp gần nhất, giá chào mua, chào bán hay giá đánh dấu): kho chưa đối chiếu từng nơi.
+- Trang lệnh của sàn giao ngay Binance (có lệnh OCO) kho chưa đọc.

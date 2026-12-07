@@ -16,7 +16,7 @@ ten: Vào lệnh bán bằng lệnh dừng (giá vàng giả định): thanh tí
 ngang 4004.99 Lệnh dừng bán
 ```
 
-## Ví dụ
+## Ví dụ thực tế
 
 ```nen
 ten: Mua vàng ở 4.000, dừng lỗ 3.950 (giả định). Giá rơi một mạch xuống 3.900: lệnh dừng khớp ở giá thị trường lúc đó, có thể 3.940 hay thấp hơn; lệnh dừng giới hạn 3.945 thì không khớp và vị thế vẫn lỗ
@@ -41,15 +41,4 @@ ngang 4040 Buy Stop
 ngang 4000 Giá hiện tại
 ngang 3960 Buy Limit
 ngang 3920 Sell Stop
-```
-
-## Câu 3: Vào lệnh khi giá vượt thanh tín hiệu
-
-```nen
-ten: Bitcoin trong xu hướng tăng (giả định): thanh tín hiệu tăng có đỉnh 95.300 — chỉ muốn mua khi giá vượt đỉnh thanh này
-90000 92500 89800 92300
-92300 95000 92000 94800
-94800 96000 94200 94500
-94500 94700 93200 93400
-93400 95300 93100 95100 | _Thanh tín hiệu
 ```

@@ -104,24 +104,20 @@ sources:
     credibility_note: Tài liệu gốc của người đưa nến Nhật sang phương Tây, qua bản lược dịch tiếng Việt; dùng chương 4, 6, 8 (phần 1) và lời mở phần 2, chương 11–16, 20 (phần 2). Dẫn theo chương vì số trang khác bản gốc.
     accessed: 2026-12-01
 created: 2026-11-26
-updated: 2026-12-01
+updated: 2026-12-07
 research:
   keyword: Price action
   date: 2026-11-26
   agent: claude
 ---
 
+## 1. Tóm tắt cốt lõi
+
 Price action ngày nay kế thừa bốn truyền thống, mỗi truyền thống có tài liệu gốc riêng: **lý thuyết Dow** qua sách của Hamilton (Nguồn [4]), **Wyckoff** qua sách năm 1910 và 1922 của chính ông (Nguồn [5][6]), **[[bieu-do-nen-nhat|nến Nhật]]** qua sách của Steve Nison, người đưa nến sang phương Tây (Nguồn [7]), và **Al Brooks**, người hệ thống hoá cách đọc từng thanh giá (Nguồn [1][2]). Cả bốn cùng đọc chính chuyển động của giá, nhưng khác nhau ở thứ được đọc, khung thời gian, vai trò của khối lượng và cách biến nhận định thành lệnh.
 
-## Mục tiêu bài học
+## 2. Tri thức chính
 
-Sau bài này bạn sẽ:
-
-- so sánh được bốn truyền thống theo thứ chúng đọc, khung thời gian, khối lượng và cách vào lệnh;
-- nhận ra một hiện tượng (đi ngang, nhịp điều chỉnh, đảo chiều) được mỗi trường phái gọi và đọc thế nào;
-- phân biệt được phần đồng thuận giữa các trường phái và phần chỉ là quan điểm của một tác giả.
-
-## So sánh theo từng tiêu chí
+### So sánh theo từng tiêu chí
 
 | Tiêu chí | Lý thuyết Dow | Wyckoff | Nến Nhật (Nison) | Al Brooks |
 | --- | --- | --- | --- | --- |
@@ -135,7 +131,7 @@ Sau bài này bạn sẽ:
 
 Bảng ghép từ tài liệu gốc của từng trường phái; ô "không phải trọng tâm trong phần đã đọc" chỉ nói về phần tài liệu gốc được dẫn ở đây, không có nghĩa là tác giả bỏ qua điều đó.
 
-## Một hiện tượng, bốn cách gọi
+### Một hiện tượng, bốn cách gọi
 
 | Hiện tượng | Lý thuyết Dow | Wyckoff | Nến Nhật | Brooks |
 | --- | --- | --- | --- | --- |
@@ -145,13 +141,13 @@ Bảng ghép từ tài liệu gốc của từng trường phái; ô "không ph�
 
 Bảng này chỉ đặt các cách gọi cạnh nhau; nó không khẳng định các khái niệm trùng khớp hoàn toàn. Mỗi ô theo đúng tài liệu gốc của trường phái đó.
 
-## Điểm chung
+### Điểm chung
 
 - **Đọc chính giá.** Hamilton coi giá là tổng hiểu biết của thị trường (Nguồn [4]). Wyckoff coi biểu đồ là bản ghi suy nghĩ của số đông (Nguồn [6], tr. 36, 92). Brooks khuyên đọc giá thay vì phủ chỉ báo (Nguồn [3]).
 - **Xu hướng hay đi ngang là câu hỏi đầu tiên.** Dow định nghĩa thị trường tăng, giảm, đi ngang qua đỉnh và đáy (Nguồn [4]); Wyckoff đặt xu hướng là "yếu tố chính" (Nguồn [6], tr. 48); Brooks chia hành vi giá thành xu hướng và đi ngang, lồng vào nhau ở mọi khung thời gian (Nguồn [2]).
 - **Không có hệ thống thắng chắc.** Hamilton viết lý thuyết Dow không phải hệ thống để thắng nhà cái (Nguồn [4]). Wyckoff chê những người theo biểu đồ như một bộ luật cứng (Nguồn [6], tr. 29). Brooks gọi những gì mình viết là nguyên tắc chứ không phải quy tắc, vì giao dịch là chủ quan (Nguồn [9]).
 
-## Khác nhau ở đâu
+### Khác nhau ở đâu
 
 - **Thứ được đọc:** cả thị trường (Dow), từng cổ phiếu cùng khối lượng (Wyckoff), từng phiên (nến Nhật), từng thanh trong ngày (Brooks).
 - **Khung thời gian:** từ nhiều tháng, nhiều năm (Dow) xuống sóng 30–60 ngày (Wyckoff) và tới từng thanh 5 phút (Brooks).
@@ -159,46 +155,20 @@ Bảng này chỉ đặt các cách gọi cạnh nhau; nó không khẳng địn
 
 Các ý so sánh trong mục này là tổng hợp của kho từ các ô trong bảng trên, không phải nhận định của một tác giả.
 
-## Hiểu sai thường gặp
+## 3. Ví dụ thực tế & Sai lầm thường gặp
 
 - **"Price action là phát minh của Brooks."** Brooks hệ thống hoá cách đọc từng thanh; ý đọc xu hướng, đi ngang, cung cầu đã có từ Dow và Wyckoff (Nguồn [4][5][6]).
 - **"Wyckoff và nến Nhật là hai phương pháp đối lập."** Phần đã đọc không cho thấy điều đó; chúng đọc hai thứ khác nhau (khối lượng và bên lớn so với từng phiên), và Nison tự kết hợp nến với công cụ phương Tây, kể cả khối lượng (Nguồn [7]) (Nguồn [10], chương 15).
 - **"Con số 80% đảo chiều thất bại là số liệu nghiên cứu."** Đó là ước tính từ kinh nghiệm của Brooks (Nguồn [3]).
 
-## Bài tập
-
-Tự làm trước, rồi mới mở đáp án.
-
-### Câu 1: Ai đọc khối lượng?
-
-Trong bốn truyền thống, truyền thống nào đặt khối lượng làm trọng tâm, và để trả lời câu hỏi gì?
-
-**Đáp án:** **Wyckoff.** Ông đọc giá cùng khối lượng trên băng giá để biết cổ phiếu đang được bên lớn gom vào hay xả ra. Trong phần tài liệu gốc kho đã đọc, ba truyền thống còn lại không lấy khối lượng làm trọng tâm; nến Nhật chỉ dùng khối lượng để phụ trợ, ví dụ giá kiểm tra lại hỗ trợ với khối lượng thấp là bên bán đã yếu.
-
-### Câu 2: Cùng là giá đi ngang
-
-Giá chạy qua lại trong một khoảng hẹp suốt nhiều tuần. Dow, Wyckoff và Brooks gọi giai đoạn này là gì?
-
-**Đáp án:** Dow gọi là "tạo một đường", giai đoạn tích luỹ hoặc phân phối. Wyckoff gọi là gom hàng hoặc xả hàng, tuỳ bên lớn đang mua vào hay bán ra. Brooks gọi là vùng đi ngang (trading range).
-
-## Câu hỏi còn mở
-
-- Cột "Nến Nhật" đọc qua bản lược dịch tiếng Việt sách của Nison; chưa đối chiếu với bản gốc tiếng Anh. Ô "nhịp điều chỉnh" của nến Nhật còn trống.
-- Quan điểm của Hamilton và Brooks về khối lượng chưa có trong phần đã đọc.
-
-## Câu hỏi thường gặp
-
-### Price action có những trường phái nào?
-
-Bốn truyền thống chính: lý thuyết Dow (Hamilton, 1922), Wyckoff (1910, 1922), nến Nhật (Nison giới thiệu cho phương Tây năm 1991) và cách đọc từng thanh của Al Brooks (từ 2009) (Nguồn [1][4][5][6][7]).
-
-### Wyckoff khác Brooks ở điểm nào?
-
-Wyckoff đọc giá cùng khối lượng của từng cổ phiếu để biết bên lớn gom hay xả, chủ yếu trên các sóng 30–60 ngày (Nguồn [5][6]). Brooks đọc từng thanh giá trong ngày, thường trên biểu đồ 5 phút, và không dùng chỉ báo (Nguồn [1][3]).
-
-## Liên quan
+## 4. Liên quan
 
 - [[price-action]] — chủ đề trụ cột
 - [[xu-huong-gia]]
 - [[mau-hinh-nen]]
 - [[wyckoff-how-i-trade-and-invest]]: bản đồ sách gốc của Wyckoff
+
+### Điểm còn mở
+
+- Cột "Nến Nhật" đọc qua bản lược dịch tiếng Việt sách của Nison; chưa đối chiếu với bản gốc tiếng Anh. Ô "nhịp điều chỉnh" của nến Nhật còn trống.
+- Quan điểm của Hamilton và Brooks về khối lượng chưa có trong phần đã đọc.
