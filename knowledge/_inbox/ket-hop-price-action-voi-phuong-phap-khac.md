@@ -246,7 +246,7 @@ Có lúc sóng 5 không vượt được đỉnh sóng 3 trước khi giá quay 
 #### Các bước ghép Elliott với price action
 
 1. Dùng price action vẽ các đỉnh, đáy ([[xu-huong-gia]]), rồi đánh số sóng sao cho không phạm ba quy tắc.
-2. Nhịp điều chỉnh của sóng 2 và sóng 4 chính là "nhịp điều chỉnh trong xu hướng" mà price action vẫn chờ để vào lệnh thuận chiều ([[price-action#K04 · Chọn khung thời gian và kiểu giao dịch quyết định trực tiếp xác suất sống sót]]). Đếm sóng cho biết nhịp đó còn ở giữa đợt hay đã là đoạn cuối (tổng hợp của kho).
+2. Nhịp điều chỉnh của sóng 2 và sóng 4 chính là "nhịp điều chỉnh trong xu hướng" mà price action vẫn chờ để vào lệnh thuận chiều ([[quy-trinh-giao-dich-price-action|quy trình vào lệnh thuận xu hướng]]). Đếm sóng cho biết nhịp đó còn ở giữa đợt hay đã là đoạn cuối (tổng hợp của kho).
 3. Ba quy tắc cho chỗ biết mình đếm sai: giá thủng điểm bắt đầu sóng 1 khi đang chờ sóng 2 kết thúc, hay sóng 4 lấn vào vùng giá của sóng 1, thì cách đếm hỏng, nên đặt dừng lỗ ở đó là hợp lý (tổng hợp của kho).
 4. Ở sóng 5: lạc quan cao mà khối lượng kém là lúc nên chốt lời dần hơn là mua thêm (tổng hợp của kho). Sóng 5 cụt là dấu hiệu kiệt sức.
 
