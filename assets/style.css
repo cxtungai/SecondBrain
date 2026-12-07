@@ -1852,7 +1852,7 @@ mark {
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #1d4ed8;
+  color: var(--accent);
   margin-bottom: 0.15rem;
 }
 
