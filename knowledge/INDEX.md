@@ -1,6 +1,6 @@
 # INDEX — Mục lục Kho Tri Thức SecondBrain
 
-> Tự động sinh ngày `2026-12-07` (5 ghi chú công khai · 28 bản nháp trong `_inbox/`). Mọi skill ngoài (`content-studio-skill`, `/seo-article`, `/write-content`...) nên đọc file này trước để định vị đúng bài cần mở.
+> Tự động sinh ngày `2026-12-08` (6 ghi chú công khai · 27 bản nháp trong `_inbox/`). Mọi skill ngoài (`content-studio-skill`, `/seo-article`, `/write-content`...) nên đọc file này trước để định vị đúng bài cần mở.
 
 ## Ghi chú công khai
 
@@ -10,6 +10,7 @@
 | `code-method` | Phương pháp CODE (Capture – Organize – Distill – Express) | `framework` | `evergreen` | `all-time` | `draft` | CODE là quy trình 4 bước của Tiago Forte để xây dựng Second Brain — Thu thập, Sắp xếp, Chắt lọc, Thể hiện. (Ghi chú ví dụ.) |
 | `para-method` | Phương pháp PARA | `framework` | `evergreen` | `all-time` | `draft` | PARA sắp xếp thông tin thành 4 nhóm theo mức độ hành động — Projects, Areas, Resources, Archives. (Ghi chú ví dụ.) |
 | `building-a-second-brain` | Sách: Building a Second Brain (Tiago Forte) | `source` | `evergreen` | `all-time` | `draft` | Cuốn sách giới thiệu khái niệm Second Brain cùng hai phương pháp CODE và PARA để quản lý tri thức cá nhân. (Ghi chú ví dụ.) |
+| `price-action` | Price Action | `topic` | `evergreen` | `all-time` | `verified` | Price action (hành động giá) là phương pháp đọc và giao dịch dựa trên chính diễn biến giá — xu hướng, vùng giá và từng thanh nế... |
 | `quan-ly-tri-thuc-ca-nhan` | Quản lý tri thức cá nhân (PKM) | `topic` | `evergreen` | `all-time` | `draft` | Bản đồ nội dung về quản lý tri thức cá nhân — cách thu thập, sắp xếp và tái sử dụng kiến thức để tạo ra sản phẩm. (Ghi chú ví d... |
 
 ## Bản nháp chờ duyệt (`knowledge/_inbox/`)
@@ -32,7 +33,6 @@
 | `mau-hinh-nen` | Mô hình nến | `framework` | `evergreen` | `all-time` | `draft` | Mô hình nến là nhóm 1–3 cây nến có hình dạng đặc trưng (búa, nhấn chìm, sao mai…) báo xu hướng có thể đổi; cần xu hướng trước đ... |
 | `nghien-cuu-hieu-qua-phan-tich-ky-thuat` | Nghiên cứu về hiệu quả của phân tích kỹ thuật | `fact` | `evergreen` | `all-time` | `draft` | Trong 95 nghiên cứu về lợi nhuận của phân tích kỹ thuật (Park & Irwin, 2007), 56 tích cực, 20 tiêu cực, 19 trái chiều — nhưng p... |
 | `phan-tich-ky-thuat` | Phân tích kỹ thuật | `concept` | `evergreen` | `all-time` | `draft` | Phân tích kỹ thuật là cách đọc chính diễn biến giao dịch, chủ yếu giá và khối lượng trên biểu đồ, để thấy tâm lý và kỳ vọng của... |
-| `price-action` | Price Action | `topic` | `evergreen` | `all-time` | `draft` | Price action (hành động giá) là phương pháp đọc và giao dịch dựa trên chính diễn biến giá — xu hướng, vùng giá và từng thanh nế... |
 | `quan-ly-rui-ro-giao-dich` | Quản lý rủi ro giao dịch | `framework` | `evergreen` | `all-time` | `draft` | Quản lý rủi ro là quyết định trước mỗi lệnh được phép mất bao nhiêu, rồi tính khối lượng lệnh từ đó. Elder giới hạn 2% tài khoả... |
 | `quy-trinh-giao-dich-price-action` | Quy trình giao dịch price action | `framework` | `evergreen` | `all-time` | `draft` | Sáu bước giao dịch price action — đọc bối cảnh, đánh dấu vùng giá, chờ setup hợp bối cảnh, chờ thanh tín hiệu, vào lệnh kèm dừn... |
 | `quy-trinh-seo-geo-cho-trang-tri-thuc` | Quy trình SEO/GEO cho trang tri thức | `framework` | `evergreen` | `all-time` | `draft` | Quy trình 7 bước để trang tri thức được Google và AI tìm thấy, hiểu đúng và trích dẫn — từ nền kỹ thuật, đăng ký, tự động, nội... |
