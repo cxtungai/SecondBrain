@@ -31,7 +31,7 @@ Tiêu chí "xong" (giai đoạn 2026-12-07):
   - Có nêu khung thời gian (vd. *"nghiên cứu tài chính Việt Nam 3 ngày qua"*, *"trending Bitcoin tuần này"*) → **Trending** (lọc chặt đúng số ngày người dùng yêu cầu).
   - Hỗ trợ bóc tách **Video YouTube dài (Map-Reduce 100%)** → xuất thẳng bản nháp `.md` chuẩn vào `knowledge/_inbox/`.
 - [x] **Giao diện web tối giản, sáng thoáng giống `tnd.vn`** (`assets/style.css`, `templates/`): nền trắng sáng, 1 màu nhấn xanh dương đậm (`#1D4ED8`), thanh lọc pill ngang, lưới thẻ 3 cột bo tròn dễ đọc.
-- [x] **Kiến trúc 2 bộ skill tách biệt song song:** `SecondBrain` chuyên lưu tri thức `.md` + Web + SEO/GEO; bộ skill độc lập `content-studio-skill` đọc tri thức `verified` từ `SecondBrain` để dựng video ngắn/series và đăng social (dễ cắm thêm nhiều skill phân phối khác về sau).
+- [x] **Một đầu vào là SecondBrain:** Content là bước con sau duyệt tri thức. Claude Code/Codex theo `.claude/skills/write-content/SKILL.md` để tìm và dùng bộ công cụ `content-studio-skill` khi cần. Mã xử lý video/social vẫn tách riêng; không cần người dùng chỉ repo thứ hai hay số PR.
 - [ ] **Người dùng duyệt các bài mẫu** trên Khu duyệt bài (`https://cxtungai.github.io/SecondBrain/duyet/`) và chốt giao diện/khung mới.
 
 *(Giai đoạn trước — 2026-12-04: dựng khung lộ trình 5 cấp cho chủ đề Price action, thư viện PTKT, hình nến, bài tập tự kiểm tra — đã hoàn tất các hạng mục kỹ thuật, chờ người dùng duyệt trên Khu duyệt bài.)*
@@ -70,6 +70,7 @@ Muốn làm việc nào dưới đây thì hỏi người dùng trước.
 
 ## 6. Nhật ký giai đoạn
 
+- 2026-12-16: nối bước Content vào hướng dẫn chung cho Claude Code và Codex, giữ riêng hai lần duyệt tri thức và duyệt đăng social.
 - 2026-12-16: giới hạn bản xuất công khai ở ghi chú `verified` ngoài `_inbox/`; đưa 5 ghi chú mẫu chưa duyệt về hàng chờ, không đổi nội dung hay trạng thái.
 
 - 2026-11-25 → 11-30: dựng kho, Bàn làm việc, Khu duyệt bài, quy trình SEO/GEO; nghiên cứu Price action và lộ trình năm cấp; thư viện tài liệu phân tích kỹ thuật từ nhóm Telegram của người dùng.

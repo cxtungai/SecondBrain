@@ -382,7 +382,9 @@ Chạy từ thư mục gốc repo. `./sb` dùng `cargo run --release` nếu máy
 
 Đưa lên web = commit & push lên nhánh mặc định của repo (người dùng có nút **Đưa lên web** trên Bàn làm việc làm đúng việc này: commit, gộp với bản mới trên GitHub nếu có, rồi push; nút **Lấy bản mới** chỉ lấy về). GitHub Actions tự build và đăng lên GitHub Pages. Kho có thể được sửa song song từ nhiều nơi (máy người dùng, phiên cloud): luôn `git pull` trước khi sửa.
 
-## Dùng kho để viết content (agent bên ngoài repo)
+## Dùng kho để viết content (Claude Code, Codex và agent bên ngoài repo)
+
+**Bắt đầu từ SecondBrain.** Khi được nhờ làm bài social, kịch bản hoặc video, đọc ngay [skill con `write-content`](.claude/skills/write-content/SKILL.md), kể cả khi máy chưa cài skill nào. Skill này chỉ cách lấy công cụ Content Studio khi cần. Nếu chủ đề chưa có tri thức đã duyệt, dùng [ingest](.claude/skills/ingest/SKILL.md) để tạo nháp và dừng chờ duyệt. Duyệt tri thức không phải là cho phép đăng social.
 
 Site xuất sẵn: `/llms.txt` (chỉ mục + quy tắc), `/llms-full.txt` (toàn bộ nội dung), `/knowledge.json` (dữ liệu có cấu trúc), `/notes/<slug>.md` (từng ghi chú). Quy tắc bắt buộc nằm trong `cau-hinh.yml` (`agent_rules`):
 

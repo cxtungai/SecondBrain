@@ -4,6 +4,14 @@ Kho tri thức chuyên môn **đã được bạn đọc, hiểu và duyệt**. 
 
 Bạn không cần biết lập trình: **nói chuyện với Claude** để nghiên cứu, viết, sửa; **bấm nút ở Khu duyệt bài trên web** để duyệt và đăng. Không cần cài gì.
 
+## Dùng với Claude Code hoặc Codex
+
+Chỉ cần gửi link **https://github.com/cxtungai/SecondBrain** và yêu cầu, ví dụ:
+
+> Đọc hướng dẫn của SecondBrain. Từ khối K02 trong bài Price Action, soạn một bài X để tôi duyệt. Chưa đăng.
+
+Agent đọc [hướng dẫn chung](AGENTS.md) và [bước Content](.claude/skills/write-content/SKILL.md). Nếu chưa có tri thức phù hợp, agent soạn nháp để bạn duyệt trước. Khi cần công cụ viết bài hoặc dựng video, agent có thể tải thêm Content Studio nếu được cấp quyền. Bạn duyệt nội dung riêng trước khi đăng.
+
 ## Dùng hằng ngày (trên web)
 
 ```

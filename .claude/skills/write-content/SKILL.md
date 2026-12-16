@@ -10,6 +10,19 @@ argument-hint: <đề bài, kênh đăng, độ dài, giọng văn>
 
 Bài để đăng lên **chính website Second Brain** (kéo traffic, SEO/GEO) → dùng skill `/seo-article` (lưu vào `articles/`). Skill này dành cho content đăng ở kênh khác (blog ngoài, mạng xã hội, email, video…).
 
+## Bước con Content của SecondBrain — bài social, kịch bản và video
+
+Claude Code và Codex dùng chung quy trình này. Không yêu cầu người dùng gửi repo thứ hai, chọn nhánh hay chỉ số PR.
+
+1. **Kiểm tra nguồn trước.** Tìm đúng slug hoặc tiêu đề trong `knowledge/`. Chỉ dùng ghi chú `verified` ngoài `_inbox/`, đúng chủ đề và còn hạn. Nếu có nháp phù hợp thì đưa người dùng xem; nếu thiếu thì theo `../ingest/SKILL.md` tạo nháp có nguồn. Dừng chờ người dùng duyệt, không tự chuyển trạng thái. Đọc lại bản đã duyệt trước khi làm tiếp.
+2. **Chọn phạm vi.** X, Threads, caption và video dọc: chọn đúng một khối `Kxx` phù hợp; nếu không xác định được thì hỏi, không tự thay bằng cả bài. Facebook/LinkedIn dài và video ngang: lấy cả ghi chú. Không dùng bài SEO làm nguồn. Nếu chỉ cần soạn chữ trong chat, có thể làm trực tiếp theo mục 2–3 bên dưới, không cần API.
+3. **Khi cần công cụ**, tìm `content-studio-skill` cạnh thư mục SecondBrain. Nếu chưa có và được phép tải, từ thư mục cha chạy `git clone https://github.com/cxtungai/content-studio-skill.git`. Nếu đã có, kiểm tra đúng nguồn và phiên bản; không ghi đè thay đổi cục bộ. Dùng nhánh mặc định. Nếu môi trường không cho tải/cài, báo rõ quyền còn thiếu. Đọc README của bộ công cụ, dùng môi trường `.venv` và bộ cài tương ứng Windows/Ubuntu khi cần và được phép. Không yêu cầu khóa API cho bước đọc nguồn.
+4. **Chạy từ gốc Content Studio.** Đọc `skills/social-writer/SKILL.md`. Dùng `skills/social-writer/scripts/read_secondbrain.py --secondbrain "<đường dẫn tuyệt đối tới SecondBrain>" --query "<slug>" --out "<tệp JSON mới>"` bằng Python của môi trường trên. Dừng nếu lệnh lỗi hoặc kết quả không phải đúng một bài. Không dùng lại dữ liệu lần trước. Dùng JSON làm `--knowledge`; truyền `--format short --block Kxx` hoặc `--format long` cho trình tạo bài/kịch bản.
+   - Bài social: `skills/social-writer/SKILL.md`.
+   - Video kiến thức thông thường: `skills/whiteboard-video/SKILL.md`.
+   - Chỉ phân tích biểu đồ nến: `skills/chart-replay/SKILL.md`, dùng `--block Kxx` cùng `--knowledge`, không truyền `--format`. Đối chiếu nến và **dừng cho người dùng duyệt ảnh đường kẻ trước khi dựng video**. Ghi rõ nếu mô phỏng.
+5. **Giao nháp trong chat** theo mục 3, giữ chữ ký `TungDiLac`. Không tự bật Telegram. Chỉ dùng `skills/social-publisher/SKILL.md` khi có yêu cầu đăng. Chỉ dùng `--confirm` sau khi người dùng xem đúng bản cuối và xác nhận rõ kênh đăng. Duyệt tri thức hoặc duyệt ảnh chart không thay thế bước này.
+
 ## 1. Thu thập tri thức
 
 - `./sb kb search "<chủ đề>"`, bắt đầu từ ghi chú loại `topic`, đi theo liên kết (`./sb kb show <slug>`) và đọc file `.md` của các ghi chú liên quan.
