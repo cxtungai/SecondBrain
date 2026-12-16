@@ -37,9 +37,8 @@ for skill in social-writer whiteboard-video chart-replay social-publisher; do
 done
 
 echo "[3/4] Cài môi trường riêng cho nghiên cứu, bài viết và video"
-if [[ ! -f "$venv_python" ]]; then
-  "$python" -m venv .venv
-fi
+# Có thể đã có python nhưng chưa có pip nếu lần trước thiếu python3-venv.
+"$python" -m venv .venv || fail "không tạo được venv. Trên Ubuntu kiểm tra gói python3-venv."
 "$venv_python" -m pip install -q -r requirements.txt 'youtube-transcript-api>=1.2,<2'
 "$venv_python" -m playwright install chromium
 
