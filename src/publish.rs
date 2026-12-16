@@ -86,9 +86,12 @@ fn publish_note(project: &Project, rel: &str, status: &str, dry_run: bool) -> Re
         (_, None) => format!("knowledge/{}/{}.md", type_info(&draft.kind).unwrap().folder, draft.slug),
     };
     let day = today();
-    let mut fields: Vec<(&str, &str)> = vec![("status", status), ("updated", &day), ("reviewed", &day)];
-    if let Some(n) = existing {
-        fields.push(("created", &n.created));
+    let mut fields: Vec<(&str, &str)> = vec![("status", status), ("updated", &day)];
+    if status != "draft" {
+        fields.push(("reviewed", &day));
+        if let Some(n) = existing {
+            fields.push(("created", &n.created));
+        }
     }
     let output = set_fields(&raw, &fields).ok_or_else(|| vec!["Không đọc được frontmatter".to_string()])?;
 
@@ -166,6 +169,10 @@ fn publish_simulation_keeps_nonpublic_notes() {
     assert!(publish_note(&project, draft, "outdated", true).is_ok());
     std::fs::create_dir_all(project.abs("knowledge/concepts")).unwrap();
     std::fs::write(project.abs(old), raw.replace("draft", "outdated").replace("topic", "concept")).unwrap();
+    std::fs::write(project.abs(draft), raw.replace("2026-01-01", "2026-05-01")).unwrap();
+    publish_note(&project, draft, "draft", false).unwrap();
+    let saved = std::fs::read_to_string(project.abs(draft)).unwrap();
+    assert!(saved.contains("2026-05-01") && !saved.contains("reviewed:"));
     assert_eq!(publish_note(&project, draft, "verified", true).unwrap().to, old);
     std::fs::remove_dir_all(project.root).unwrap();
 }
