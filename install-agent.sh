@@ -12,8 +12,8 @@ for tool in git ffmpeg ffprobe; do
   command -v "$tool" >/dev/null || fail "thiếu $tool trong PATH."
 done
 case "$(uname -s)" in
-  MINGW*|MSYS*|CYGWIN*) python=python; venv_python=.venv/Scripts/python.exe ;;
-  *) python=python3; venv_python=.venv/bin/python ;;
+  MINGW*|MSYS*|CYGWIN*) python=python ;;
+  *) python=python3 ;;
 esac
 "$python" -c 'import sys, venv; sys.exit(sys.version_info < (3,10))' ||
   fail "cần Python 3.10+ có venv."
@@ -39,6 +39,10 @@ done
 echo "[3/4] Cài môi trường riêng cho nghiên cứu, bài viết và video"
 # Có thể đã có python nhưng chưa có pip nếu lần trước thiếu python3-venv.
 "$python" -m venv .venv || fail "không tạo được venv. Trên Ubuntu kiểm tra gói python3-venv."
+venv_python=.venv/bin/python
+if [[ -f .venv/Scripts/python.exe ]]; then
+  venv_python=.venv/Scripts/python.exe
+fi
 "$venv_python" -m pip install -q -r requirements.txt 'youtube-transcript-api>=1.2,<2'
 "$venv_python" -m playwright install chromium
 

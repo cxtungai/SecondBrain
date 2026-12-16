@@ -24,7 +24,7 @@ Khi người dùng nói **“đọc repo này và cài đặt”**, làm luôn c
 3. Chạy `bash install-agent.sh` từ gốc dự án. Bộ cài kiểm tra kho, tự tải bản Content Studio tương thích vào `bin/content-studio-skill/`, tạo `.venv` ở đó, cài thư viện, thử Chromium và đọc một ghi chú đã duyệt. Không chạy thêm bộ cài toàn máy. Nếu Linux thiếu thư viện Chromium, khi có quyền chạy `bin/content-studio-skill/.venv/bin/python -m playwright install-deps chromium` rồi thử lại. Không xóa thư mục có thay đổi của người dùng.
 4. Chỉ báo cài xong nếu lệnh thành công. Tóm tắt quy trình và chờ đề bài. Nếu bị chặn, nói rõ bước thiếu và quyền cần thiết. **Không** xin khóa, gọi Grok, bật Telegram, tự duyệt, đẩy Git hay đăng social để thử cài.
 
-Khi làm việc, dùng môi trường vừa cài: từ gốc SecondBrain chạy `source bin/content-studio-skill/.venv/bin/activate` (Git Bash: thay `bin/activate` bằng `Scripts/activate`), đặt `export PYTHONUTF8=1`, dùng `python` thay `python3` trong lệnh mẫu. Lệnh ingest chạy từ SecondBrain, lệnh Content chạy từ `bin/content-studio-skill/` với `--secondbrain` trỏ rõ tới gốc SecondBrain khi đọc nguồn. Mỗi phiên mới đọc lại hướng dẫn này, không cần cài lại nếu công cụ đã sẵn sàng.
+Khi làm việc, dùng môi trường vừa cài: từ gốc SecondBrain chạy `source bin/content-studio-skill/.venv/bin/activate` (nếu môi trường dùng thư mục `Scripts` thì thay `bin/activate` bằng `Scripts/activate`), đặt `export PYTHONUTF8=1`, dùng `python` thay `python3` trong lệnh mẫu. Lệnh ingest chạy từ SecondBrain, lệnh Content chạy từ `bin/content-studio-skill/` với `--secondbrain` trỏ rõ tới gốc SecondBrain khi đọc nguồn. Mỗi phiên mới đọc lại hướng dẫn này, không cần cài lại nếu công cụ đã sẵn sàng.
 
 ## Cấu trúc thư mục
 
