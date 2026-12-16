@@ -100,7 +100,8 @@ fn publish_note(project: &Project, rel: &str, status: &str, dry_run: bool) -> Re
         .filter(|f| f.path != rel && f.path != target && !existing.is_some_and(|n| n.path == f.path))
         .collect();
     sim.push(FileEntry { path: target.clone(), raw: output.clone() });
-    let kb = Kb::build(&sim, true);
+    // Khi đăng, các đích liên kết phải trùng với bản dựng công khai.
+    let kb = Kb::build(&sim, status != "verified");
     let own: Vec<_> = kb.issues.iter().filter(|i| i.path == target).collect();
     let blocking: Vec<String> = own.iter().filter(|i| i.level == Level::Error).map(|i| i.message.clone()).collect();
     if !blocking.is_empty() {
@@ -173,7 +174,11 @@ fn publish_simulation_keeps_nonpublic_notes() {
     publish_note(&project, draft, "draft", false).unwrap();
     let saved = std::fs::read_to_string(project.abs(draft)).unwrap();
     assert!(saved.contains("2026-05-01") && !saved.contains("reviewed:"));
-    assert_eq!(publish_note(&project, draft, "verified", true).unwrap().to, old);
+    std::fs::write(project.abs("knowledge/concepts/other.md"), raw.replace("draft", "outdated").replace("Example", "Other")).unwrap();
+    std::fs::write(project.abs(draft), format!("{raw}\n[[other]]")).unwrap();
+    let report = publish_note(&project, draft, "verified", true).unwrap();
+    assert_eq!(report.to, old);
+    assert!(report.suggestions.iter().any(|s| s.contains("[[other]]")));
     std::fs::remove_dir_all(project.root).unwrap();
 }
 
