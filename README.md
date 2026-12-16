@@ -4,13 +4,15 @@ Kho tri thức chuyên môn **đã được bạn đọc, hiểu và duyệt**. 
 
 Bạn không cần biết lập trình: **nói chuyện với Claude** để nghiên cứu, viết, sửa; **bấm nút ở Khu duyệt bài trên web** để duyệt và đăng. Không cần cài gì.
 
-## Dùng với Claude Code hoặc Codex
+## Cài đặt bằng Claude Code, Codex hoặc agent khác
 
-Chỉ cần gửi link **https://github.com/cxtungai/SecondBrain** và yêu cầu, ví dụ:
+Gửi đúng một câu cho agent có quyền tải mã và chạy lệnh:
 
-> Đọc hướng dẫn của SecondBrain. Từ khối K02 trong bài Price Action, soạn một bài X để tôi duyệt. Chưa đăng.
+> Đọc repo này và cài đặt: https://github.com/cxtungai/SecondBrain
 
-Agent đọc [hướng dẫn chung](AGENTS.md) và [bước Content](.claude/skills/write-content/SKILL.md). Nếu chưa có tri thức phù hợp, agent soạn nháp để bạn duyệt trước. Khi cần công cụ viết bài hoặc dựng video, agent có thể tải thêm Content Studio nếu được cấp quyền. Bạn duyệt nội dung riêng trước khi đăng.
+**Dành cho agent:** tải nhánh mặc định nếu chưa có bản làm việc. Mở SecondBrain làm thư mục dự án, đọc [AGENTS.md](AGENTS.md) mục “Cài đặt cho agent” và chạy `bash install-agent.sh` theo hướng dẫn đó. Không cần hỏi thêm link, chủ đề hay khóa API để cài.
+
+Sau khi cài, tiếp tục trong dự án này, ví dụ: “Từ khối K02 trong bài Price Action, soạn một bài X để tôi duyệt.” Nếu chưa có tri thức, agent nghiên cứu → bạn duyệt tri thức → [bước Content](.claude/skills/write-content/SKILL.md) soạn bài hoặc dựng video → bạn xem và quyết định có đăng không. Không có dịch vụ tự chạy sau khi cài.
 
 ## Dùng hằng ngày (trên web)
 
