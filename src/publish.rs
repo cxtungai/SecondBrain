@@ -74,24 +74,34 @@ fn publish_note(project: &Project, rel: &str, status: &str, dry_run: bool) -> Re
     let draft = draft.note;
 
     // Ghi chú đã đăng trùng tên → bản cập nhật: ghi đè đúng chỗ cũ, giữ ngày tạo.
-    let files = project.read_md("knowledge");
-    let published = Kb::build(&files, false);
+    // Kho biên tập cần cả ghi chú outdated để cập nhật đúng nơi, không lấy các nháp khác.
+    let mut files = project.read_md("knowledge");
+    files.retain(|f| !is_inbox_path(&f.path));
+    let published = Kb::build(&files, true);
     let existing = published.get(&draft.slug);
-    let target = match existing {
-        Some(n) => n.path.clone(),
-        None => format!("knowledge/{}/{}.md", type_info(&draft.kind).unwrap().folder, draft.slug),
+    let keep_draft = status == "draft" && is_inbox_path(rel);
+    let target = match (keep_draft, existing) {
+        (true, _) => rel.to_string(),
+        (_, Some(n)) => n.path.clone(),
+        (_, None) => format!("knowledge/{}/{}.md", type_info(&draft.kind).unwrap().folder, draft.slug),
     };
     let day = today();
-    let mut fields: Vec<(&str, &str)> = vec![("status", status), ("updated", &day), ("reviewed", &day)];
-    if let Some(n) = existing {
-        fields.push(("created", &n.created));
+    let mut fields: Vec<(&str, &str)> = vec![("status", status), ("updated", &day)];
+    if status != "draft" {
+        fields.push(("reviewed", &day));
+        if let Some(n) = existing {
+            fields.push(("created", &n.created));
+        }
     }
     let output = set_fields(&raw, &fields).ok_or_else(|| vec!["Không đọc được frontmatter".to_string()])?;
 
     // Kiểm tra lại toàn kho như thể đã đăng.
-    let mut sim: Vec<FileEntry> = files.into_iter().filter(|f| f.path != rel && f.path != target).collect();
+    let mut sim: Vec<FileEntry> = files.into_iter()
+        .filter(|f| f.path != rel && f.path != target && !existing.is_some_and(|n| n.path == f.path))
+        .collect();
     sim.push(FileEntry { path: target.clone(), raw: output.clone() });
-    let kb = Kb::build(&sim, false);
+    // Khi đăng, các đích liên kết phải trùng với bản dựng công khai.
+    let kb = Kb::build(&sim, status != "verified");
     let own: Vec<_> = kb.issues.iter().filter(|i| i.path == target).collect();
     let blocking: Vec<String> = own.iter().filter(|i| i.level == Level::Error).map(|i| i.message.clone()).collect();
     if !blocking.is_empty() {
@@ -100,6 +110,7 @@ fn publish_note(project: &Project, rel: &str, status: &str, dry_run: bool) -> Re
         return Err(v);
     }
 
+    let note = kb.get(&draft.slug).ok_or_else(|| vec![format!("Không tìm thấy ghi chú mô phỏng: {target}")])?;
     if !dry_run {
         let abs = project.abs(&target);
         if let Some(dir) = abs.parent() {
@@ -112,7 +123,6 @@ fn publish_note(project: &Project, rel: &str, status: &str, dry_run: bool) -> Re
     }
 
     // Gợi ý kết nối
-    let note = kb.get(&draft.slug).expect("ghi chú vừa đăng");
     let mut suggestions = Vec::new();
     if note.backlinks.is_empty() {
         suggestions.push("Chưa ghi chú nào liên kết tới đây — nên thêm vào một ghi chú Chủ đề hoặc mục \"Liên quan\" của ghi chú gần nghĩa (nhờ Claude: \"kết nối ghi chú này\").".into());
@@ -137,11 +147,39 @@ fn publish_note(project: &Project, rel: &str, status: &str, dry_run: bool) -> Re
         title: note.title.clone(),
         from: rel.to_string(),
         to: target,
-        page: format!("notes/{}/", note.slug),
-        updated_existing: existing.is_some(),
+        page: if status == "verified" { format!("notes/{}/", note.slug) }
+            else if keep_draft { format!("duyet/notes/{}/", note.slug) }
+            else { String::new() },
+        updated_existing: !keep_draft && existing.is_some(),
         warnings: own.iter().map(|i| i.message.clone()).collect(),
         suggestions,
     })
+}
+
+#[test]
+fn publish_simulation_keeps_nonpublic_notes() {
+    let root = std::env::temp_dir().join(format!("sb-publish-{}-{}", std::process::id(), today()));
+    std::fs::create_dir(&root).unwrap();
+    let project = Project { root };
+    let draft = "knowledge/_inbox/example.md";
+    let old = "knowledge/concepts/example.md";
+    let raw = "---\ntitle: Example\ntype: topic\nstatus: draft\nsummary: Sample.\ncreated: 2026-01-01\n---\nSample.\n";
+    std::fs::create_dir_all(project.abs("knowledge/_inbox")).unwrap();
+    std::fs::write(project.abs(draft), raw).unwrap();
+    assert_eq!(publish_note(&project, draft, "draft", false).unwrap().to, draft);
+    assert!(publish_note(&project, draft, "outdated", true).is_ok());
+    std::fs::create_dir_all(project.abs("knowledge/concepts")).unwrap();
+    std::fs::write(project.abs(old), raw.replace("draft", "outdated").replace("topic", "concept")).unwrap();
+    std::fs::write(project.abs(draft), raw.replace("2026-01-01", "2026-05-01")).unwrap();
+    publish_note(&project, draft, "draft", false).unwrap();
+    let saved = std::fs::read_to_string(project.abs(draft)).unwrap();
+    assert!(saved.contains("2026-05-01") && !saved.contains("reviewed:"));
+    std::fs::write(project.abs("knowledge/concepts/other.md"), raw.replace("draft", "outdated").replace("Example", "Other")).unwrap();
+    std::fs::write(project.abs(draft), format!("{raw}\n[[other]]")).unwrap();
+    let report = publish_note(&project, draft, "verified", true).unwrap();
+    assert_eq!(report.to, old);
+    assert!(report.suggestions.iter().any(|s| s.contains("[[other]]")));
+    std::fs::remove_dir_all(project.root).unwrap();
 }
 
 fn publish_article(project: &Project, rel: &str, force: bool, dry_run: bool) -> Result<Report, Vec<String>> {

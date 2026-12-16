@@ -2,4 +2,5 @@
 *.bat text eol=crlf
 *.command text eol=lf
 sb text eol=lf
+install-agent.sh text eol=lf
 *.rs text eol=lf

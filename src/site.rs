@@ -1400,6 +1400,31 @@ mod tests {
     }
 
     #[test]
+    fn public_exports_require_verified_outside_inbox() {
+        let files = [
+            ("topics", "visible", "verified"),
+            ("topics", "hidden-draft", "draft"),
+            ("topics", "hidden-old", "outdated"),
+            ("_inbox", "hidden-inbox", "verified"),
+        ].map(|(folder, slug, status)| FileEntry {
+            path: format!("knowledge/{folder}/{slug}.md"),
+            raw: format!("---\ntitle: {slug}\ntype: topic\nsummary: Mẫu.\nstatus: {status}\ncreated: 2026-01-01\n---\n{slug}\n"),
+        });
+        let mut data = load(false);
+        data.kb = Kb::build(&files, false);
+        let site = Site::new(data, "/Repo", Some("https://vd.github.io".into()), false);
+        assert_eq!(site.kb().all.len(), 1);
+        assert!(site.render("notes/visible/").is_some());
+        assert!(site.render("notes/hidden-draft/").is_none());
+        assert!(site.render("notes/hidden-old.md").is_none());
+        for route in ["knowledge.json", "llms.txt", "llms-full.txt", "search-index.json", "sitemap.xml"] {
+            let text = String::from_utf8(site.render(route).unwrap().body).unwrap();
+            assert!(text.contains("visible") && !text.contains("hidden-"), "{route}");
+        }
+        assert_eq!(Kb::build(&files, true).all.len(), 4);
+    }
+
+    #[test]
     fn web_cong_khai_khong_co_ban_nhap() {
         let site = Site::new(load(false), "/Repo", None, false);
         assert!(site.routes().iter().all(|r| !r.contains("nhap") && !r.starts_with("duyet")));

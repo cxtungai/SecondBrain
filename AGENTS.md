@@ -15,6 +15,17 @@ Nguyên tắc cốt lõi: **AI nghiên cứu và đề xuất, người dùng du
 
 Site có hai lớp nội dung: **tri thức** (`knowledge/`, nguồn sự thật) và **bài viết SEO/GEO** (`articles/`, lớp trình bày để kéo traffic, dẫn xuất từ tri thức). Xem mục "Bài viết SEO/GEO".
 
+## Cài đặt cho agent
+
+Khi người dùng nói **“đọc repo này và cài đặt”**, làm luôn các bước sau, không hỏi chủ đề. Áp dụng cho cả agent không hỗ trợ lệnh `/skill`.
+
+1. Mở thư mục gốc SecondBrain. Đọc `KE-HOACH.md`, `.claude/skills/ingest/SKILL.md` và `.claude/skills/write-content/SKILL.md` (dùng đường dẫn này kể cả khi Windows không tạo symlink). Không cần cài plugin chung.
+2. Kiểm tra Git, Bash (Windows: Git Bash), Python 3.10+ có `venv`, FFmpeg gồm `ffprobe`, Rust/Cargo hoặc `curl` để `sb` tải bản dựng sẵn. Dùng quyền được cấp để cài phần thiếu; chỉ xin quyền khi cần. Máy phải có mạng để tải công cụ.
+3. Chạy `bash install-agent.sh` từ gốc dự án. Bộ cài kiểm tra kho, tự tải bản Content Studio tương thích vào `bin/content-studio-skill/`, tạo `.venv` ở đó, cài thư viện, thử Chromium và đọc một ghi chú đã duyệt. Không chạy thêm bộ cài toàn máy. Nếu Linux thiếu thư viện Chromium, khi có quyền chạy `bin/content-studio-skill/.venv/bin/python -m playwright install-deps chromium` rồi thử lại. Không xóa thư mục có thay đổi của người dùng.
+4. Chỉ báo cài xong nếu lệnh thành công. Tóm tắt quy trình và chờ đề bài. Nếu bị chặn, nói rõ bước thiếu và quyền cần thiết. **Không** xin khóa, gọi Grok, bật Telegram, tự duyệt, đẩy Git hay đăng social để thử cài.
+
+Khi làm việc, dùng môi trường vừa cài: từ gốc SecondBrain chạy `source bin/content-studio-skill/.venv/bin/activate` (nếu môi trường dùng thư mục `Scripts` thì thay `bin/activate` bằng `Scripts/activate`), đặt `export PYTHONUTF8=1`, dùng `python` thay `python3` trong lệnh mẫu. Lệnh ingest chạy từ SecondBrain, lệnh Content chạy từ `bin/content-studio-skill/` với `--secondbrain` trỏ rõ tới gốc SecondBrain khi đọc nguồn. Mỗi phiên mới đọc lại hướng dẫn này, không cần cài lại nếu công cụ đã sẵn sàng.
+
 ## Cấu trúc thư mục
 
 ```
@@ -382,7 +393,9 @@ Chạy từ thư mục gốc repo. `./sb` dùng `cargo run --release` nếu máy
 
 Đưa lên web = commit & push lên nhánh mặc định của repo (người dùng có nút **Đưa lên web** trên Bàn làm việc làm đúng việc này: commit, gộp với bản mới trên GitHub nếu có, rồi push; nút **Lấy bản mới** chỉ lấy về). GitHub Actions tự build và đăng lên GitHub Pages. Kho có thể được sửa song song từ nhiều nơi (máy người dùng, phiên cloud): luôn `git pull` trước khi sửa.
 
-## Dùng kho để viết content (agent bên ngoài repo)
+## Dùng kho để viết content (Claude Code, Codex và agent bên ngoài repo)
+
+**Bắt đầu từ SecondBrain.** Khi được nhờ làm bài social, kịch bản hoặc video, đọc ngay [skill con `write-content`](.claude/skills/write-content/SKILL.md), kể cả khi máy chưa cài skill nào. Skill này chỉ cách lấy công cụ Content Studio khi cần. Nếu chủ đề chưa có tri thức đã duyệt, dùng [ingest](.claude/skills/ingest/SKILL.md) để tạo nháp và dừng chờ duyệt. Duyệt tri thức không phải là cho phép đăng social.
 
 Site xuất sẵn: `/llms.txt` (chỉ mục + quy tắc), `/llms-full.txt` (toàn bộ nội dung), `/knowledge.json` (dữ liệu có cấu trúc), `/notes/<slug>.md` (từng ghi chú). Quy tắc bắt buộc nằm trong `cau-hinh.yml` (`agent_rules`):
 
