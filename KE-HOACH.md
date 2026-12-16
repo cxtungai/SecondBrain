@@ -70,6 +70,8 @@ Muốn làm việc nào dưới đây thì hỏi người dùng trước.
 
 ## 6. Nhật ký giai đoạn
 
+- 2026-12-16: giới hạn bản xuất công khai ở ghi chú `verified` ngoài `_inbox/`; đưa 5 ghi chú mẫu chưa duyệt về hàng chờ, không đổi nội dung hay trạng thái.
+
 - 2026-11-25 → 11-30: dựng kho, Bàn làm việc, Khu duyệt bài, quy trình SEO/GEO; nghiên cứu Price action và lộ trình năm cấp; thư viện tài liệu phân tích kỹ thuật từ nhóm Telegram của người dùng.
 - 2026-12-01: lấp chỗ thiếu tài liệu gốc (Nison, Schabacker); bài mới mô hình giá cổ điển.
 - 2026-12-04: hình nến có dải pha, khối lượng; bài mới cấu trúc Wyckoff; hình cho cả lộ trình Price action; bảng "Cấu trúc bài viết chuẩn"; tạo file kế hoạch này; bỏ giới hạn 40 KB mỗi bài, độ dài linh hoạt theo mạch bài; hai bài mới đọc khối lượng và chỉ báo kỹ thuật; biểu đồ nến Nhật theo Nison chương 3; hình vẽ được đường trung bình, dải Bollinger, RSI; hình lớn đọc được trên điện thoại.

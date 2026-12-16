@@ -550,6 +550,13 @@ impl Kb {
                 }
             };
             let mut note = parsed.note;
+            // Lọc trước khi lập chỉ mục, giải wikilink và dựng đồ thị công khai.
+            if !include_inbox && note.status != "verified" {
+                continue;
+            }
+            if !draft && note.status == "draft" {
+                add(&mut issues, Level::Warning, "Bản nháp ngoài knowledge/_inbox/ không xuất hiện trong Khu duyệt bài".into());
+            }
             for w in parsed.warnings {
                 add(&mut issues, Level::Warning, w);
             }

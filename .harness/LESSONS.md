@@ -130,3 +130,5 @@ Mỗi mục: lỗi gặp phải → nguyên nhân gốc → cách sửa → bằ
 - **Điện thoại:** hình 30 nến trở lên bị thu còn khoảng một nửa, chữ khoảng 5px. Đã cho hình trên màn hình hẹp không thu nhỏ quá 3/4 cỡ gốc (`--w` trên thẻ svg, `min-width` trong CSS) và vuốt ngang trong khung hình; trang không bị tràn.
 - **Bí danh chung chung gây gợi ý sai:** bí danh "Chỉ báo" làm `./sb check` gợi ý liên kết cho câu "chỉ báo được các trang" trong bài IndexNow (nghĩa "chỉ báo cho"). Bỏ bí danh một từ dễ trùng nghĩa thường.
 - **Bằng chứng:** `cargo test` 33/33; `./sb check --inbox` 0 lỗi; bộ dò nhãn đè 0 lỗi trên 48 hình của 5 trang; xem tận mắt trên bản xem trước, cả khổ 375px.
+
+- **2026-12-16 — thư mục không phải trạng thái duyệt:** 5 ghi chú mẫu `draft` từng lọt vào đầu ra công khai vì nằm ngoài `_inbox/`. Lọc `verified` khi dựng kho công khai và mục lục, trước khi nối liên kết. Kiểm thử `public_exports_require_verified_outside_inbox` bao gồm cả `outdated` và `verified` trong hàng chờ.

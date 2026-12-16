@@ -75,7 +75,7 @@ def build_index(knowledge_dir: Path) -> str:
         }
         if rel.startswith("_inbox/"):
             rows_inbox.append(row)
-        else:
+        elif row["status"] == "verified":
             rows_pub.append(row)
 
     def render_table(rows: list[dict[str, str]]) -> str:
