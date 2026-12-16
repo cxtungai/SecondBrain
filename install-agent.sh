@@ -8,7 +8,13 @@ revision=866e597043cc65b1e4ba538783b3b8ce54ae1ade
 export PYTHONUTF8=1
 
 fail() { echo "Chưa cài xong: $*" >&2; exit 1; }
-for tool in git ffmpeg ffprobe; do
+tools=(git)
+case "$#:${1:-}" in
+  0:) ;;
+  1:--video) tools+=(ffmpeg ffprobe) ;;
+  *) fail "cách dùng: bash install-agent.sh [--video]" ;;
+esac
+for tool in "${tools[@]}"; do
   command -v "$tool" >/dev/null || fail "thiếu $tool trong PATH."
 done
 case "$(uname -s)" in
@@ -36,24 +42,45 @@ for skill in social-writer whiteboard-video chart-replay social-publisher; do
   [[ -s skills/$skill/SKILL.md ]] || fail "thiếu skill $skill."
 done
 
-echo "[3/4] Cài môi trường riêng cho nghiên cứu, bài viết và video"
+echo "[3/4] Cài môi trường riêng cho SecondBrain"
 # Có thể đã có python nhưng chưa có pip nếu lần trước thiếu python3-venv.
 "$python" -m venv .venv || fail "không tạo được venv. Trên Ubuntu kiểm tra gói python3-venv."
 venv_python=.venv/bin/python
 if [[ -f .venv/Scripts/python.exe ]]; then
   venv_python=.venv/Scripts/python.exe
 fi
-"$venv_python" -m pip install -q -r requirements.txt 'youtube-transcript-api>=1.2,<2'
-"$venv_python" -m playwright install chromium
+packages=('youtube-transcript-api>=1.2,<2')
+if [[ ${1:-} == --video ]]; then
+  packages+=(-r requirements.txt 'playwright>=1.49')
+else
+  packages+=('PyYAML>=6.0.2,<7' 'yt-dlp>=2024.10.0' 'requests>=2.31.0')
+fi
+"$venv_python" -m pip install -q "${packages[@]}"
 
-echo "[4/4] Kiểm tra Chromium và đường đọc nguồn (không gọi AI hay đăng bài)"
-"$venv_python" - <<'PY'
-import cv2, edge_tts, numpy, PIL, requests, yaml, youtube_transcript_api, yt_dlp
-from playwright.sync_api import sync_playwright
-
-with sync_playwright() as playwright:
-    playwright.chromium.launch().close()
-PY
+echo "[4/4] Kiểm tra môi trường và đường đọc nguồn (không gọi AI hay đăng bài)"
+"$venv_python" -c 'import requests, yaml, youtube_transcript_api, yt_dlp'
 "$venv_python" skills/social-writer/scripts/read_secondbrain.py \
   --secondbrain "$root" --limit 1 >/dev/null
-echo "OK: SecondBrain + 4 skill Content tại $studio. Chưa bật Telegram hoặc đăng bài."
+if [[ ${1:-} == --video ]]; then
+  "$venv_python" - <<'PY'
+import shutil, subprocess, sys
+import cv2, edge_tts, numpy, PIL
+from playwright.sync_api import Error, sync_playwright
+
+# Dùng cùng thứ tự với chart_replay.py. Không tải Chrome giao diện.
+chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
+with sync_playwright() as playwright:
+    if chrome:
+        try:
+            playwright.chromium.launch(executable_path=chrome, headless=True).close()
+        except Error:
+            print(f"Không mở được {chrome}. Khi chạy Chart Replay, cần loại Chrome lỗi khỏi PATH của lệnh đó.", file=sys.stderr)
+        else:
+            sys.exit(0)
+    subprocess.run([sys.executable, "-m", "playwright", "install", "--only-shell", "chromium"], check=True)
+    playwright.chromium.launch(headless=True).close()
+PY
+  echo "OK: Đã kiểm tra cả công cụ dựng video."
+else
+  echo "OK: Nghiên cứu và viết bài. Khi cần dựng video, chạy bash install-agent.sh --video."
+fi

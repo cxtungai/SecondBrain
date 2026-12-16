@@ -2,7 +2,7 @@
 
 Kho tri thức chuyên môn **đã được bạn đọc, hiểu và duyệt**. Nó vừa là website để tra cứu, vừa là nguồn dữ liệu để AI (Claude…) viết content chính xác, có nguồn.
 
-Bạn không cần biết lập trình: **nói chuyện với Claude** để nghiên cứu, viết, sửa; **bấm nút ở Khu duyệt bài trên web** để duyệt và đăng. Không cần cài gì.
+Bạn có thể duyệt và đăng bài ở Khu duyệt trên web mà không cần cài gì.
 
 ## Cài đặt bằng Claude Code, Codex hoặc agent khác
 
@@ -10,7 +10,7 @@ Gửi đúng một câu cho agent có quyền tải mã và chạy lệnh:
 
 > Đọc repo này và cài đặt: https://github.com/cxtungai/SecondBrain
 
-**Dành cho agent:** tải nhánh mặc định nếu chưa có bản làm việc. Mở SecondBrain làm thư mục dự án, đọc [AGENTS.md](AGENTS.md) mục “Cài đặt cho agent” và chạy `bash install-agent.sh` theo hướng dẫn đó. Không cần hỏi thêm link, chủ đề hay khóa API để cài.
+**Dành cho agent:** mở nhánh mặc định của SecondBrain và làm theo [Cài đặt cho agent](AGENTS.md#cài-đặt-cho-agent). Chạy `bash install-agent.sh` cho nghiên cứu và viết bài. Chỉ bổ sung `--video` khi cần dựng video hoặc xem trước biểu đồ.
 
 Sau khi cài, tiếp tục trong dự án này, ví dụ: “Từ khối K02 trong bài Price Action, soạn một bài X để tôi duyệt.” Nếu chưa có tri thức, agent nghiên cứu → bạn duyệt tri thức → [bước Content](.claude/skills/write-content/SKILL.md) soạn bài hoặc dựng video → bạn xem và quyết định có đăng không. Không có dịch vụ tự chạy sau khi cài.
 
@@ -72,19 +72,9 @@ Kho trên GitHub là bản chính; máy tính và Claude trên cloud cùng làm 
 - Đừng sửa cùng một bài ở hai nơi cùng lúc. Lỡ sửa thì Bàn làm việc không ghi đè gì, chỉ báo; nhờ Claude *"gộp thay đổi từ GitHub giúp tôi"*.
 - Skill bạn cài riêng trên máy không có trên cloud. Muốn dùng cả hai nơi: nhờ Claude trên máy *"chép các skill của tôi vào dự án để dùng được trên cloud"*.
 
-## Cài đặt lần đầu (một lần)
+## Bàn làm việc trên máy (tùy chọn)
 
-1. Cài **Claude** (ứng dụng máy tính) và **Git** (Windows: [git-scm.com](https://git-scm.com/download/win), chọn mặc định hết).
-2. Trong Claude → **Code**, nhờ: *"Tải repo cxtungai/SecondBrain về máy và mở thư mục đó"*. Hoặc tự làm:
-
-   ```bash
-   git clone https://github.com/cxtungai/SecondBrain.git
-   ```
-
-3. Bấm đúp `Mo-Second-Brain` trong thư mục vừa tải.
-4. Bật website (một lần): trên GitHub vào repo → **Settings → Pages → Source: GitHub Actions**. Địa chỉ web: `https://cxtungai.github.io/SecondBrain/`.
-
-Lần đầu bấm "Đưa lên web", Git có thể hỏi đăng nhập GitHub — đăng nhập một lần là xong.
+Sau khi tải dự án bằng [Git](https://git-scm.com/downloads), bấm đúp `Mo-Second-Brain` trong thư mục dự án. Lần đầu bấm "Đưa lên web", Git có thể hỏi đăng nhập GitHub. Nếu tự triển khai website mới, chọn **Settings → Pages → Source: GitHub Actions**.
 
 ## Website có gì
 
