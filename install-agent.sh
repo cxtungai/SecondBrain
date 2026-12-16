@@ -65,14 +65,20 @@ if [[ ${1:-} == --video ]]; then
   "$venv_python" - <<'PY'
 import shutil, subprocess, sys
 import cv2, edge_tts, numpy, PIL
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import Error, sync_playwright
 
 # Dùng cùng thứ tự với chart_replay.py. Không tải Chrome giao diện.
 chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
-if not chrome:
-    subprocess.run([sys.executable, "-m", "playwright", "install", "--only-shell", "chromium"], check=True)
 with sync_playwright() as playwright:
-    playwright.chromium.launch(executable_path=chrome, headless=True).close()
+    if chrome:
+        try:
+            playwright.chromium.launch(executable_path=chrome, headless=True).close()
+        except Error:
+            print(f"Không mở được {chrome}. Khi chạy Chart Replay, cần loại Chrome lỗi khỏi PATH của lệnh đó.", file=sys.stderr)
+        else:
+            sys.exit(0)
+    subprocess.run([sys.executable, "-m", "playwright", "install", "--only-shell", "chromium"], check=True)
+    playwright.chromium.launch(headless=True).close()
 PY
   echo "OK: Đã kiểm tra cả công cụ dựng video."
 else
